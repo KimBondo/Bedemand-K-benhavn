@@ -316,43 +316,43 @@ export default function KimNordsjaelland() {
 
 
       {/* ── FOOTER ── */}
-      <footer style={{ background: "#2F3E46", color: "#ffffff", textAlign: "center", padding: "80px 32px" }}>
+      <footer style={{ background: "#EAF2ED", borderTop: "1px solid #e0dcd6", color: "#2F3E46", textAlign: "center", padding: "80px 32px" }}>
         <p style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(18px, 2.5vw, 26px)", marginBottom: "16px", letterSpacing: "0.02em" }}>
           Bedemand København og Nordsjælland
         </p>
-        <p style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 400, fontSize: "clamp(14px, 1.6vw, 18px)", color: "rgba(255,255,255,0.82)", marginBottom: "16px", letterSpacing: "0.03em" }}>
+        <p style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 400, fontSize: "clamp(14px, 1.6vw, 18px)", color: "#4a6270", marginBottom: "16px", letterSpacing: "0.03em" }}>
           Kim Bondo
         </p>
-        <p style={{ fontSize: "15px", color: "rgba(255,255,255,0.82)", marginBottom: "32px", lineHeight: 1.7 }}>
+        <p style={{ fontSize: "15px", color: "#4a6270", marginBottom: "32px", lineHeight: 1.7 }}>
           Vandtårnsvej 62A, kontor 11, 2860 Søborg
         </p>
         <a href="#kontakt" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "clamp(15px, 1.8vw, 18px)", padding: "18px 40px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.05em" }}>
           Kontakt mig
         </a>
-        <p style={{ marginTop: "48px", fontFamily: "'Open Sans', sans-serif", fontSize: "13px", color: "rgba(255,255,255,0.78)" }}>
+        <p style={{ marginTop: "48px", fontFamily: "'Open Sans', sans-serif", fontSize: "13px", color: "#4a6270" }}>
           © {new Date().getFullYear()} Bedemand København ApS &nbsp;·&nbsp; Vandtårnsvej 62A, kontor 11, 2860 Søborg &nbsp;·&nbsp;{" "}
-          <a href="tel:+4528146011" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}>Tlf.: 28 14 60 11</a>
+          <a href="tel:+4528146011" style={{ color: "#3D6B4F", textDecoration: "underline" }}>Tlf.: 28 14 60 11</a>
           {" "}&nbsp;·&nbsp;{" "}
-          <a href="mailto:kim@bedemandkobenhavn.dk" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}>kim@bedemandkobenhavn.dk</a>
+          <a href="mailto:kim@bedemandkobenhavn.dk" style={{ color: "#3D6B4F", textDecoration: "underline" }}>kim@bedemandkobenhavn.dk</a>
           {" "}&nbsp;·&nbsp; CVR-nr.: 45084159
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/min-sidste-vilje/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Min Sidste Vilje
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/persondatapolitik/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Persondatapolitik
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="#cookieindstillinger"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Cookieindstillinger
           </a>

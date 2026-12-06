@@ -124,10 +124,10 @@ export default function KimBisaettelseNordsjaelland() {
         </div>
       </section>
 
-      <footer style={{ background: "#2F3E46", color: "#fff", textAlign: "center", padding: "64px 32px" }}>
+      <footer style={{ background: "#EAF2ED", borderTop: "1px solid #e0dcd6", color: "#2F3E46", textAlign: "center", padding: "64px 32px" }}>
         <p style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", marginBottom: "16px" }}>Bedemand København og Nordsjælland</p>
         <p style={{ marginBottom: "24px" }}>Kim Bondo · Vandtårnsvej 62A, kontor 11, 2860 Søborg</p>
-        <a href="tel:+4528146011" style={{ color: "#fff", textDecoration: "underline" }}>28 14 60 11</a>
+        <a href="tel:+4528146011" style={{ color: "#3D6B4F", textDecoration: "underline" }}>28 14 60 11</a>
         <p style={{ marginTop: "20px", fontSize: "13px" }}>
           <CookieLink />
         </p>

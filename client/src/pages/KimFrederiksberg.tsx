@@ -165,39 +165,39 @@ export default function KimFrederiksberg() {
         </div>
       </section>
 
-      <footer style={{ background: "#2F3E46", color: "#fff", textAlign: "center", padding: "80px 32px" }}>
+      <footer style={{ background: "#EAF2ED", borderTop: "1px solid #e0dcd6", color: "#2F3E46", textAlign: "center", padding: "80px 32px" }}>
         <p style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(18px, 2.5vw, 26px)", marginBottom: "12px" }}>Bedemand på Frederiksberg – Kim Bondo</p>
-        <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#b0c4b1", marginBottom: "32px" }}>Ring til mig på 28 14 60 11.</p>
+        <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#3D6B4F", marginBottom: "32px" }}>Ring til mig på 28 14 60 11.</p>
         <a href="#kontakt" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 40px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>Kontakt mig</a>
         <p style={{ marginTop: "16px", fontFamily: "'Open Sans', sans-serif", fontSize: "14px", color: "#3D6B4F" }}>
           eller ring til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>28 14 60 11</a>
         </p>
-        <p style={{ marginTop: "48px", fontFamily: "'Open Sans', sans-serif", fontSize: "12px", color: "rgba(255,255,255,0.78)" }}>
+        <p style={{ marginTop: "48px", fontFamily: "'Open Sans', sans-serif", fontSize: "12px", color: "#4a6270" }}>
           © {new Date().getFullYear()} Bedemand København ApS &nbsp;·&nbsp; Vandtårnsvej 62A, kontor 11, 2860 Søborg &nbsp;·&nbsp;{" "}
           <a
             href="tel:+4528146011"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Tlf.: 28 14 60 11
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="mailto:kim@bedemandkobenhavn.dk"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             kim@bedemandkobenhavn.dk
           </a>
           {" "}&nbsp;·&nbsp; CVR-nr.: 45084159
           {" "}&nbsp;·&nbsp;{" "}
-          <a href="/" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "none" }}>Forsiden</a>
+          <a href="/" style={{ color: "#3D6B4F", textDecoration: "none" }}>Forsiden</a>
           &nbsp;·&nbsp;
-          <a href="/omraade/" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "none" }}>Dækningsområde</a>
+          <a href="/omraade/" style={{ color: "#3D6B4F", textDecoration: "none" }}>Dækningsområde</a>
           &nbsp;·&nbsp;
-          <a href="/min-sidste-vilje/" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "none" }}>Min Sidste Vilje</a>
+          <a href="/min-sidste-vilje/" style={{ color: "#3D6B4F", textDecoration: "none" }}>Min Sidste Vilje</a>
           &nbsp;·&nbsp;
-          <a href="/persondatapolitik/" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "none" }}>Persondatapolitik</a>
+          <a href="/persondatapolitik/" style={{ color: "#3D6B4F", textDecoration: "none" }}>Persondatapolitik</a>
           &nbsp;·&nbsp;
-          <a href="#cookieindstillinger" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "none" }}>Cookieindstillinger</a>
+          <a href="#cookieindstillinger" style={{ color: "#3D6B4F", textDecoration: "none" }}>Cookieindstillinger</a>
         </p>
       </footer>
     </div>

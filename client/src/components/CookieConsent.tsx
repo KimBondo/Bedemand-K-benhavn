@@ -151,8 +151,9 @@ export default function CookieConsent() {
         right: 0,
         bottom: 0,
         zIndex: 9999,
-        background: "#2F3E46",
-        color: "#ffffff",
+        background: "#ffffff",
+        color: "#2F3E46",
+        borderTop: "1px solid #e0dcd6",
         padding: "16px 24px",
         boxShadow: "0 -4px 24px rgba(0,0,0,0.18)",
       }}
@@ -185,7 +186,7 @@ export default function CookieConsent() {
             fontFamily: "'Open Sans', sans-serif",
             fontSize: "15px",
             lineHeight: 1.7,
-            color: "rgba(255,255,255,0.85)",
+            color: "#2F3E46",
             margin: 0,
             flex: "1 1 320px",
           }}
@@ -193,7 +194,7 @@ export default function CookieConsent() {
           Jeg bruger cookies til statistik og til at måle mine annoncer.{" "}
           <a
             href="/persondatapolitik/"
-            style={{ color: "#b0c4b1", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Persondatapolitik
           </a>
@@ -213,8 +214,8 @@ export default function CookieConsent() {
             style={{
               ...knapBase,
               background: "transparent",
-              color: "#ffffff",
-              border: "1.5px solid rgba(255,255,255,0.55)",
+              color: "#2F3E46",
+              border: "1.5px solid #b0b8bc",
             }}
           >
             Afvis
