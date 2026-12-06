@@ -121,7 +121,7 @@ export default function KimPriser() {
           <p style={{ fontFamily: "'Lora', serif", fontStyle: "italic", fontSize: "clamp(16px, 2vw, 20px)", color: "#5a7a6a", marginBottom: "24px", lineHeight: 1.6 }}>
             Her står mine priser – og de udgifter, der ikke går til mig.
           </p>
-          <KimPortraet align="left" />
+          <KimPortraet />
           <div style={{ marginTop: "36px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
             {[
               { navn: "Bisættelse uden ceremoni", pris: "9.995 kr.", href: "#uden-ceremoni" },
