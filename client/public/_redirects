@@ -15,6 +15,11 @@
 /kobenhavn/     /          301
 /kobenhavn      /          301
 
+# Kort adresse til Google-anmeldelser (nem at sige i telefonen og trykke på kort).
+# 302, så målet kan skiftes senere uden at browsere husker det gamle.
+/anmeld/   https://g.page/r/CW91ldyVVI39EBM/review   302
+/anmeld    https://g.page/r/CW91ldyVVI39EBM/review   302
+
 # Ingen SPA-fallback: alle rigtige sider er forudbyggede som statisk HTML,
 # så ukendte adresser skal svare 404 (Cloudflare Pages serverer 404.html).
 
