@@ -59,7 +59,7 @@ export default function RingMigOpDialog() {
       aria-modal="true"
       aria-labelledby="ringop-titel"
       onClick={(e) => e.target === e.currentTarget && setAaben(false)}
-      style={{ position: "fixed", inset: 0, zIndex: 10000, background: "rgba(47,62,70,0.55)", display: "flex", alignItems: "flex-start", justifyContent: "center", overflowY: "auto", padding: "24px 16px" }}
+      style={{ position: "fixed", inset: 0, zIndex: 10000, background: "rgba(249,248,246,0.88)", display: "flex", alignItems: "flex-start", justifyContent: "center", overflowY: "auto", padding: "24px 16px" }}
     >
       <div style={{ background: "#F9F8F6", borderRadius: "6px", width: "100%", maxWidth: "460px", padding: "28px 24px 24px", boxShadow: "0 12px 40px rgba(0,0,0,0.25)", position: "relative", marginTop: "4vh" }}>
         <button

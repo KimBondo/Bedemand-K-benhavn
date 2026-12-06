@@ -4,7 +4,7 @@
  */
 export default function CookieLink() {
   return (
-    <a href="#cookieindstillinger" style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}>
+    <a href="#cookieindstillinger" style={{ color: "#3D6B4F", textDecoration: "underline" }}>
       Cookieindstillinger
     </a>
   );

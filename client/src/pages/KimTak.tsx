@@ -84,11 +84,11 @@ export default function KimTak() {
         <AnmeldelseBoks />
       </section>
 
-      <footer style={{ background: "#2F3E46", color: "#fff", textAlign: "center", padding: "80px 32px" }}>
+      <footer style={{ background: "#EAF2ED", borderTop: "1px solid #e0dcd6", color: "#2F3E46", textAlign: "center", padding: "80px 32px" }}>
         <p style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(18px, 2.5vw, 26px)", marginBottom: "12px" }}>Bedemand København – Kim Bondo</p>
-        <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#b0c4b1", marginBottom: "32px" }}>Ring til mig på <span style={{ whiteSpace: "nowrap" }}>28 14 60 11</span>.</p>
+        <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#3D6B4F", marginBottom: "32px" }}>Ring til mig på <span style={{ whiteSpace: "nowrap" }}>28 14 60 11</span>.</p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none" }}>Ring til mig på <span style={{ whiteSpace: "nowrap" }}>28 14 60 11</span></a>
-        <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.78)", marginTop: "40px" }}>
+        <p style={{ fontSize: "13px", color: "#4a6270", marginTop: "40px" }}>
           © {new Date().getFullYear()} Bedemand København ApS · Vandtårnsvej 62A, kontor 11, 2860 Søborg · <span style={{ whiteSpace: "nowrap" }}>Tlf.: 28 14 60 11</span> · kim@bedemandkobenhavn.dk · CVR-nr.: 45084159
           {" "}·{" "}<CookieLink />
         </p>

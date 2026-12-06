@@ -106,36 +106,36 @@ export default function KimPriser() {
 
 
       {/* ── HERO ── */}
-      <div style={{ background: "#2F3E46", padding: "64px 32px 56px" }}>
+      <div style={{ background: "#F9F8F6", padding: "64px 32px 56px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <span style={{ ...s.label, color: "#A8C5A0" }}>Priser</span>
-          <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(26px, 4vw, 42px)", color: "#ffffff", lineHeight: 1.2, marginBottom: "20px", marginTop: 0 }}>
+          <span style={{ ...s.label, color: "#3D6B4F" }}>Priser</span>
+          <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(26px, 4vw, 42px)", color: "#2F3E46", lineHeight: 1.2, marginBottom: "20px", marginTop: 0 }}>
             Priser på bisættelse og begravelse i København og Nordsjælland
           </h1>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center", marginBottom: "20px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", padding: "12px 28px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
             Ring til mig på 28 14 60 11
           </a>
-          <a href="#ring-mig-op" style={{ display: "inline-block", background: "transparent", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", padding: "11px 26px", borderRadius: "3px", textDecoration: "none", border: "1.5px solid rgba(255,255,255,0.6)" }}>Ring mig op</a>
+          <a href="#ring-mig-op" style={{ display: "inline-block", background: "transparent", color: "#2F3E46", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", padding: "11px 26px", borderRadius: "3px", textDecoration: "none", border: "1.5px solid #b0b8bc" }}>Ring mig op</a>
           </div>
-          <p style={{ fontFamily: "'Lora', serif", fontStyle: "italic", fontSize: "clamp(16px, 2vw, 20px)", color: "rgba(255,255,255,0.75)", marginBottom: "24px", lineHeight: 1.6 }}>
+          <p style={{ fontFamily: "'Lora', serif", fontStyle: "italic", fontSize: "clamp(16px, 2vw, 20px)", color: "#5a7a6a", marginBottom: "24px", lineHeight: 1.6 }}>
             Her står mine priser – og de udgifter, der ikke går til mig.
           </p>
-          <KimPortraet align="left" mork />
+          <KimPortraet />
           <div style={{ marginTop: "36px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
             {[
               { navn: "Bisættelse uden ceremoni", pris: "9.995 kr.", href: "#uden-ceremoni" },
               { navn: "Begravelse", pris: "Fra 13.495 kr.", href: "#begravelse" },
               { navn: "Bisættelse med ceremoni", pris: "Fra 14.995 kr.", href: "#bisaettelse" },
             ].map((p) => (
-              <a key={p.href} href={p.href} style={{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", textAlign: "center", gap: "4px", background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.18)", borderRadius: "3px", padding: "14px 18px", textDecoration: "none" }}>
-                <span style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#A8C5A0" }}>{p.navn}</span>
-                <span style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "20px", color: "#ffffff", whiteSpace: "nowrap" }}>{p.pris}</span>
+              <a key={p.href} href={p.href} style={{ display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", textAlign: "center", gap: "4px", background: "#fff", border: "1px solid #e0dcd6", borderRadius: "3px", padding: "14px 18px", textDecoration: "none" }}>
+                <span style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.1em", textTransform: "uppercase", color: "#3D6B4F" }}>{p.navn}</span>
+                <span style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "20px", color: "#2F3E46", whiteSpace: "nowrap" }}>{p.pris}</span>
               </a>
             ))}
           </div>
-          <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "13px", color: "rgba(255,255,255,0.7)", marginTop: "12px", marginBottom: 0 }}>
-            Alle priser er inkl. moms og gælder hverdage. Tryk for at se, hvad der er med i prisen – eller <a href="/prisberegner/" style={{ color: "#A8C5A0", fontWeight: 600, textDecoration: "underline" }}>regn jeres eget overslag ud</a>.
+          <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "13px", color: "#5a7a6a", marginTop: "12px", marginBottom: 0 }}>
+            Alle priser er inkl. moms og gælder hverdage. Tryk for at se, hvad der er med i prisen – eller <a href="/prisberegner/" style={{ color: "#3D6B4F", fontWeight: 600, textDecoration: "underline" }}>regn jeres eget overslag ud</a>.
           </p>
         </div>
       </div>
@@ -508,8 +508,9 @@ export default function KimPriser() {
 
       <footer
         style={{
-          background: "#2F3E46",
-          color: "#ffffff",
+          background: "#EAF2ED",
+          borderTop: "1px solid #e0dcd6",
+          color: "#2F3E46",
           textAlign: "center",
           padding: "80px 32px",
         }}
@@ -530,7 +531,7 @@ export default function KimPriser() {
             fontFamily: "'Open Sans', sans-serif",
             fontWeight: 400,
             fontSize: "clamp(14px, 1.6vw, 18px)",
-            color: "rgba(255,255,255,0.82)",
+            color: "#4a6270",
             marginBottom: "16px",
             letterSpacing: "0.03em",
           }}
@@ -540,7 +541,7 @@ export default function KimPriser() {
         <p
           style={{
             fontSize: "15px",
-            color: "rgba(255,255,255,0.82)",
+            color: "#4a6270",
             marginBottom: "32px",
             lineHeight: 1.7,
           }}
@@ -568,21 +569,21 @@ export default function KimPriser() {
         <p
           style={{
             fontSize: "13px",
-            color: "rgba(255,255,255,0.78)",
+            color: "#4a6270",
             marginTop: "16px",
           }}
         >
           © {new Date().getFullYear()} Bedemand København ApS &nbsp;·&nbsp; Vandtårnsvej 62A, kontor 11, 2860 Søborg &nbsp;·&nbsp;{" "}
           <a
             href="tel:+4528146011"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Tlf.: 28 14 60 11
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="mailto:kim@bedemandkobenhavn.dk"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             kim@bedemandkobenhavn.dk
           </a>
@@ -590,21 +591,21 @@ export default function KimPriser() {
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/min-sidste-vilje/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Min Sidste Vilje
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/persondatapolitik/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Persondatapolitik
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="#cookieindstillinger"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Cookieindstillinger
           </a>

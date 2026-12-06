@@ -248,8 +248,9 @@ export default function KimKirkeligAfsked() {
       {/* ── FOOTER ── */}
       <footer
         style={{
-          background: "#2F3E46",
-          color: "#ffffff",
+          background: "#EAF2ED",
+          borderTop: "1px solid #e0dcd6",
+          color: "#2F3E46",
           textAlign: "center",
           padding: "80px 32px",
         }}
@@ -270,7 +271,7 @@ export default function KimKirkeligAfsked() {
             fontFamily: "'Open Sans', sans-serif",
             fontWeight: 400,
             fontSize: "clamp(14px, 1.6vw, 18px)",
-            color: "rgba(255,255,255,0.82)",
+            color: "#4a6270",
             marginBottom: "16px",
             letterSpacing: "0.03em",
           }}
@@ -280,7 +281,7 @@ export default function KimKirkeligAfsked() {
         <p
           style={{
             fontSize: "15px",
-            color: "rgba(255,255,255,0.82)",
+            color: "#4a6270",
             marginBottom: "32px",
             lineHeight: 1.7,
           }}
@@ -308,21 +309,21 @@ export default function KimKirkeligAfsked() {
         <p
           style={{
             fontSize: "13px",
-            color: "rgba(255,255,255,0.78)",
+            color: "#4a6270",
             marginTop: "16px",
           }}
         >
           © {new Date().getFullYear()} Bedemand København ApS &nbsp;·&nbsp; Vandtårnsvej 62A, kontor 11, 2860 Søborg &nbsp;·&nbsp;{" "}
           <a
             href="tel:+4528146011"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Tlf.: 28 14 60 11
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="mailto:kim@bedemandkobenhavn.dk"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             kim@bedemandkobenhavn.dk
           </a>
@@ -330,21 +331,21 @@ export default function KimKirkeligAfsked() {
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/min-sidste-vilje/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Min Sidste Vilje
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="/persondatapolitik/"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Persondatapolitik
           </a>
           {" "}&nbsp;·&nbsp;{" "}
           <a
             href="#cookieindstillinger"
-            style={{ color: "rgba(255,255,255,0.82)", textDecoration: "underline" }}
+            style={{ color: "#3D6B4F", textDecoration: "underline" }}
           >
             Cookieindstillinger
           </a>
