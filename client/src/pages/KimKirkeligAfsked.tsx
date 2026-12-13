@@ -41,7 +41,7 @@ export default function KimKirkeligAfsked() {
           { question: "Kan man holde ceremonien i en anden kirke end den lokale?", answer: "Det kan ofte lade sig gøre, hvis der er en særlig tilknytning til kirken – fx tidligere bopæl, nære pårørende i sognet eller afdøde begravet på kirkegården. Det er præsten, der vurderer tilknytningen. Sammen finder vi det sted til afskeden, der passer jer bedst." },
           { question: "Kan en kirkelig ceremoni kombineres med askespredning?", answer: "Ja. Efter en kirkelig bisættelse kan urnen bruges til askespredning over havet, hvis afdøde har ønsket det. Jeg hjælper med at arrangere begge dele." },
           { question: "Skal I betale for ceremonien i kirken?", answer: "Var afdøde medlem af folkekirken, er der som regel ingen betaling for selve ceremonien. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
-          { question: "Kan ceremonien foregå i et kapel i stedet for kirken?", answer: "Ja, en kirkelig ceremoni kan godt foregå i et kapel, hvis en præst medvirker. Sammen finder vi det sted til afskeden, der passer jer bedst." },
+          { question: "Kan ceremonien foregå i et kapel i stedet for kirken?", answer: "Ja, en kirkelig ceremoni kan godt foregå i et kapel, hvis en præst medvirker." },
         ]}
         pageUrl="https://www.bedemandkobenhavn.dk/kirkelig-afsked"
       />
@@ -140,12 +140,12 @@ export default function KimKirkeligAfsked() {
             <div style={{ background: "#fff", padding: "32px", borderRadius: "3px", border: "1px solid #e0dcd6" }}>
               <h3 style={s.h3}>Kirkelig begravelse</h3>
               <p style={s.body}>Ceremonien foregår i kirken. Herefter bæres kisten til gravstedet, hvor jordpåkastelsen og den endelige afsked finder sted. Familien samles om graven.</p>
-              <a href="/begravelse/" style={s.link}>Læs mere om begravelse →</a>
+              <a href="/begravelse/" style={s.link}>Læs mere om begravelse</a>
             </div>
             <div style={{ background: "#fff", padding: "32px", borderRadius: "3px", border: "1px solid #e0dcd6" }}>
               <h3 style={s.h3}>Kirkelig bisættelse</h3>
               <p style={s.body}>Jordpåkastelsen sker i kirken som en del af ceremonien. Herefter kører jeg kisten videre. Urnen kan efterfølgende nedsættes eller bruges til <a href="/askespredning/" style={s.link}>askespredning</a>.</p>
-              <a href="/bisaettelse/" style={s.link}>Læs mere om bisættelse →</a>
+              <a href="/bisaettelse/" style={s.link}>Læs mere om bisættelse</a>
             </div>
           </div>
         </div>
@@ -175,7 +175,7 @@ export default function KimKirkeligAfsked() {
           <p style={s.body}>
             Er I i tvivl om, hvilken kirke afdøde hørte til, kan I finde det på <a href="https://www.sogn.dk" target="_blank" rel="noopener noreferrer" style={s.link}>Sogn.dk</a> ved at indtaste adressen. Jeg hjælper også gerne med at finde frem til de rette oplysninger.
           </p>
-          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen →</a>
+          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen</a>
         </div>
       </section>
 
@@ -203,7 +203,7 @@ export default function KimKirkeligAfsked() {
             },
             {
               q: "Kan ceremonien foregå i et kapel i stedet for kirken?",
-              a: "Ja, en kirkelig ceremoni kan godt foregå i et kapel, hvis en præst medvirker. Sammen finder vi det sted til afskeden, der passer jer bedst.",
+              a: "Ja, en kirkelig ceremoni kan godt foregå i et kapel, hvis en præst medvirker.",
             },
           ].map((faq, i) => (
             <div key={i} style={{ borderBottom: "1px solid #e0dcd6", paddingBottom: "28px", marginBottom: "28px" }}>
@@ -235,11 +235,11 @@ export default function KimKirkeligAfsked() {
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
           <h2 style={{ ...s.h2, textAlign: "center" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", marginBottom: "32px" }}>
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "36px", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(17px, 2vw, 19px)", fontWeight: 600, color: "#2F3E46", textAlign: "center", lineHeight: 1.6 }}>
-            Ring trygt til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
+            Ring til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
           </p>
         </div>
       </section>

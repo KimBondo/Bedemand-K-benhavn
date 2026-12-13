@@ -173,7 +173,7 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Begravelseshjælp</h3>
           <p style={s.body}>
-            Alle afdøde, der er omfattet af dansk sygesikring, kan have ret til begravelseshjælp. I 2026 er tilskuddet op til <strong>13.550 kr.</strong> Jeg søger begravelseshjælpen for jer som en del af mit arbejde. <a href="/begravelseshjaelp/" style={s.link}>Læs mere om begravelseshjælp →</a>
+            Alle afdøde, der er omfattet af dansk sygesikring, kan have ret til begravelseshjælp. I 2026 er tilskuddet op til <strong>13.550 kr.</strong> Jeg søger begravelseshjælpen for jer som en del af mit arbejde. <a href="/begravelseshjaelp/" style={s.link}>Læs mere om begravelseshjælp</a>
           </p>
 
           <h3 style={s.h3}>Skifteretten</h3>
@@ -231,7 +231,7 @@ export default function KimHuskeliste() {
           <p style={s.body}>
             Typiske udgifter, der skal betales: bedemand, kirkegård, mindesamvær og blomster. Jeg gennemgår alle udgifter med jer på forhånd.
           </p>
-          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen →</a>
+          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen</a>
         </div>
       </section>
 
@@ -292,11 +292,11 @@ export default function KimHuskeliste() {
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
           <h2 style={{ ...s.h2, textAlign: "center" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", marginBottom: "32px" }}>
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "36px", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(17px, 2vw, 19px)", fontWeight: 600, color: "#2F3E46", textAlign: "center", lineHeight: 1.6 }}>
-            Ring trygt til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
+            Ring til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
           </p>
         </div>
       </section>

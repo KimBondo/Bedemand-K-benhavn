@@ -244,7 +244,7 @@ export default function KimPriser() {
 
         <p style={{ ...s.body, marginTop: "-24px" }}>
           <a href="/produkter/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontWeight: 600 }}>
-            Se kister og urner med priser →
+            Se kister og urner med priser
           </a>
         </p>
 
@@ -351,10 +351,10 @@ export default function KimPriser() {
             Jeg regner jeres konkrete tal sammen, inden I siger ja til noget. Og jeg søger begravelseshjælpen for jer – den modregnes direkte på fakturaen, så I ikke skal lægge ud.
           </p>
           <p style={{ marginBottom: "0" }}>
-            <a href="/hvad-koster-en-begravelse/" style={s.link}>Hvad koster en begravelse? Se den fulde gennemgang af alle udgifter →</a>
+            <a href="/hvad-koster-en-begravelse/" style={s.link}>Hvad koster en begravelse? Se den fulde gennemgang af alle udgifter</a>
           </p>
           <p style={{ marginBottom: "0", marginTop: "10px" }}>
-            <a href="/begravelseshjaelp/" style={s.link}>Begravelseshjælp: hvem kan få den, og hvor meget? →</a>
+            <a href="/begravelseshjaelp/" style={s.link}>Begravelseshjælp: hvem kan få den, og hvor meget?</a>
           </p>
         </section>
 
@@ -382,7 +382,7 @@ export default function KimPriser() {
           <h3 style={{ ...s.h3, marginTop: "32px" }}>Kister og urner</h3>
           <p style={{ marginBottom: "12px" }}>
             <a href="/produkter/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontSize: "15px", fontFamily: "'Open Sans', sans-serif", fontWeight: 600 }}>
-              Se hele udvalget med billeder og priser her →
+              Se hele udvalget med billeder og priser her
             </a>
           </p>
           <p style={{ ...s.small, marginBottom: "32px" }}>Klassisk hvid kiste 6.500 kr. · Umalet basiskiste 5.500 kr. · Urner fra 950 kr.</p>
@@ -483,7 +483,7 @@ export default function KimPriser() {
             Jeg kommer hjem til jer og hjælper med at skrive ønskerne ned: hvad der skal ske, hvad det koster, hvem der skal ringes til. Det tager en time, og så er det ordnet. Det er uden beregning, og I forpligter jer ikke til noget bagefter.
           </p>
           <p style={s.body}>
-            <a href="/min-sidste-vilje/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontWeight: 600 }}>Læs mere om Min Sidste Vilje →</a>
+            <a href="/min-sidste-vilje/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontWeight: 600 }}>Læs mere om Min Sidste Vilje</a>
           </p>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", padding: "14px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em", marginTop: "8px" }}>
           Ring til mig på 28 14 60 11

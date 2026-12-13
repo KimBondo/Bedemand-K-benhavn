@@ -164,7 +164,7 @@ export default function KimNordsjaelland() {
           <p style={s.body}>
             Jeg hjælper også familier langs Nordkysten, i Hornbæk, Dronningmølle, Gilleleje og Tisvildeleje.
           </p>
-          <a href="/om-kim/" style={s.link}>Læs mere om Kim Bondo →</a>
+          <a href="/om-kim/" style={s.link}>Læs mere om Kim Bondo</a>
         </div>
       </section>
 
@@ -197,7 +197,7 @@ export default function KimNordsjaelland() {
             ].map((item) => (
               <div key={item.by} style={{ background: "#fff", padding: "16px 20px", borderRadius: "3px", border: "1px solid #e0dcd6" }}>
                 {item.href ? (
-                  <a href={item.href} style={{ ...s.link, fontSize: "15px", fontWeight: 600 }}>{item.by} →</a>
+                  <a href={item.href} style={{ ...s.link, fontSize: "15px", fontWeight: 600 }}>{item.by}</a>
                 ) : (
                   <span style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", color: "#2F3E46" }}>{item.by}</span>
                 )}
@@ -205,7 +205,7 @@ export default function KimNordsjaelland() {
             ))}
           </div>
           <p style={{ ...s.body, fontSize: "14px", color: "#7a8f99", marginTop: "20px" }}>
-            Bor I et andet sted? <a href="/omraade/" style={s.link}>Se hele mit dækningsområde →</a>
+            Bor I et andet sted? <a href="/omraade/" style={s.link}>Se hele mit dækningsområde</a>
           </p>
         </div>
       </section>
@@ -227,7 +227,7 @@ export default function KimNordsjaelland() {
               <div key={item.title} style={{ background: "#F9F8F6", padding: "28px 24px", borderRadius: "3px", border: "1px solid #e0dcd6" }}>
                 <h3 style={{ ...s.h3, fontSize: "18px", marginBottom: "10px" }}>{item.title}</h3>
                 <p style={{ ...s.body, fontSize: "15px", marginBottom: "16px" }}>{item.desc}</p>
-                <a href={item.href} style={s.link}>Læs mere →</a>
+                <a href={item.href} style={s.link}>Læs mere</a>
               </div>
             ))}
           </div>
@@ -245,7 +245,7 @@ export default function KimNordsjaelland() {
               <p style={{ ...s.body, marginBottom: 0 }}>{faq.answer}</p>
             </div>
           ))}
-          <a href="/faq/" style={s.link}>Se alle spørgsmål og svar →</a>
+          <a href="/faq/" style={s.link}>Se alle spørgsmål og svar</a>
         </div>
       </section>
 
@@ -275,7 +275,7 @@ export default function KimNordsjaelland() {
           <p style={{ ...s.label, textAlign: "center" }}>Skriv til mig</p>
           <h2 style={{ ...s.h2, textAlign: "center", marginBottom: "12px" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", maxWidth: "480px", margin: "0 auto 40px" }}>
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "24px", fontFamily: "'Open Sans', sans-serif", fontSize: "14px", color: "#3D6B4F", textAlign: "center" }}>
