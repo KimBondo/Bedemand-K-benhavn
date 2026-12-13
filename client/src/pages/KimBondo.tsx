@@ -11,7 +11,7 @@ import Anmeldelser from "@/components/Anmeldelser";
  *         sage green CTAs (#3D6B4F), Lora serif headings + Open Sans body.
  *
  * Sektioner (enkel forside):
- *   1. Portræt, præsentation og "Ring trygt til mig"
+ *   1. Portræt, præsentation og "Ring til mig"
  *   2. Når nogen lige er død
  *   3. Den første samtale
  *   4. Priser – min pris og udgifter, der ikke går til mig
@@ -164,7 +164,7 @@ export default function KimBondo() {
             Bedemand i København og Nordsjælland – jeg tager selv telefonen
           </h1>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "clamp(16px, 2vw, 19px)", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>
-            Ring trygt til mig på 28 14 60 11
+            Ring til mig på 28 14 60 11
           </a>
           <p
             style={{
@@ -401,7 +401,7 @@ export default function KimBondo() {
               marginBottom: "48px",
             }}
           >
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
             I er også velkomne til at ringe på{" "}
             <a
               href="tel:+4528146011"

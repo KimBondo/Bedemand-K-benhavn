@@ -39,7 +39,7 @@ export default function KimBorgerligAfsked() {
         faqItems={[
           { question: "Hvad er forskellen på en borgerlig og en kirkelig afsked?", answer: "En borgerlig afsked ledes ikke af en præst og følger ingen religiøse ritualer. I stedet tilpasses ceremonien frit efter familiens ønsker. En kirkelig afsked ledes af en præst og følger folkekirkens traditioner." },
           { question: "Hvem kan lede en borgerlig ceremoni?", answer: "Ceremonien kan ledes af en person fra familien, en nær ven eller en professionel ceremonileder. Humanistisk Samfund tilbyder uddannede ceremoniledere. Jeg kan også hjælpe med at gennemføre en ceremoni, som I planlægger." },
-          { question: "Kan en borgerlig afsked foregå i en kirke?", answer: "Nej, kirkerne er forbeholdt kirkelige ceremonier med præst. Sammen finder vi et andet sted til afskeden, der passer jer bedst." },
+          { question: "Kan en borgerlig afsked foregå i en kirke?", answer: "Nej, kirkerne er forbeholdt kirkelige ceremonier med præst." },
           { question: "Kan en borgerlig ceremoni kombineres med askespredning?", answer: "Ja. Efter en borgerlig bisættelse kan urnen bruges til askespredning over havet. Jeg hjælper med at arrangere begge dele." },
           { question: "Hvad koster en borgerlig afsked?", answer: "Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
         ]}
@@ -107,7 +107,7 @@ export default function KimBorgerligAfsked() {
           <p style={s.label}>Om den borgerlige ceremoni</p>
           <h2 style={s.h2}>Hvad er en borgerlig afsked?</h2>
           <p style={s.body}>
-            En borgerlig afsked er en ceremoni uden præst og religiøse ritualer. I stedet er fokus helt på den afdødes liv, de minder I deler, og den musik og de ord, der betød noget. Sammen finder vi det sted til afskeden, der passer jer bedst.
+            En borgerlig afsked er en ceremoni uden præst og religiøse ritualer. I stedet er fokus helt på den afdødes liv, de minder I deler, og den musik og de ord, der betød noget.
           </p>
           <p style={s.body}>
             Ceremonien kan afsluttes med enten en <a href="/begravelse/" style={s.link}>begravelse</a> eller en <a href="/bisaettelse/" style={s.link}>bisættelse</a> – eller efterfølges af <a href="/askespredning/" style={s.link}>askespredning over havet</a>.
@@ -155,7 +155,7 @@ export default function KimBorgerligAfsked() {
           <p style={s.body}>
             Ønsker I en professionel ceremonileder, tilbyder <a href="https://www.hs.dk/ceremonier/humanistisk-begravelse/" target="_blank" rel="noopener noreferrer" style={s.link}>Humanistisk Samfund</a> uddannede ceremoniledere, der kan stå for at planlægge og afholde ceremonien.
           </p>
-          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen →</a>
+          <a href="/mindeord/" style={s.link}>Mindeord og tale ved begravelsen</a>
         </div>
       </section>
 
@@ -175,7 +175,7 @@ export default function KimBorgerligAfsked() {
             },
             {
               q: "Kan en borgerlig afsked foregå i en kirke?",
-              a: "Nej, kirkerne er forbeholdt kirkelige ceremonier med præst. Sammen finder vi et andet sted til afskeden, der passer jer bedst.",
+              a: "Nej, kirkerne er forbeholdt kirkelige ceremonier med præst.",
             },
             {
               q: "Kan en borgerlig ceremoni kombineres med askespredning?",
@@ -216,11 +216,11 @@ export default function KimBorgerligAfsked() {
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
           <h2 style={{ ...s.h2, textAlign: "center" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", marginBottom: "32px" }}>
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "36px", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(17px, 2vw, 19px)", fontWeight: 600, color: "#2F3E46", textAlign: "center", lineHeight: 1.6 }}>
-            Ring trygt til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
+            Ring til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
           </p>
         </div>
       </section>

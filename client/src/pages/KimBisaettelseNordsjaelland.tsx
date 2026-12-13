@@ -20,7 +20,7 @@ const s = {
 const FAQ = [
   { question: "Hvad koster en bisættelse i Nordsjælland?", answer: "Hos mig koster en bisættelse med ceremoni fra 14.995 kr. En bisættelse uden ceremoni koster 9.995 kr. I kan altid se udgifter oveni på prissiden." },
   { question: "Hvor lang tid går der fra dødsfald til bisættelse?", answer: "Hovedreglen er senest 8 dage efter dødsfaldet. Fristen kan forlænges til 14 dage, når afdøde opbevares på køl. Jeg holder øje med fristerne for jer." },
-  { question: "Kan vi selv vælge, hvor ceremonien skal være?", answer: "Det taler vi om i samtalen. Ligger kirken uden for jeres sogn, er det præsten og sognet, der afgør, om det kan lade sig gøre. Sammen finder vi det sted til afskeden, der passer jer bedst." },
+  { question: "Kan vi selv vælge, hvor ceremonien skal være?", answer: "Det taler vi om i samtalen. Ligger kirken uden for jeres sogn, er det præsten og sognet, der afgør, om det kan lade sig gøre." },
 ];
 
 export default function KimBisaettelseNordsjaelland() {
@@ -115,11 +115,11 @@ export default function KimBisaettelseNordsjaelland() {
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
           <h2 style={{ ...s.h2, textAlign: "center" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", marginBottom: "32px" }}>
-            Har I det bedre med at skrive end at ringe? Skriv et par linjer herunder – det behøver hverken være langt eller velformuleret. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "36px", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(17px, 2vw, 19px)", fontWeight: 600, color: "#2F3E46", textAlign: "center", lineHeight: 1.6 }}>
-            Ring trygt til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
+            Ring til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a>
           </p>
         </div>
       </section>
