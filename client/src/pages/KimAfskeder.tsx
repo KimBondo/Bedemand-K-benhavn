@@ -134,7 +134,7 @@ export default function KimAfskeder() {
             {
               title: "Askespredning",
               tag: "Naturlig",
-              desc: "Asken spredes over åbent hav. Asken spredes over åbent hav i stedet for at blive sat ned på en kirkegård.",
+              desc: "Asken spredes over åbent hav i stedet for at blive sat ned på en kirkegård.",
               details: ["Tilvalg til bisættelse med eller uden ceremoni", "Asken spredes over åbent hav", "Kan kombineres med ceremoni", "Grundforløb fra 9.995 kr."],
               href: "/askespredning/",
               linkText: "Læs om askespredning",

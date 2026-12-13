@@ -337,7 +337,7 @@ export default function KimProdukter() {
             Ønsker I en papkiste, er Orbit lavet af ReBoard, som har 80 % færre træfibre end materialet i en traditionel kiste. Den kan printes i alle farver og motiver – også helt sort.
           </p>
           <p style={{ ...s.body, maxWidth: "680px", marginBottom: 0 }}>
-            I behøver ikke vide, hvad I vil vælge, før I ringer. Det taler vi om, når I ringer.
+            I behøver ikke vide, hvad I vil vælge, før I ringer.
           </p>
         </div>
       </section>
