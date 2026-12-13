@@ -100,7 +100,7 @@ export default function KimBegravelseshjaelp() {
           Opdateret <time dateTime="2026-11-26">november 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 40px", lineHeight: 1.7 }}>
-          En afsked koster penge, og det kan føles som én bekymring for meget lige nu. Mange ved ikke, at der kan søges offentlig støtte. Jeg søger den for jer som en del af mit arbejde.
+          Mange ved ikke, at der kan søges offentlig støtte. Jeg søger den for jer som en del af mit arbejde.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
           Ring til mig på 28 14 60 11
@@ -146,7 +146,7 @@ export default function KimBegravelseshjaelp() {
             Alle afdøde, der er omfattet af dansk sygesikring, kan have ret til begravelseshjælp. Var afdøde født før 1. april 1957, udbetales der altid mindst 1.050 kr. – uanset formue. For øvrige afhænger tilskuddet af formuen på tidspunktet for dødsfaldet – både afdødes og en eventuel ægtefælles. Det er Udbetaling Danmark, der træffer afgørelsen.
           </p>
           <p style={s.body}>
-            Begravelseshjælpen søges via Udbetaling Danmark. Jeg søger den for jer som en del af mit arbejde, så I ikke selv skal stå med det i en svær tid.
+            Begravelseshjælpen søges via Udbetaling Danmark. Jeg søger den for jer som en del af mit arbejde, så I ikke selv skal gøre det.
           </p>
 
           <div style={{ background: "#fff", padding: "32px", borderRadius: "3px", border: "1px solid #e0dcd6", marginTop: "16px" }}>

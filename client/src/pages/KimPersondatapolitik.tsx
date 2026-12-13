@@ -132,7 +132,7 @@ export default function KimPersondatapolitik() {
 
           <h3 style={s.h3}>Oplysninger om afdøde</h3>
           <p style={s.body}>
-            I Danmark gælder databeskyttelsesreglerne som udgangspunkt også for oplysninger om afdøde i 10 år efter dødsfaldet. Jeg behandler oplysninger om afdøde og pårørende med omhu og fortrolighed.
+            I Danmark gælder databeskyttelsesreglerne som udgangspunkt også for oplysninger om afdøde i 10 år efter dødsfaldet. Jeg behandler oplysninger om afdøde og pårørende fortroligt.
           </p>
         </div>
       </section>

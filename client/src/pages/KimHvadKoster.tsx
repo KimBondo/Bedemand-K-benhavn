@@ -88,7 +88,7 @@ export default function KimHvadKoster() {
           Hvad koster en begravelse eller bisættelse?
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "660px", margin: "0 auto", lineHeight: 1.7 }}>
-          Det er helt naturligt at tænke på, hvad det kommer til at koste – også midt i sorgen. Prisen afhænger af, hvilken afsked I ønsker, og jeg gennemgår både min pris og de udgifter, der ikke går til mig, før I beslutter noget.
+          Prisen afhænger af, hvilken afsked I ønsker, og jeg gennemgår både min pris og de udgifter, der ikke går til mig, før I beslutter noget.
         </p>
         <div style={{ marginTop: "24px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>

@@ -246,10 +246,10 @@ export default function KimProdukter() {
       <section className="hero-opkald hero-kompakt" style={{ background: "#F9F8F6", padding: "72px 32px 56px", textAlign: "center" }}>
         <p style={s.label}>Kister · Urner</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "760px", margin: "0 auto 24px" }}>
-          Kister og urner – vælg med ro og overblik
+          Kister og urner
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "600px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Her finder I mit udvalg af kister og urner med gennemsigtige priser. I behøver ikke at have valgt på forhånd – vi finder sammen en løsning, der passer til den, I har mistet, og til jer. Se også <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>alle mine priser</a>.
+          Her finder I mit udvalg af kister og urner med priser. I behøver ikke at have valgt på forhånd – vi finder sammen en løsning, der passer til den, I har mistet, og til jer. Se også <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>alle mine priser</a>.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "14px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>Ring til mig på 28 14 60 11</a>
       </section>
@@ -260,7 +260,7 @@ export default function KimProdukter() {
           <p style={s.label}>Kister</p>
           <h2 style={{ ...s.h2, marginBottom: "12px" }}>Kister til begravelse og kremering</h2>
           <p style={{ ...s.body, maxWidth: "640px", marginBottom: "48px" }}>
-            Jeg har valgt kisterne med omhu, så der er noget, der passer til de fleste. I behøver ikke beslutte noget her og nu – har I spørgsmål til en bestemt kiste, er I velkomne til at ringe.
+            Her er de kister og urner, jeg tilbyder. I behøver ikke beslutte noget her og nu – har I spørgsmål til en bestemt kiste, er I velkomne til at ringe.
           </p>
           <div
             style={{
@@ -337,7 +337,7 @@ export default function KimProdukter() {
             Ønsker I en papkiste, er Orbit lavet af ReBoard, som har 80 % færre træfibre end materialet i en traditionel kiste. Den kan printes i alle farver og motiver – også helt sort.
           </p>
           <p style={{ ...s.body, maxWidth: "680px", marginBottom: 0 }}>
-            I behøver ikke vide, hvad I vil vælge, før I ringer. Det taler vi om i ro og mag.
+            I behøver ikke vide, hvad I vil vælge, før I ringer. Det taler vi om, når I ringer.
           </p>
         </div>
       </section>

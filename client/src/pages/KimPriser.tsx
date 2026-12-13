@@ -151,7 +151,7 @@ export default function KimPriser() {
         <section style={{ paddingTop: "56px", marginBottom: "56px" }}>
           <h2 style={s.h2}>Derfor står priserne her</h2>
           <p style={s.body}>
-            Jeg vil gerne, at I kan se, hvad en afsked koster, før I ringer – i ro og i jeres eget tempo.
+            Jeg vil gerne, at I kan se, hvad en afsked koster, før I ringer.
           </p>
           <p style={{ ...s.body, fontWeight: 600, color: "#2F3E46" }}>
             Her står mine priser, mine tillæg og de udgifter, jeg ikke selv bestemmer over. Jeg regner det hele sammen med jer, inden I beslutter jer.
@@ -452,7 +452,7 @@ export default function KimPriser() {
         <section style={{ marginBottom: "56px" }}>
           <h2 style={s.h2}>Dødsannoncer</h2>
           <p style={s.body}>
-            Jeg hjælper gerne med indrykning af dødsannonce i trykte aviser og på portalen Afdøde.dk – så I ikke skal bekymre jer om det praktiske i en i forvejen svær tid.
+            Jeg hjælper gerne med indrykning af dødsannonce i trykte aviser og på portalen Afdøde.dk, så I ikke selv skal gøre det.
           </p>
           <p style={s.body}>
             Udarbejdelse af dødsannonce er inkluderet i mit honorar. Avisens pris for indrykning kommer oveni.

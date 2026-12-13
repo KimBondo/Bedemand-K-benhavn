@@ -26,7 +26,7 @@ export default function KimMinSidsteVilje() {
       />
       <SchemaOrg
         type="LocalBusiness"
-        article={{ headline: "Min Sidste Vilje – planlæg afskeden i ro", url: "https://www.bedemandkobenhavn.dk/min-sidste-vilje/", dateModified: "2026-09-29" }}
+        article={{ headline: "Min Sidste Vilje", url: "https://www.bedemandkobenhavn.dk/min-sidste-vilje/", dateModified: "2026-09-29" }}
         breadcrumbs={[
           { name: "Forside", url: "https://www.bedemandkobenhavn.dk/" },
           { name: "Min Sidste Vilje", url: "https://www.bedemandkobenhavn.dk/min-sidste-vilje/" },
@@ -77,7 +77,7 @@ export default function KimMinSidsteVilje() {
       <section className="hero-opkald hero-kompakt" style={{ background: "#F9F8F6", padding: "72px 32px 56px", textAlign: "center" }}>
         <p style={s.label}>Hjemmebesøg uden beregning</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
-          Min Sidste Vilje – planlæg afskeden i ro
+          Min Sidste Vilje
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "14px", color: "#5a7a6a", margin: "-8px auto 24px", letterSpacing: "0.02em" }}>
           Opdateret <time dateTime="2026-09-29">september 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
@@ -100,7 +100,7 @@ export default function KimMinSidsteVilje() {
             Jeg kommer gerne hjem til jer. Passer det bedre, kan vi også tage samtalen over telefon eller video. Det tager omkring en time, det er uden beregning, og I forpligter jer ikke til noget bagefter.
           </p>
           <p style={s.body}>
-            Vi går ønskerne igennem i roligt tempo. I behøver ikke have taget stilling til noget på forhånd – det er netop det, samtalen er til.
+            Vi går ønskerne igennem sammen. I behøver ikke have taget stilling til noget på forhånd – det er netop det, samtalen er til.
           </p>
 
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Det taler vi om</h3>

@@ -127,7 +127,7 @@ export default function KimBisaettelse() {
             margin: "0 auto 24px",
           }}
         >
-          Bisættelse – en værdig afsked med urne
+          Bisættelse med urne
         </h1>
         <p
           style={{
@@ -138,7 +138,7 @@ export default function KimBisaettelse() {
             margin: "0 auto 40px",
           }}
         >
-          En bisættelse er den mest valgte afskedsform i Danmark. Jeg hjælper jer roligt og nærværende gennem hele forløbet – fra den første samtale, til urnen har fundet sit sted.
+          En bisættelse er den mest valgte afskedsform i Danmark. Jeg hjælper jer, fra I ringer, til alt er på plads.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a
@@ -202,10 +202,10 @@ export default function KimBisaettelse() {
           En bisættelse er en afskedsform med eller uden en ceremoni først. Bagefter samles asken i en urne, som familien efterfølgende kan vælge at nedsætte på en kirkegård, bruge til <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>askespredning over havet</a> eller tage med til udlandet.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          Mange vælger en bisættelse frem for en <a href="/begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>begravelse med kiste i jorden</a>, fordi den giver flere muligheder for, hvor urnen eller asken skal være – på en kirkegård, ved havet eller i udlandet. Det er ikke en mindre personlig afsked – bare en anden måde at sige farvel på.
+          Mange vælger en bisættelse frem for en <a href="/begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>begravelse med kiste i jorden</a>, fordi den giver flere muligheder for, hvor urnen eller asken skal være – på en kirkegård, ved havet eller i udlandet.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Jeg lægger samme omsorg og nærvær i en bisættelse som i alle andre afskeder. Ceremonien kan være kirkelig eller borgerlig, og den kan tilpasses afdødes og familiens ønsker.
+          Ceremonien kan være kirkelig eller borgerlig, og den kan tilpasses afdødes og familiens ønsker.
         </p>
       </section>
 
@@ -235,7 +235,7 @@ export default function KimBisaettelse() {
           {
             num: "2",
             title: "Kisteilægning",
-            text: "Afdøde lægges i kisten med omsorg og værdighed. I kan vælge at være til stede ved kisteilægningen, hvis det føles rigtigt.",
+            text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede ved kisteilægningen, hvis I ønsker det.",
           },
           {
             num: "3",

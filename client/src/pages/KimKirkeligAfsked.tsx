@@ -157,7 +157,7 @@ export default function KimKirkeligAfsked() {
           <p style={s.label}>Det praktiske</p>
           <h2 style={s.h2}>Hvad hjælper jeg med?</h2>
           <p style={s.body}>
-            Jeg tager mig af al kontakt til kirken og præsten, så I ikke selv skal stå med de praktiske opkald i en svær tid. Vi aftaler tidspunkt, salmer og ceremoniens indhold i fællesskab – og jeg sørger for, at alt er koordineret på dagen.
+            Jeg tager mig af al kontakt til kirken og præsten, så I ikke selv skal gøre det. Vi aftaler tidspunkt, salmer og ceremoniens indhold i fællesskab – og jeg sørger for, at alt er koordineret på dagen.
           </p>
           <ul style={{ paddingLeft: "24px", marginBottom: "32px" }}>
             {[
