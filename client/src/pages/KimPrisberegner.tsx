@@ -396,7 +396,7 @@ export default function KimPrisberegner() {
               </p>
               {!!addons["efter-16"] && (
                 <p style={{ ...s.body, fontSize: "14px", color: "#5a7a6a", maxWidth: "560px", margin: "12px auto 0" }}>
-                  Afdøde kan ofte blive, hvor hun eller han er, til næste morgen, så bortfalder tillægget på 800 kr.
+                  Afdøde kan ofte blive, hvor hun eller han er, til næste morgen. Så bortfalder tillægget på 800 kr.
                 </p>
               )}
               <p style={{ ...s.body, fontSize: "15px", marginTop: "24px", fontStyle: "italic" }}>

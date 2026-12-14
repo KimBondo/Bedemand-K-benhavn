@@ -98,7 +98,7 @@ export default function KimHuskeliste() {
           Opdateret <time dateTime="2026-09-28">september 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 40px", lineHeight: 1.7 }}>
-          Når I mister en, I holder af, er der praktiske ting, der skal ordnes midt i sorgen. Her er listen, og hvad jeg tager mig af for jer.
+          Når I mister en, I holder af, er der praktiske ting, der skal ordnes midt i sorgen. Her er listen og hvad jeg tager mig af for jer.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
           Ring til mig på 28 14 60 11
@@ -121,7 +121,7 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Begravelse, bisættelse eller askespredning?</h3>
           <p style={s.body}>
-            Der skal tages stilling til, hvordan afskeden skal foregå, og om der skal være en ceremoni. Skal det være en <a href="/kirkelig-afsked/" style={s.link}>kirkelig</a> eller <a href="/borgerlig-afsked/" style={s.link}>borgerlig</a> ceremoni, eller en <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>? Økonomi spiller også en rolle, se <a href="/priser/" style={s.link}>mine priser</a> for et realistisk overblik.
+            Der skal tages stilling til, hvordan afskeden skal foregå, og om der skal være en ceremoni. Skal det være en <a href="/kirkelig-afsked/" style={s.link}>kirkelig</a> eller <a href="/borgerlig-afsked/" style={s.link}>borgerlig</a> ceremoni, eller en <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>? Økonomi spiller også en rolle. Se <a href="/priser/" style={s.link}>mine priser</a> for et realistisk overblik.
           </p>
 
           <h3 style={s.h3}>Anmodning om begravelse eller ligbrænding</h3>
@@ -149,7 +149,7 @@ export default function KimHuskeliste() {
               "Tidspunkt for ceremoni i kapel eller kirke",
               "Evt. samtale med præst",
               "Valg af gravsted på kirkegård",
-              "Evt. aftale om gravsten med stenhugger, jeg hjælper gerne med kontakt",
+              "Evt. aftale om gravsten med stenhugger. Jeg hjælper gerne med kontakt",
               "Blomster til ceremonien",
               "Evt. dødsannonce",
               "6 personer til at bære kisten, hvis kisten ikke skal blive stående",
