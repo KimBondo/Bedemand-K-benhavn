@@ -89,7 +89,7 @@ export default function KimMindeord() {
           Opdateret <time dateTime="2026-10-19">oktober 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Mange får til opgave at sige et par ord ved kisten – og ved ikke, hvor de skal begynde. Det behøver ikke være langt eller poleret. Det vigtigste er, at det er jeres egne ord.
+          Mange får til opgave at sige et par ord ved kisten, og ved ikke, hvor de skal begynde. Det behøver ikke være langt eller poleret. Det vigtigste er, at det er jeres egne ord.
         </p>
       </section>
 
@@ -120,7 +120,7 @@ export default function KimMindeord() {
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
           <h2 style={s.h2}>Gode råd, før I skal stå der</h2>
           <p style={s.body}>
-            Skriv talen ned, og læs den højt for en anden dagen før. Print den med stor skrift. Det er helt i orden at stoppe op og trække vejret – eller at bede en anden om at læse den op. Taler I flere, så aftal på forhånd, hvem der siger hvad, så I ikke fortæller de samme historier. Ved en <a href="/kirkelig-afsked/" style={s.link}>kirkelig afsked</a> aftaler I med præsten, hvornår i ceremonien mindeordene skal være. Ved en <a href="/borgerlig-afsked/" style={s.link}>borgerlig afsked</a> er det jer, der bestemmer rækkefølgen.
+            Skriv talen ned, og læs den højt for en anden dagen før. Print den med stor skrift. Det er helt i orden at stoppe op og trække vejret, eller at bede en anden om at læse den op. Taler I flere, så aftal på forhånd, hvem der siger hvad, så I ikke fortæller de samme historier. Ved en <a href="/kirkelig-afsked/" style={s.link}>kirkelig afsked</a> aftaler I med præsten, hvornår i ceremonien mindeordene skal være. Ved en <a href="/borgerlig-afsked/" style={s.link}>borgerlig afsked</a> er det jer, der bestemmer rækkefølgen.
           </p>
           <p style={{ ...s.body, marginBottom: 0 }}>
             Vil I have hjælp, kan vi tale det igennem sammen, når vi planlægger afskeden.

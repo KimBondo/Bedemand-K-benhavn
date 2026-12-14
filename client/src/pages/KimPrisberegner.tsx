@@ -74,7 +74,7 @@ const ADDONS = [
   { id: "ceremonileder", label: "Ceremonileder ved borgerlig ceremoni", price: 2500, ca: true, ikkeVed: "uden" },
   { id: "privat-hjem", label: "Afhentning i et privat hjem", price: 1200 },
   // Tillæg pr. udkald uden for normal arbejdstid (kun kørsel har tillæg) – kan vælges flere gange
-  { id: "efter-16", label: "Kørsel efter kl. 16, i weekenden eller på en helligdag", price: 800, quantity: true, note: "800 kr. pr. udkald – fx en afhentning om aftenen eller en bisættelse om lørdagen. Der er kun tillæg på kørslen. Vælg antallet af udkald." },
+  { id: "efter-16", label: "Kørsel efter kl. 16, i weekenden eller på en helligdag", price: 800, quantity: true, note: "800 kr. pr. udkald, fx en afhentning om aftenen eller en bisættelse om lørdagen. Der er kun tillæg på kørslen. Vælg antallet af udkald." },
 ] as const;
 
 /** Kørselsvilkår: se lib/koersel.ts. Km ud over 25 regner jeg ud, når forløbet er kendt. */
@@ -208,7 +208,7 @@ export default function KimPrisberegner() {
           Hvad koster det cirka?
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Her kan I se, hvad det cirka kommer til at koste. Det er et vejledende overslag ud fra mine priser – det præcise regnestykke laver jeg sammen med jer, inden I beslutter noget.
+          Her kan I se, hvad det cirka kommer til at koste. Det er et vejledende overslag ud fra mine priser. Det præcise regnestykke laver jeg sammen med jer, inden I beslutter noget.
         </p>
       </section>
 
@@ -238,7 +238,7 @@ export default function KimPrisberegner() {
             <>
               <h2 style={s.h2}>2. {medUrne ? "Hvilken kiste og urne?" : "Hvilken kiste?"}</h2>
               <p style={{ ...s.body, fontSize: "15px", color: "#5a7a6a" }}>
-                {base === "uden" ? "Prisen er med en umalet basiskiste. Vælger I en anden kiste, betaler I kun forskellen." : "Prisen er med en klassisk hvid kiste. Vælger I en anden kiste, betaler I kun forskellen – og vælger I den umalede basiskiste, bliver prisen 1.000 kr. lavere."}{" "}
+                {base === "uden" ? "Prisen er med en umalet basiskiste. Vælger I en anden kiste, betaler I kun forskellen." : "Prisen er med en klassisk hvid kiste. Vælger I en anden kiste, betaler I kun forskellen, og vælger I den umalede basiskiste, bliver prisen 1.000 kr. lavere."}{" "}
                 <a href="/produkter/" style={s.link}>Se kisterne med billeder</a>
               </p>
               <div style={{ display: "grid", gap: "12px", marginBottom: "40px" }}>
@@ -396,7 +396,7 @@ export default function KimPrisberegner() {
               </p>
               {!!addons["efter-16"] && (
                 <p style={{ ...s.body, fontSize: "14px", color: "#5a7a6a", maxWidth: "560px", margin: "12px auto 0" }}>
-                  Afdøde kan ofte blive, hvor hun eller han er, til næste morgen – så bortfalder tillægget på 800 kr.
+                  Afdøde kan ofte blive, hvor hun eller han er, til næste morgen. Så bortfalder tillægget på 800 kr.
                 </p>
               )}
               <p style={{ ...s.body, fontSize: "15px", marginTop: "24px", fontStyle: "italic" }}>
@@ -427,7 +427,7 @@ export default function KimPrisberegner() {
           )}
           {!base && (
             <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", textAlign: "center", margin: "0 0 24px" }}>
-              Vælg først en pakke i beregneren ovenfor – eller i feltet «Valgt pakke» herunder.
+              Vælg først en pakke i beregneren ovenfor, eller i feltet «Valgt pakke» herunder.
             </p>
           )}
           <ContactForm
@@ -439,7 +439,7 @@ export default function KimPrisberegner() {
             vejledendePris={base ? total : undefined}
           />
           <div style={{ marginTop: "36px", paddingTop: "28px", borderTop: "1px solid #e0dcd6", textAlign: "center", fontFamily: "'Open Sans', sans-serif" }}>
-            <p style={{ fontSize: "15px", color: "#3d4f5a", margin: "0 0 14px" }}>Vil I hellere bare ringes op – uden overslag?</p>
+            <p style={{ fontSize: "15px", color: "#3d4f5a", margin: "0 0 14px" }}>Vil I hellere bare ringes op, uden overslag?</p>
             <RingMigOpKnap style={{ background: "transparent", color: "#2F3E46", border: "1.5px solid #b0b8bc", borderRadius: "3px", padding: "12px 24px", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px" }} />
             <p style={{ marginTop: "18px", fontSize: "14px", color: "#3D6B4F" }}>
               eller ring direkte på <a href="tel:+4528146011" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>28 14 60 11</a>

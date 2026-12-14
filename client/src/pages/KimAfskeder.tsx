@@ -216,7 +216,7 @@ export default function KimAfskeder() {
           Usikker på, hvad I skal vælge?
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          De fleste har aldrig stået i det her før. I behøver ikke vide det hele, før I ringer – jeg lytter først, og så finder vi ud af det sammen.
+          De fleste har aldrig stået i det her før. I behøver ikke vide det hele, før I ringer. Jeg lytter først, og så finder vi ud af det sammen.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "40px" }}>
           Ring til mig, skriv en besked, eller kig på <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>prissiden</a> for at få et overblik over, hvad de forskellige afskeder koster. Jeg gennemgår alle udgifter med jer på forhånd.

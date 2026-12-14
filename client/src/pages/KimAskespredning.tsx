@@ -157,9 +157,9 @@ export default function KimAskespredning() {
         </p>
         <div style={{ display: "grid", gap: "20px" }}>
           {[
-            { title: "Afdødes ønske", text: "Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det – fx i Min Sidste Vilje, et testamente eller et brev. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne til den vurdering. Reglerne står i begravelsesloven § 3, stk. 3." },
+            { title: "Afdødes ønske", text: "Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det, fx i Min Sidste Vilje, et testamente eller et brev. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne til den vurdering. Reglerne står i begravelsesloven § 3, stk. 3." },
             { title: "Kirkegård eller hav", text: "Asken skal enten nedsættes på en kirkegård eller spredes over åbent hav. Den må ikke opbevares hjemme." },
-            { title: "Åbent hav", text: "Asken skal spredes over åbent hav eller større fjorde og bugter – ikke i søer eller vandløb. Spredningen bør ske langt nok ude til, at asken ikke driver tilbage til land." },
+            { title: "Åbent hav", text: "Asken skal spredes over åbent hav eller større fjorde og bugter, ikke i søer eller vandløb. Spredningen bør ske langt nok ude til, at asken ikke driver tilbage til land." },
             { title: "Urnen må ikke efterlades", text: "Det er ikke tilladt at efterlade urnen i havet. Asken spredes, og urnen tages med tilbage og bortskaffes." },
             { title: "", text: "Askespredningen skal foregå diskret og uden at tiltrække unødig opmærksomhed." },
           ].map((rule, i) => (

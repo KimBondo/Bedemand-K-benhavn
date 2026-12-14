@@ -98,7 +98,7 @@ export default function KimHuskeliste() {
           Opdateret <time dateTime="2026-09-28">september 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 40px", lineHeight: 1.7 }}>
-          Når I mister en, I holder af, er der praktiske ting, der skal ordnes midt i sorgen. Her er listen – og hvad jeg tager mig af for jer.
+          Når I mister en, I holder af, er der praktiske ting, der skal ordnes midt i sorgen. Her er listen og hvad jeg tager mig af for jer.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
           Ring til mig på 28 14 60 11
@@ -116,12 +116,12 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Læge og dødsattest</h3>
           <p style={s.body}>
-            Det første, der skal ske, er, at en læge konstaterer dødsfaldet og udsteder en dødsattest. Sker dødsfaldet på hospital eller hospice, sørger personalet for det. Sker det i hjemmet, ringer I til egen læge – eller til 1813 uden for lægens åbningstid. Når I er klar, henter jeg afdøde og bringer hende eller ham til et kapel.
+            Det første, der skal ske, er, at en læge konstaterer dødsfaldet og udsteder en dødsattest. Sker dødsfaldet på hospital eller hospice, sørger personalet for det. Sker det i hjemmet, ringer I til egen læge, eller til 1813 uden for lægens åbningstid. Når I er klar, henter jeg afdøde og bringer hende eller ham til et kapel.
           </p>
 
           <h3 style={s.h3}>Begravelse, bisættelse eller askespredning?</h3>
           <p style={s.body}>
-            Der skal tages stilling til, hvordan afskeden skal foregå – og om der skal være en ceremoni. Skal det være en <a href="/kirkelig-afsked/" style={s.link}>kirkelig</a> eller <a href="/borgerlig-afsked/" style={s.link}>borgerlig</a> ceremoni, eller en <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>? Økonomi spiller også en rolle – se <a href="/priser/" style={s.link}>mine priser</a> for et realistisk overblik.
+            Der skal tages stilling til, hvordan afskeden skal foregå, og om der skal være en ceremoni. Skal det være en <a href="/kirkelig-afsked/" style={s.link}>kirkelig</a> eller <a href="/borgerlig-afsked/" style={s.link}>borgerlig</a> ceremoni, eller en <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>? Økonomi spiller også en rolle. Se <a href="/priser/" style={s.link}>mine priser</a> for et realistisk overblik.
           </p>
 
           <h3 style={s.h3}>Anmodning om begravelse eller ligbrænding</h3>
@@ -131,7 +131,7 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Mindesamvær</h3>
           <p style={s.body}>
-            Mange ønsker at holde et mindesamvær efter ceremonien – til en kop kaffe og kage, eller noget andet. Det aftaler I selv med det ønskede sted (café, restaurant, sognehus o.l.). Jeg hjælper gerne med at koordinere.
+            Mange ønsker at holde et mindesamvær efter ceremonien, til en kop kaffe og kage, eller noget andet. Det aftaler I selv med det ønskede sted (café, restaurant, sognehus o.l.). Jeg hjælper gerne med at koordinere.
           </p>
         </div>
       </section>
@@ -149,7 +149,7 @@ export default function KimHuskeliste() {
               "Tidspunkt for ceremoni i kapel eller kirke",
               "Evt. samtale med præst",
               "Valg af gravsted på kirkegård",
-              "Evt. aftale om gravsten med stenhugger – jeg hjælper gerne med kontakt",
+              "Evt. aftale om gravsten med stenhugger. Jeg hjælper gerne med kontakt",
               "Blomster til ceremonien",
               "Evt. dødsannonce",
               "6 personer til at bære kisten, hvis kisten ikke skal blive stående",
@@ -159,7 +159,7 @@ export default function KimHuskeliste() {
             ))}
           </ul>
           <p style={{ ...s.body, marginTop: "8px" }}>
-            I Danmark skal en begravelse eller bisættelse normalt finde sted senest 8 dage efter dødsfaldet – dødsdagen tæller med. Kirkegården kan forlænge fristen til 14 dage, når afdøde opbevares på køl, og det er almindeligt i praksis. Jeg holder øje med fristerne for jer.{" "}
+            I Danmark skal en begravelse eller bisættelse normalt finde sted senest 8 dage efter dødsfaldet. Dødsdagen tæller med. Kirkegården kan forlænge fristen til 14 dage, når afdøde opbevares på køl, og det er almindeligt i praksis. Jeg holder øje med fristerne for jer.{" "}
             <a href="https://www.borger.dk/sundhed-og-sygdom/doedsfald--hospice-og-behandlingstestamente/Begravelse" target="_blank" rel="noopener noreferrer" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Læs reglerne på borger.dk</a>
           </p>
         </div>
@@ -178,12 +178,12 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Skifteretten</h3>
           <p style={s.body}>
-            Når sognet har godkendt anmodningen om begravelse eller ligbrænding, får skifteretten besked om dødsfaldet og kontakter den pårørende, der er anført som kontaktperson. I behøver normalt ikke foretage jer noget aktivt, før I bliver kontaktet – det sker typisk via Digital Post (e-Boks).
+            Når sognet har godkendt anmodningen om begravelse eller ligbrænding, får skifteretten besked om dødsfaldet og kontakter den pårørende, der er anført som kontaktperson. I behøver normalt ikke foretage jer noget aktivt, før I bliver kontaktet. Det sker typisk via Digital Post (e-Boks).
           </p>
 
           <h3 style={s.h3}>Bank og pengeinstitut</h3>
           <p style={s.body}>
-            Afdødes pengeinstitut modtager automatisk besked fra folkeregistret, og alle konti – inkl. fælleskonti – vil blive spærret. Tag kontakt til banken for at aftale adgang til den nødvendige økonomi. De fleste banker accepterer, at begravelsesudgifter betales via afdødes konto, hvis der er midler.
+            Afdødes pengeinstitut modtager automatisk besked fra folkeregistret, og alle konti, inkl. fælleskonti, vil blive spærret. Tag kontakt til banken for at aftale adgang til den nødvendige økonomi. De fleste banker accepterer, at begravelsesudgifter betales via afdødes konto, hvis der er midler.
           </p>
 
           <h3 style={s.h3}>Efterlevelsespension og -hjælp</h3>
@@ -226,7 +226,7 @@ export default function KimHuskeliste() {
           <p style={s.stepNum}>5</p>
           <h2 style={s.h2}>Betaling af begravelsesudgifter</h2>
           <p style={s.body}>
-            Det er den person, der bestiller begravelsen, der hæfter for betalingen – ikke skifteretten. Skifteretten sørger for, at udgifterne indgår i boet, så den, der har betalt, kan blive godtgjort.
+            Det er den person, der bestiller begravelsen, der hæfter for betalingen, ikke skifteretten. Skifteretten sørger for, at udgifterne indgår i boet, så den, der har betalt, kan blive godtgjort.
           </p>
           <p style={s.body}>
             Typiske udgifter, der skal betales: bedemand, kirkegård, mindesamvær og blomster. Jeg gennemgår alle udgifter med jer på forhånd.
@@ -254,7 +254,7 @@ export default function KimHuskeliste() {
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
           <h2 style={s.h2}>Sorg og støtte efter afskeden</h2>
           <p style={{ ...s.body, marginBottom: 0 }}>
-            Sorgen holder ikke op, når afskeden er overstået. Har I brug for nogen at tale med, kan I finde viden og hjælp hos Det Nationale Sorgcenter på <a href="https://sorgcenter.dk/" target="_blank" rel="noopener" style={s.link}>sorgcenter.dk</a>. Mange sogne har også sorggrupper – spørg i sognet. I er velkomne til at ringe til mig, også længe efter.
+            Sorgen holder ikke op, når afskeden er overstået. Har I brug for nogen at tale med, kan I finde viden og hjælp hos Det Nationale Sorgcenter på <a href="https://sorgcenter.dk/" target="_blank" rel="noopener" style={s.link}>sorgcenter.dk</a>. Mange sogne har også sorggrupper. Spørg i sognet. I er velkomne til at ringe til mig, også længe efter.
           </p>
         </div>
       </section>

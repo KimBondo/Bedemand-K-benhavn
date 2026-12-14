@@ -23,11 +23,11 @@ const s = {
 const FAQ = [
   { q: "Søger vi selv, eller hjælper du med det?", a: "Jeg søger den for jer som en del af mit arbejde. I behøver ikke selv stå med det." },
   { q: "Hvor søger man begravelseshjælp?", a: "Begravelseshjælp søges hos Udbetaling Danmark, digitalt via borger.dk. Jeg søger den for jer, når I har givet mig en fuldmagt." },
-  { q: "Får pensionister begravelseshjælp?", a: "Ja, på samme vilkår som alle andre. Var afdøde født før 1. april 1957, udbetales der altid mindst 1.050 kr. – uanset formue." },
+  { q: "Får pensionister begravelseshjælp?", a: "Ja, på samme vilkår som alle andre. Var afdøde født før 1. april 1957, udbetales der altid mindst 1.050 kr., uanset formue." },
   { q: "Hvornår udbetales begravelseshjælpen?", a: "Når I har givet mig en fuldmagt, søger jeg hjælpen hos Udbetaling Danmark og trækker beløbet fra på fakturaen, så I ikke skal lægge ud. Udbetaling Danmark skal bruge dokumentation fra skifteretten om boet, og de behandler normalt sagen inden for en måned, når papirerne er på plads." },
-  { q: "Hvad sker der, hvis afdøde havde en stor formue?", a: "Hjælpen nedsættes krone for krone, når formuen er over 22.700 kr. – eller 45.250 kr., hvis afdøde efterlader ægtefælle eller børn under 18 år – og den bortfalder helt over 36.250 kr. henholdsvis 58.800 kr. Udgifter til begravelsen tæller ikke med i formuen. Var afdøde født før 1. april 1957, udbetales der dog altid mindst 1.050 kr. En eventuel ægtefælles formue indgår også i vurderingen. Jeg giver jer et overslag med det samme, men det er Udbetaling Danmark, der træffer afgørelsen." },
-  { q: "Kan man søge begravelseshjælp, hvis afdøde var selvstændig?", a: "Ja, det afgørende er, at afdøde var omfattet af dansk sygesikring – ikke om afdøde var lønmodtager eller selvstændig." },
-  { q: "Er der andre tilskud end det offentlige?", a: 'Ja. Var afdøde medlem af Sygeforsikringen «danmark» i gruppe 1 eller 2 – og blev optaget senest 31. december 2022 – udbetaler «danmark» 1.400 kr. i begravelseshjælp. Beløbet kan betales direkte til mig og trækkes fra fakturaen. Enkelte fagforeninger har også begravelseshjælp.' },
+  { q: "Hvad sker der, hvis afdøde havde en stor formue?", a: "Hjælpen nedsættes krone for krone, når formuen er over 22.700 kr., eller 45.250 kr., hvis afdøde efterlader ægtefælle eller børn under 18 år. Den bortfalder helt over 36.250 kr. henholdsvis 58.800 kr. Udgifter til begravelsen tæller ikke med i formuen. Var afdøde født før 1. april 1957, udbetales der dog altid mindst 1.050 kr. En eventuel ægtefælles formue indgår også i vurderingen. Jeg giver jer et overslag med det samme, men det er Udbetaling Danmark, der træffer afgørelsen." },
+  { q: "Kan man søge begravelseshjælp, hvis afdøde var selvstændig?", a: "Ja, det afgørende er, at afdøde var omfattet af dansk sygesikring, ikke om afdøde var lønmodtager eller selvstændig." },
+  { q: "Er der andre tilskud end det offentlige?", a: 'Ja. Var afdøde medlem af Sygeforsikringen «danmark» i gruppe 1 eller 2 og blev optaget senest 31. december 2022, udbetaler «danmark» 1.400 kr. i begravelseshjælp. Beløbet kan betales direkte til mig og trækkes fra fakturaen. Enkelte fagforeninger har også begravelseshjælp.' },
 ];
 
 export default function KimBegravelseshjaelp() {
@@ -113,12 +113,12 @@ export default function KimBegravelseshjaelp() {
           <p style={s.label}>Satser 2026</p>
           <h2 style={s.h2}>Hvad kan man få i begravelseshjælp?</h2>
           <p style={s.body}>
-            Begravelseshjælp er det offentlige tilskud til en begravelse eller bisættelse. Reglerne er de samme, uanset om afdøde boede i København, Gentofte, Gladsaxe eller et andet sted i landet. Hjælpen afhænger af formuen – både afdødes og en eventuel ægtefælles. I 2026 er satserne:
+            Begravelseshjælp er det offentlige tilskud til en begravelse eller bisættelse. Reglerne er de samme, uanset om afdøde boede i København, Gentofte, Gladsaxe eller et andet sted i landet. Hjælpen afhænger af formuen, både afdødes og en eventuel ægtefælles. I 2026 er satserne:
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "24px", marginBottom: "40px" }}>
             {[
-              { title: "Maksimalt tilskud", amount: "13.550 kr.", note: "Afhænger af formuen – også en eventuel ægtefælles" },
-              { title: "Minimumstilskud", amount: "1.050 kr.", note: "Er afdøde født før 1. april 1957, udbetales mindst dette beløb – uanset formue" },
+              { title: "Maksimalt tilskud", amount: "13.550 kr.", note: "Afhænger af formuen, også en eventuel ægtefælles" },
+              { title: "Minimumstilskud", amount: "1.050 kr.", note: "Er afdøde født før 1. april 1957, udbetales mindst dette beløb, uanset formue" },
               { title: 'Sygeforsikringen «danmark»', amount: "1.400 kr.", note: "Gruppe 1 og 2, optaget senest 31. december 2022" },
             ].map((item) => (
               <div key={item.title} style={{ background: "#F9F8F6", padding: "28px 24px", borderRadius: "3px", border: "1px solid #e0dcd6", textAlign: "center" }}>
@@ -132,7 +132,7 @@ export default function KimBegravelseshjaelp() {
             Den fulde begravelseshjælp er op til 13.550 kr., og min bisættelse uden ceremoni koster 9.995 kr. Er afdøde berettiget til hele beløbet, kan hjælpen altså dække pakken. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på <a href="/priser/" style={s.link}>prissiden</a>.
           </p>
           <p style={s.body}>
-            Derudover har enkelte fagforeninger fortsat ordninger med begravelseshjælp. Afdødes fagforening kan oplyse om dette – jeg hjælper gerne med at undersøge det.
+            Derudover har enkelte fagforeninger fortsat ordninger med begravelseshjælp. Afdødes fagforening kan oplyse om dette. Jeg hjælper gerne med at undersøge det.
           </p>
         </div>
       </section>
@@ -143,7 +143,7 @@ export default function KimBegravelseshjaelp() {
           <p style={s.label}>Betingelser</p>
           <h2 style={s.h2}>Hvem kan søge begravelseshjælp?</h2>
           <p style={s.body}>
-            Alle afdøde, der er omfattet af dansk sygesikring, kan have ret til begravelseshjælp. Var afdøde født før 1. april 1957, udbetales der altid mindst 1.050 kr. – uanset formue. For øvrige afhænger tilskuddet af formuen på tidspunktet for dødsfaldet – både afdødes og en eventuel ægtefælles. Det er Udbetaling Danmark, der træffer afgørelsen.
+            Alle afdøde, der er omfattet af dansk sygesikring, kan have ret til begravelseshjælp. Var afdøde født før 1. april 1957, udbetales der altid mindst 1.050 kr., uanset formue. For øvrige afhænger tilskuddet af formuen på tidspunktet for dødsfaldet, både afdødes og en eventuel ægtefælles. Det er Udbetaling Danmark, der træffer afgørelsen.
           </p>
           <p style={s.body}>
             Begravelseshjælpen søges via Udbetaling Danmark. Jeg søger den for jer som en del af mit arbejde, så I ikke selv skal gøre det.
@@ -189,7 +189,7 @@ export default function KimBegravelseshjaelp() {
             Hvad koster en begravelse i alt?
           </p>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#3d5260", lineHeight: 1.75, marginBottom: "16px" }}>
-            Begravelseshjælpen dækker en del af udgifterne – men hvad er de samlede udgifter? Se min korte prisvejledning om mine priser, og hvad der kommer oveni.
+            Begravelseshjælpen dækker en del af udgifterne, men hvad er de samlede udgifter? Se min korte prisvejledning om mine priser, og hvad der kommer oveni.
           </p>
           <a href="/hvad-koster-en-begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px" }}>
             Se prisvejledningen

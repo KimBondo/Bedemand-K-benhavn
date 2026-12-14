@@ -23,8 +23,8 @@ const s = {
 
 const FAQ = [
   { question: "Hvem er bedemand i Nordsjælland?", answer: "Jeg hedder Kim Bondo og er selvstændig bedemand. Jeg dækker hele Nordsjælland, København og Storkøbenhavn. Ring til mig på 28 14 60 11." },
-  { question: "Hvad koster en begravelse i Nordsjælland?", answer: "En bisættelse uden ceremoni koster 9.995 kr., en begravelse i kiste fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. Oveni kommer gravsted og eventuel kapelleje, som kommunen eller kirkegården fastsætter. Taksterne er forskellige fra sted til sted – jeg finder dem, der gælder for jer." },
-  { question: "Hvilke kommuner dækker du?", answer: "Gentofte, Lyngby-Taarbæk, Rudersdal, Furesø, Allerød, Hørsholm, Fredensborg, Helsingør, Gribskov, Hillerød, Frederikssund og Halsnæs – og hele København. Bor I lige uden for, så ring alligevel; så finder vi en løsning." },
+  { question: "Hvad koster en begravelse i Nordsjælland?", answer: "En bisættelse uden ceremoni koster 9.995 kr., en begravelse i kiste fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. Oveni kommer gravsted og eventuel kapelleje, som kommunen eller kirkegården fastsætter. Taksterne er forskellige fra sted til sted. Jeg finder dem, der gælder for jer." },
+  { question: "Hvilke kommuner dækker du?", answer: "Gentofte, Lyngby-Taarbæk, Rudersdal, Furesø, Allerød, Hørsholm, Fredensborg, Helsingør, Gribskov, Hillerød, Frederikssund og Halsnæs, og hele København. Bor I lige uden for, så ring alligevel; så finder vi en løsning." },
   { question: "Hvad er begravelseshjælp, og kan jeg søge den?", answer: "Begravelseshjælp er et tilskud fra Udbetaling Danmark. Jeg søger den for jer, og beløbet modregnes direkte på fakturaen, så I ikke skal lægge ud." },
 ];
 
@@ -114,7 +114,7 @@ export default function KimNordsjaelland() {
           Personlig bedemand i Nordsjælland
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "660px", margin: "0 auto 16px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og dækker hele Nordsjælland. Jeg kører selv ud, også om aftenen og i weekenden – og I taler med den samme person hele vejen.
+          Jeg er selvstændig bedemand og dækker hele Nordsjælland. Jeg kører selv ud, også om aftenen og i weekenden, og I taler med den samme person hele vejen.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px", marginBottom: "24px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>Ring til mig på 28 14 60 11</a>
@@ -135,7 +135,7 @@ export default function KimNordsjaelland() {
           <p style={s.label}>Gennemsigtige priser</p>
           <h2 style={s.h2}>Hvad koster en begravelse i Nordsjælland?</h2>
           <p style={{ ...s.body, marginBottom: 0 }}>
-            Mine priser er de samme og står tydeligt på <a href="/priser/" style={s.link}>prissiden</a> – uanset om I bor i Helsingør, Hillerød eller Hundested. Dertil kommer udgifter til gravsted, blomster og kapelleje – <a href="/hvad-koster-en-begravelse/" style={s.link}>læs mere om, hvad der påvirker prisen</a>.
+            Mine priser er de samme og står tydeligt på <a href="/priser/" style={s.link}>prissiden</a>, uanset om I bor i Helsingør, Hillerød eller Hundested. Dertil kommer udgifter til gravsted, blomster og kapelleje. <a href="/hvad-koster-en-begravelse/" style={s.link}>Læs mere om, hvad der påvirker prisen</a>.
           </p>
         </div>
       </section>
@@ -174,7 +174,7 @@ export default function KimNordsjaelland() {
           <p style={s.label}>Dækningsområde</p>
           <h2 style={s.h2}>Jeg dækker følgende områder i Nordsjælland</h2>
           <p style={s.body}>
-            Det gælder alle byer og kommuner i Nordsjælland – herunder:
+            Det gælder alle byer og kommuner i Nordsjælland, herunder:
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px", marginTop: "8px" }}>
             {[
@@ -221,7 +221,7 @@ export default function KimNordsjaelland() {
               { title: "Begravelse", desc: "Kiste i jorden på en kirkegård. Jeg koordinerer med kirkegårdskontor, kordegn og præst.", href: "/begravelse/" },
               { title: "Bisættelse uden ceremoni", desc: "En afsked uden kirkelig eller borgerlig ceremoni. Den enkleste løsning – 9.995 kr.", href: "/afsked-uden-ceremoni/" },
               { title: "Kirkelig afsked", desc: "Ceremoni med præst, salmer og jordpåkastelse.", href: "/kirkelig-afsked/" },
-              { title: "Borgerlig afsked", desc: "Ceremoni uden religiøse ritualer – flere af kapellerne kan bruges uanset tro.", href: "/borgerlig-afsked/" },
+              { title: "Borgerlig afsked", desc: "Ceremoni uden religiøse ritualer. Flere af kapellerne kan bruges uanset tro.", href: "/borgerlig-afsked/" },
               { title: "Askespredning", desc: "Spredning af asken over åbent hav. Fra Nordsjælland er der kort vej til Øresund og Kattegat.", href: "/askespredning/" },
             ].map((item) => (
               <div key={item.title} style={{ background: "#F9F8F6", padding: "28px 24px", borderRadius: "3px", border: "1px solid #e0dcd6" }}>

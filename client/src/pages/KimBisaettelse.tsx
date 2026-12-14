@@ -202,7 +202,7 @@ export default function KimBisaettelse() {
           En bisættelse er en afskedsform med eller uden en ceremoni først. Bagefter samles asken i en urne, som familien efterfølgende kan vælge at nedsætte på en kirkegård, bruge til <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>askespredning over havet</a> eller tage med til udlandet.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          Mange vælger en bisættelse frem for en <a href="/begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>begravelse med kiste i jorden</a>, fordi den giver flere muligheder for, hvor urnen eller asken skal være – på en kirkegård, ved havet eller i udlandet.
+          Mange vælger en bisættelse frem for en <a href="/begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>begravelse med kiste i jorden</a>, fordi den giver flere muligheder for, hvor urnen eller asken skal være: på en kirkegård, ved havet eller i udlandet.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
           Ceremonien kan være kirkelig eller borgerlig, og den kan tilpasses afdødes og familiens ønsker.
@@ -230,7 +230,7 @@ export default function KimBisaettelse() {
           {
             num: "1",
             title: "Første kontakt og planlægning",
-            text: "Vi taler roligt om jeres ønsker – ceremoni, musik, blomster og kiste. I behøver ikke have svar på det hele med det samme. Jeg sørger for kontakten til kirke eller kapel og myndighederne.",
+            text: "Vi taler roligt om jeres ønsker: ceremoni, musik, blomster og kiste. I behøver ikke have svar på det hele med det samme. Jeg sørger for kontakten til kirke eller kapel og myndighederne.",
           },
           {
             num: "2",
@@ -240,7 +240,7 @@ export default function KimBisaettelse() {
           {
             num: "3",
             title: "Ceremonien",
-            text: "Ceremonien holdes typisk i en kirke eller et kapel – sammen finder vi det sted, der passer jer bedst. Den kan være kirkelig med præst eller borgerlig med en taler, I selv vælger.",
+            text: "Ceremonien holdes typisk i en kirke eller et kapel. Sammen finder vi det sted, der passer jer bedst. Den kan være kirkelig med præst eller borgerlig med en taler, I selv vælger.",
           },
           {
             num: "4",
@@ -318,7 +318,7 @@ export default function KimBisaettelse() {
           Kirkelig eller borgerlig bisættelse?
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          En <strong>kirkelig bisættelse</strong> foregår i kirke eller kapel og ledes af en præst fra folkekirken. Ceremonien følger faste ritualer, men kan tilpasses med personlige ønsker til musik, salmer og prædiken. Det er den mest valgte form, også for familier, der ikke er stærkt religiøse – mange oplever den kirkelige ramme som tryg og højtidelig.
+          En <strong>kirkelig bisættelse</strong> foregår i kirke eller kapel og ledes af en præst fra folkekirken. Ceremonien følger faste ritualer, men kan tilpasses med personlige ønsker til musik, salmer og prædiken. Det er den mest valgte form, også for familier, der ikke er stærkt religiøse. Mange oplever den kirkelige ramme som tryg og højtidelig.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
           En <strong>borgerlig bisættelse</strong> foregår uden religiøse ritualer og kan arrangeres helt efter familiens ønsker. Sammen finder vi det sted til afskeden, der passer jer bedst. Taleren, musikken og indholdet bestemmer I sammen.
@@ -327,7 +327,7 @@ export default function KimBisaettelse() {
           Ved en kirkelig bisættelse står præsten for ceremonien, inden kisten køres videre. En borgerlig bisættelse kan I selv forme med egne taler og musik.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Ønsker I en enklere løsning, kan bisættelsen også foregå <a href="/afsked-uden-ceremoni/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>uden ceremoni</a> – direkte til krematoriet, med mulighed for et mindesamvær på et senere tidspunkt.
+          Ønsker I en enklere løsning, kan bisættelsen også foregå <a href="/afsked-uden-ceremoni/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>uden ceremoni</a>, direkte til krematoriet, med mulighed for et mindesamvær på et senere tidspunkt.
         </p>
       </section>
 
@@ -361,7 +361,7 @@ export default function KimBisaettelse() {
             margin: "0 auto 32px",
           }}
         >
-          Prisen afhænger af jeres valg – ceremonitype, kiste, urne og eventuelle tilvalg. En bisættelse uden ceremoni koster <strong>9.995 kr.</strong>, og en bisættelse med ceremoni koster fra <strong>14.995 kr.</strong> Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden.
+          Prisen afhænger af jeres valg: ceremonitype, kiste, urne og eventuelle tilvalg. En bisættelse uden ceremoni koster <strong>9.995 kr.</strong>, og en bisættelse med ceremoni koster fra <strong>14.995 kr.</strong> Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a
