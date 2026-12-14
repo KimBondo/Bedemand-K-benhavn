@@ -105,10 +105,10 @@ export default function KimAfskedUdenCeremoni() {
           Bisættelse uden ceremoni
         </p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, marginBottom: "24px", maxWidth: "700px", margin: "0 auto 24px" }}>
-          Bisættelse uden ceremoni – enkel og respektfuld
+          Bisættelse uden ceremoni
         </h1>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", lineHeight: 1.7, maxWidth: "620px", margin: "0 auto 40px" }}>
-          Ikke alle afskeder behøver en ceremoni. En bisættelse uden ceremoni er en stille og enkel afsked – med samme omsorg og værdighed som alle andre afskeder.
+          Ikke alle afskeder behøver en ceremoni. Ved en bisættelse uden ceremoni er der ingen afsked før kremeringen.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.05em" }}>
@@ -152,10 +152,10 @@ export default function KimAfskedUdenCeremoni() {
           Hvornår vælger man en bisættelse uden ceremoni?
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          Der er mange gode grunde til at vælge en stille afsked. Måske ønskede afdøde det sådan. Måske har familien brug for en mere privat ramme, bor spredt eller har særlige hensyn at tage. Og for nogle er det enkle simpelthen det rigtige.
+          Måske ønskede afdøde det sådan. Måske har familien brug for en mere privat ramme, bor spredt eller har særlige hensyn at tage. Og for nogle er det enkle simpelthen det rigtige.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Uanset årsagen behandler jeg afdøde og familien med den samme omsorg og respekt som ved alle andre afskeder. Der er ingen rigtig eller forkert måde at sige farvel på.
+          Der er ingen rigtig eller forkert måde at sige farvel på.
         </p>
       </section>
 
@@ -168,7 +168,7 @@ export default function KimAfskedUdenCeremoni() {
         </h2>
         {[
           { num: "1", title: "Første kontakt", text: "Vi taler roligt om jeres ønsker. Jeg tager mig af papirerne og alt det praktiske, så I ikke skal tænke på det." },
-          { num: "2", title: "Kisteilægning", text: "Afdøde lægges i kisten med omsorg og værdighed. I kan vælge at være til stede, hvis det føles rigtigt." },
+          { num: "2", title: "Kisteilægning", text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede, hvis I ønsker det." },
           { num: "3", title: "Transport til krematoriet", text: "Jeg kører selv kisten direkte til krematoriet – med respekt og omhu." },
           { num: "4", title: "Urnen", text: "Bagefter samles asken i en urne. Urnen kan sættes ned på en kirkegård, asken kan spredes over havet, eller urnen kan tages med til udlandet. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen." },
         ].map((step) => (

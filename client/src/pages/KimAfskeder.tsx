@@ -97,7 +97,7 @@ export default function KimAfskeder() {
           Find den afsked, der passer til jer
         </h1>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", lineHeight: 1.7, maxWidth: "620px", margin: "0 auto 40px" }}>
-          Der er ingen rigtig eller forkert måde at sige farvel på. Jeg hjælper jer med at finde den form, der passer til afdødes ønsker og familiens behov – og jeg er med jer hele vejen.
+          Der er ingen rigtig eller forkert måde at sige farvel på. Jeg hjælper jer med at finde den form, der passer til afdødes ønsker og familiens behov.
         </p>
       </section>
 
@@ -134,7 +134,7 @@ export default function KimAfskeder() {
             {
               title: "Askespredning",
               tag: "Naturlig",
-              desc: "Askespredning over havet er en fri og naturlig afsked. Asken spredes over åbent hav i stedet for at blive sat ned på en kirkegård.",
+              desc: "Asken spredes over åbent hav i stedet for at blive sat ned på en kirkegård.",
               details: ["Tilvalg til bisættelse med eller uden ceremoni", "Asken spredes over åbent hav", "Kan kombineres med ceremoni", "Grundforløb fra 9.995 kr."],
               href: "/askespredning/",
               linkText: "Læs om askespredning",
@@ -216,7 +216,7 @@ export default function KimAfskeder() {
           Usikker på, hvad I skal vælge?
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          Det er helt naturligt at være i tvivl. De fleste har aldrig stået i det her før, og der er mange valg midt i en svær tid. I behøver ikke vide det hele, før I ringer – jeg lytter først, og så finder vi ud af det sammen.
+          De fleste har aldrig stået i det her før. I behøver ikke vide det hele, før I ringer – jeg lytter først, og så finder vi ud af det sammen.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "40px" }}>
           Ring til mig, skriv en besked, eller kig på <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>prissiden</a> for at få et overblik over, hvad de forskellige afskeder koster. Jeg gennemgår alle udgifter med jer på forhånd.

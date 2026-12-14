@@ -225,7 +225,7 @@ export default function KimBondo() {
             Når nogen lige er død
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.7, color: "#3d5260", margin: "0 0 20px", textAlign: "center" }}>
-            Det er helt naturligt ikke at vide, hvad man skal gøre lige nu. Her er det vigtigste:
+            Mange ved ikke, hvad de skal gøre lige nu. Her er det vigtigste.
           </p>
           <ol style={{ margin: "0 0 20px", padding: 0, listStyle: "none", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.7, color: "#3d5260" }}>
             {[
@@ -257,7 +257,7 @@ export default function KimBondo() {
             I behøver ikke have besluttet noget, før I ringer. Mange ved ikke, hvor de skal begynde – det er helt i orden.
           </p>
           <p style={{ ...{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }, margin: 0 }}>
-            Vi kan tale sammen i telefonen, jeg kan komme hjem til jer, eller I kan komme på mit kontor i Søborg – det, der føles bedst for jer. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Ved bisættelse uden ceremoni er telefonmødet med i prisen. Jeg lytter først, og så tager vi beslutningerne sammen, én ad gangen.
+            Vi kan tale sammen i telefonen, jeg kan komme hjem til jer, eller I kan komme på mit kontor i Søborg. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Ved bisættelse uden ceremoni er telefonmødet med i prisen. Jeg lytter først, og så tager vi beslutningerne sammen, én ad gangen.
           </p>
         </div>
       </section>
@@ -320,9 +320,6 @@ export default function KimBondo() {
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }}>
             I må frit vælge den bedemand, I føler jer trygge ved – det behøver ikke være én i jeres postnummer.
-          </p>
-          <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }}>
-            Det vigtigste er, at I føler jer hørt.
           </p>
           <p style={{ ...{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }, margin: "24px 0 0", fontWeight: 600, color: "#2F3E46" }}>
             Ring gerne til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a> og mærk efter, om jeg er den rette for jer. Det forpligter jer ikke til noget.

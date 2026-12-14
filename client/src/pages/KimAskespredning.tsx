@@ -29,7 +29,7 @@ export default function KimAskespredning() {
 
       <SchemaOrg
         type="both"
-        article={{ headline: "Askespredning over havet – en fri og naturlig afsked", url: "https://www.bedemandkobenhavn.dk/askespredning/", dateModified: "2026-11-25" }}
+        article={{ headline: "Askespredning over havet", url: "https://www.bedemandkobenhavn.dk/askespredning/", dateModified: "2026-11-25" }}
         breadcrumbs={[
           { name: "Forside", url: "https://www.bedemandkobenhavn.dk/" },
           { name: "Askespredning", url: "https://www.bedemandkobenhavn.dk/askespredning/" }
@@ -109,13 +109,13 @@ export default function KimAskespredning() {
           Askespredning
         </p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, marginBottom: "24px", maxWidth: "700px", margin: "0 auto 24px" }}>
-          Askespredning over havet – en fri og naturlig afsked
+          Askespredning over havet
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "14px", color: "#5a7a6a", margin: "-8px auto 24px", letterSpacing: "0.02em" }}>
           Opdateret <time dateTime="2026-11-25">november 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", lineHeight: 1.7, maxWidth: "620px", margin: "0 auto 40px" }}>
-          For jer, der ønsker en afsked tæt på havet. Jeg hjælper med regler og papirer, så I kan bruge kræfterne på at sige farvel.
+          For jer, der ønsker en afsked tæt på havet. Jeg hjælper med regler og papirer.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.05em" }}>
@@ -141,7 +141,7 @@ export default function KimAskespredning() {
           Askespredning foregår som en forlængelse af en <a href="/bisaettelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>bisættelse</a>: asken samles i en urne og spredes derefter over åbent hav. Det kan ske med eller uden en forudgående ceremoni.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Mange familier vælger selve spredningen som en lille, intim ceremoni for de nærmeste – ude på havet, i det åbne og frie.
+          Mange gør selve spredningen til en lille stund for de nærmeste.
         </p>
       </section>
 
@@ -161,10 +161,10 @@ export default function KimAskespredning() {
             { title: "Kirkegård eller hav", text: "Asken skal enten nedsættes på en kirkegård eller spredes over åbent hav. Den må ikke opbevares hjemme." },
             { title: "Åbent hav", text: "Asken skal spredes over åbent hav eller større fjorde og bugter – ikke i søer eller vandløb. Spredningen bør ske langt nok ude til, at asken ikke driver tilbage til land." },
             { title: "Urnen må ikke efterlades", text: "Det er ikke tilladt at efterlade urnen i havet. Asken spredes, og urnen tages med tilbage og bortskaffes." },
-            { title: "Diskret og respektfuld", text: "Askespredningen skal foregå diskret og uden at tiltrække unødig opmærksomhed." },
+            { title: "", text: "Askespredningen skal foregå diskret og uden at tiltrække unødig opmærksomhed." },
           ].map((rule, i) => (
             <div key={i} style={{ background: "#f0f4f2", borderRadius: "4px", padding: "24px 28px" }}>
-              <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(15px, 1.7vw, 18px)", color: "#2F3E46", marginBottom: "8px" }}>{rule.title}</h3>
+              {rule.title && <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(15px, 1.7vw, 18px)", color: "#2F3E46", marginBottom: "8px" }}>{rule.title}</h3>}
               <p style={{ fontSize: "clamp(14px, 1.5vw, 16px)", color: "#4a6270", lineHeight: 1.8 }}>{rule.text}</p>
             </div>
           ))}

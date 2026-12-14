@@ -208,7 +208,7 @@ export default function KimPrisberegner() {
           Hvad koster det cirka?
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Her kan I i ro og mag se, hvad det cirka kommer til at koste. Det er et vejledende overslag ud fra mine priser – det præcise regnestykke laver jeg sammen med jer, inden I beslutter noget.
+          Her kan I se, hvad det cirka kommer til at koste. Det er et vejledende overslag ud fra mine priser – det præcise regnestykke laver jeg sammen med jer, inden I beslutter noget.
         </p>
       </section>
 

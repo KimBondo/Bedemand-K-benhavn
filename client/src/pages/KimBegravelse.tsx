@@ -163,7 +163,7 @@ export default function KimBegravelse() {
         </h2>
         {[
           { num: "1", title: "Første kontakt og planlægning", text: "Vi taler roligt om jeres ønsker – ceremoni, musik, blomster, kiste og gravsted. I behøver ikke have svar på det hele med det samme. Jeg sørger for kontakten til kirke eller kapel, kirkegård og myndighederne." },
-          { num: "2", title: "Kisteilægning", text: "Afdøde lægges i kisten med omsorg og værdighed. I kan vælge at være til stede, hvis det føles rigtigt." },
+          { num: "2", title: "Kisteilægning", text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede, hvis I ønsker det." },
           { num: "3", title: "Ceremonien", text: "Ceremonien holdes typisk i en kirke eller et kapel – sammen finder vi det sted, der passer jer bedst. Den kan være kirkelig med præst eller borgerlig med en taler, I selv vælger." },
           { num: "4", title: "Jordfæstelsen", text: "Efter ceremonien føres kisten til graven. Kisten sænkes i jorden, og I kan tage den sidste afsked i ro. Er der en præst med, sker jordpåkastelsen her." },
           { num: "5", title: "Gravstedet", text: "Gravstedet bliver et sted, I kan vende tilbage til – alene eller sammen. Jeg hjælper jer med at vælge gravsted og kan rådgive om gravsten og vedligeholdelse." },

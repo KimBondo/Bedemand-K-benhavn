@@ -64,7 +64,7 @@ export default function KimHvadSkerDer() {
           Hvad sker der, når nogen dør?
         </h1>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Når nogen dør, er det helt naturligt ikke at vide, hvad man skal gøre. Her er de første skridt i København og Nordsjælland – ét ad gangen. Jeg står for det praktiske, så I kan være sammen og passe på hinanden.
+          Her er de første skridt i København og Nordsjælland – ét ad gangen. Jeg står for det praktiske, så I kan være sammen og passe på hinanden.
         </p>
         <div style={{ marginTop: "24px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>

@@ -188,7 +188,7 @@ export default function KimOmraade() {
             Jeg er selvstændig bedemand og kender København og Nordsjælland godt – de lokale kirker, kapeller og kirkegårde. Det betyder, at jeg kan rådgive jer om de praktiske muligheder i jeres område og koordinere direkte med de rette instanser.
           </p>
           <p style={s.body}>
-            Som selvstændig bedemand er jeg den person, I taler med fra første kontakt, til afskeden er overstået.
+            Som selvstændig bedemand er jeg den person, I taler med fra første kontakt, helt frem til afskeden.
           </p>
           <a href="/om-kim/" style={s.link}>Læs mere om Kim Bondo</a>
         </div>
