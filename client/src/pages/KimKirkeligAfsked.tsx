@@ -38,7 +38,7 @@ export default function KimKirkeligAfsked() {
         ]}
         faqItems={[
           { question: "Kan man få en kirkelig afsked uden at være medlem af folkekirken?", answer: "Som udgangspunkt kræver en kirkelig ceremoni, at afdøde var medlem af folkekirken. I særlige tilfælde kan en præst vælge at dispensere. Ring til mig, så undersøger vi mulighederne sammen." },
-          { question: "Kan man holde ceremonien i en anden kirke end den lokale?", answer: "Det kan ofte lade sig gøre, hvis der er en særlig tilknytning til kirken – fx tidligere bopæl, nære pårørende i sognet eller afdøde begravet på kirkegården. Det er præsten, der vurderer tilknytningen. Sammen finder vi det sted til afskeden, der passer jer bedst." },
+          { question: "Kan man holde ceremonien i en anden kirke end den lokale?", answer: "Det kan ofte lade sig gøre, hvis der er en særlig tilknytning til kirken, fx tidligere bopæl, nære pårørende i sognet eller afdøde begravet på kirkegården. Det er præsten, der vurderer tilknytningen. Sammen finder vi det sted til afskeden, der passer jer bedst." },
           { question: "Kan en kirkelig ceremoni kombineres med askespredning?", answer: "Ja. Efter en kirkelig bisættelse kan urnen bruges til askespredning over havet, hvis afdøde har ønsket det. Jeg hjælper med at arrangere begge dele." },
           { question: "Skal I betale for ceremonien i kirken?", answer: "Var afdøde medlem af folkekirken, er der som regel ingen betaling for selve ceremonien. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
           { question: "Kan ceremonien foregå i et kapel i stedet for kirken?", answer: "Ja, en kirkelig ceremoni kan godt foregå i et kapel, hvis en præst medvirker." },
@@ -94,7 +94,7 @@ export default function KimKirkeligAfsked() {
           En afsked i kirken – med plads til både sorg og håb
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 40px", lineHeight: 1.7 }}>
-          En kirkelig ceremoni er for mange en naturlig og meningsfuld ramme for afskeden. Jeg hjælper jer med alt det praktiske – fra kontakt til kirken og præsten til selve dagen.
+          En kirkelig ceremoni er for mange en naturlig og meningsfuld ramme for afskeden. Jeg hjælper jer med alt det praktiske, fra kontakt til kirken og præsten til selve dagen.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
           Ring til mig på 28 14 60 11
@@ -107,7 +107,7 @@ export default function KimKirkeligAfsked() {
           <p style={s.label}>Om den kirkelige ceremoni</p>
           <h2 style={s.h2}>Hvad er en kirkelig begravelse eller bisættelse?</h2>
           <p style={s.body}>
-            En kirkelig afsked er en ceremoni i kirke eller kapel, ledet af en præst fra folkekirken. Den følger faste ritualer, men der er god plads til at tilpasse den, så den afspejler den afdødes liv og familiens ønsker – i valg af salmer, musik og prædikenens indhold.
+            En kirkelig afsked er en ceremoni i kirke eller kapel, ledet af en præst fra folkekirken. Den følger faste ritualer, men der er god plads til at tilpasse den, så den afspejler den afdødes liv og familiens ønsker, i valg af salmer, musik og prædikenens indhold.
           </p>
           <p style={s.body}>
             Ceremonien kan afsluttes med enten en <a href="/begravelse/" style={s.link}>begravelse</a> (kisten sænkes i jorden) eller en <a href="/bisaettelse/" style={s.link}>bisættelse</a> (asken placeres i en urne).
@@ -116,11 +116,11 @@ export default function KimKirkeligAfsked() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "32px", marginTop: "40px" }}>
             {[
               { title: "Præludium", text: "Indgangsmusik eller orgelspil, der skaber en stemningsfuld start på ceremonien." },
-              { title: "Salmer", text: "Familien vælger salmerne i samarbejde med præsten – gerne sange, der betød noget for afdøde." },
+              { title: "Salmer", text: "Familien vælger salmerne i samarbejde med præsten, gerne sange, der betød noget for afdøde." },
               { title: "Prædiken", text: "Præsten mindes afdøde og taler om tro, håb og livet. Indholdet aftales på forhånd." },
               { title: "Jordpåkastelse", text: "Et centralt ritual, hvor præsten kaster jord på kisten med ordene «Af jord er du kommet, til jord skal du blive»." },
               { title: "Postludium", text: "Udgangsmusik, der afslutter ceremonien." },
-              { title: "Mindesamvær", text: "Mange familier holder et mindesamvær efter ceremonien – jeg hjælper gerne med at koordinere dette." },
+              { title: "Mindesamvær", text: "Mange familier holder et mindesamvær efter ceremonien. Jeg hjælper gerne med at koordinere dette." },
             ].map((item) => (
               <div key={item.title} style={{ borderTop: "2px solid #3D6B4F", paddingTop: "20px" }}>
                 <h3 style={{ ...s.h3, fontSize: "17px" }}>{item.title}</h3>
@@ -157,7 +157,7 @@ export default function KimKirkeligAfsked() {
           <p style={s.label}>Det praktiske</p>
           <h2 style={s.h2}>Hvad hjælper jeg med?</h2>
           <p style={s.body}>
-            Jeg tager mig af al kontakt til kirken og præsten, så I ikke selv skal gøre det. Vi aftaler tidspunkt, salmer og ceremoniens indhold i fællesskab – og jeg sørger for, at alt er koordineret på dagen.
+            Jeg tager mig af al kontakt til kirken og præsten, så I ikke selv skal gøre det. Vi aftaler tidspunkt, salmer og ceremoniens indhold i fællesskab, og jeg sørger for, at alt er koordineret på dagen.
           </p>
           <ul style={{ paddingLeft: "24px", marginBottom: "32px" }}>
             {[
@@ -191,7 +191,7 @@ export default function KimKirkeligAfsked() {
             },
             {
               q: "Kan man holde ceremonien i en anden kirke end den lokale?",
-              a: "Det kan ofte lade sig gøre, hvis der er en særlig tilknytning til kirken – fx tidligere bopæl, nære pårørende i sognet eller afdøde begravet på kirkegården. Det er præsten, der vurderer tilknytningen. Sammen finder vi det sted til afskeden, der passer jer bedst.",
+              a: "Det kan ofte lade sig gøre, hvis der er en særlig tilknytning til kirken, fx tidligere bopæl, nære pårørende i sognet eller afdøde begravet på kirkegården. Det er præsten, der vurderer tilknytningen. Sammen finder vi det sted til afskeden, der passer jer bedst.",
             },
             {
               q: "Kan en kirkelig ceremoni kombineres med askespredning?",

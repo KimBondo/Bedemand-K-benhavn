@@ -17,7 +17,7 @@ const s = {
 };
 
 const FAQ = [
-  { question: "Hvad skal man gøre først, når nogen dør?", answer: "Først skal en læge konstatere dødsfaldet og udstede dødsattesten. Derefter kan I ringe til mig, når I er klar. Jeg sender anmodningen om begravelse eller ligbrænding og hjælper jer med resten – i jeres tempo." },
+  { question: "Hvad skal man gøre først, når nogen dør?", answer: "Først skal en læge konstatere dødsfaldet og udstede dødsattesten. Derefter kan I ringe til mig, når I er klar. Jeg sender anmodningen om begravelse eller ligbrænding og hjælper jer med resten, i jeres tempo." },
   { question: "Hvem sender anmodningen om begravelse eller ligbrænding?", answer: "Lægen udsteder dødsattesten. Derefter skal der sendes en anmodning om begravelse eller ligbrænding til afdødes bopælssogn. Det gør jeg for jer med en fuldmagt, så I ikke selv skal kontakte myndighederne." },
   { question: "Hvad koster en begravelse eller bisættelse?", answer: "Hos mig koster en bisættelse uden ceremoni 9.995 kr., en begravelse i kiste fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
   { question: "Kan man få begravelseshjælp?", answer: "Ja, i mange tilfælde. I 2026 er det offentlige tilskud op til 13.550 kr. Jeg søger begravelseshjælpen for jer." },
@@ -64,7 +64,7 @@ export default function KimHvadSkerDer() {
           Hvad sker der, når nogen dør?
         </h1>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Her er de første skridt i København og Nordsjælland – ét ad gangen. Jeg står for det praktiske, så I kan være sammen og passe på hinanden.
+          Her er de første skridt i København og Nordsjælland, ét ad gangen. Jeg står for det praktiske, så I kan være sammen og passe på hinanden.
         </p>
         <div style={{ marginTop: "24px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>

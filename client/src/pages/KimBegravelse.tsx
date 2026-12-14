@@ -162,11 +162,11 @@ export default function KimBegravelse() {
           Sådan foregår en begravelse
         </h2>
         {[
-          { num: "1", title: "Første kontakt og planlægning", text: "Vi taler roligt om jeres ønsker – ceremoni, musik, blomster, kiste og gravsted. I behøver ikke have svar på det hele med det samme. Jeg sørger for kontakten til kirke eller kapel, kirkegård og myndighederne." },
+          { num: "1", title: "Første kontakt og planlægning", text: "Vi taler roligt om jeres ønsker: ceremoni, musik, blomster, kiste og gravsted. I behøver ikke have svar på det hele med det samme. Jeg sørger for kontakten til kirke eller kapel, kirkegård og myndighederne." },
           { num: "2", title: "Kisteilægning", text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede, hvis I ønsker det." },
-          { num: "3", title: "Ceremonien", text: "Ceremonien holdes typisk i en kirke eller et kapel – sammen finder vi det sted, der passer jer bedst. Den kan være kirkelig med præst eller borgerlig med en taler, I selv vælger." },
+          { num: "3", title: "Ceremonien", text: "Ceremonien holdes typisk i en kirke eller et kapel. Sammen finder vi det sted, der passer jer bedst. Den kan være kirkelig med præst eller borgerlig med en taler, I selv vælger." },
           { num: "4", title: "Jordfæstelsen", text: "Efter ceremonien føres kisten til graven. Kisten sænkes i jorden, og I kan tage den sidste afsked i ro. Er der en præst med, sker jordpåkastelsen her." },
-          { num: "5", title: "Gravstedet", text: "Gravstedet bliver et sted, I kan vende tilbage til – alene eller sammen. Jeg hjælper jer med at vælge gravsted og kan rådgive om gravsten og vedligeholdelse." },
+          { num: "5", title: "Gravstedet", text: "Gravstedet bliver et sted, I kan vende tilbage til, alene eller sammen. Jeg hjælper jer med at vælge gravsted og kan rådgive om gravsten og vedligeholdelse." },
         ].map((step) => (
           <div key={step.num} style={{ display: "flex", gap: "24px", marginBottom: "40px", alignItems: "flex-start" }}>
             <div style={{ minWidth: "44px", height: "44px", borderRadius: "50%", background: "#3D6B4F", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "18px", flexShrink: 0 }}>
@@ -180,7 +180,7 @@ export default function KimBegravelse() {
         ))}
         <h3 id="gravsten" style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(16px, 1.8vw, 20px)", color: "#2F3E46", marginBottom: "8px" }}>Gravsten</h3>
         <p style={{ fontSize: "clamp(14px, 1.5vw, 16px)", color: "#4a6270", lineHeight: 1.8 }}>
-          En gravsten sættes typisk op nogle måneder efter begravelsen, når jorden har sat sig – ofte efter 3–6 måneder. På en urnegrav kan det ske tidligere. Kirkegårdens vedtægter bestemmer, hvor stor stenen må være, og hvilke materialer der må bruges. Derfor tager jeg kontakten til kirkegården og en stenhugger, så I får et tilbud, der passer til gravstedet.
+          En gravsten sættes typisk op nogle måneder efter begravelsen, når jorden har sat sig, ofte efter 3–6 måneder. På en urnegrav kan det ske tidligere. Kirkegårdens vedtægter bestemmer, hvor stor stenen må være, og hvilke materialer der må bruges. Derfor tager jeg kontakten til kirkegården og en stenhugger, så I får et tilbud, der passer til gravstedet.
         </p>
       </section>
 

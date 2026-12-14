@@ -36,11 +36,11 @@ export default function KimAfskedUdenCeremoni() {
           { name: "Bisættelse uden ceremoni", url: "https://www.bedemandkobenhavn.dk/afsked-uden-ceremoni/" }
         ]}
         faqItems={[
-          { question: "Kan man holde et mindesamvær på et andet tidspunkt?", answer: "Ja. Mange familier holder et mindesamvær senere, når de har overskud til det – for eksempel ved urnenedsættelsen, ved askespredningen eller på en særlig mærkedag. Så kan familien samles i ro og gøre det personligt." },
+          { question: "Kan man holde et mindesamvær på et andet tidspunkt?", answer: "Ja. Mange familier holder et mindesamvær senere, når de har overskud til det, for eksempel ved urnenedsættelsen, ved askespredningen eller på en særlig mærkedag. Så kan familien samles i ro og gøre det personligt." },
           { question: "Kan en bisættelse uden ceremoni kombineres med askespredning?", answer: "Ja. Efter en bisættelse uden ceremoni kan asken spredes over havet, hvis afdøde har ønsket det." },
           { question: "Er en bisættelse uden ceremoni den enkleste løsning?", answer: "Ja. Der er ingen udgifter til kirke eller kapel, og prisen er 9.995 kr. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
-          { question: "Behandles afdøde stadig med værdighed?", answer: "Ja. Uanset om der er ceremoni eller ej, behandler jeg afdøde og familien med den samme omsorg og respekt. Der er ingen forskel i omhu – kun i form." },
-          { question: "Hvad er forskellen på en bisættelse uden og med ceremoni?", answer: "Ved en bisættelse med ceremoni samles I i kirke eller kapel og siger farvel sammen. Ved en bisættelse uden ceremoni holdes der ingen højtidelighed – afskeden er stille, og I kan samles på et andet tidspunkt, hvis I ønsker det." },
+          { question: "Behandles afdøde stadig med værdighed?", answer: "Ja. Uanset om der er ceremoni eller ej, behandler jeg afdøde og familien med den samme omsorg og respekt. Der er ingen forskel i omhu, kun i form." },
+          { question: "Hvad er forskellen på en bisættelse uden og med ceremoni?", answer: "Ved en bisættelse med ceremoni samles I i kirke eller kapel og siger farvel sammen. Ved en bisættelse uden ceremoni holdes der ingen højtidelighed. Afskeden er stille, og I kan samles på et andet tidspunkt, hvis I ønsker det." },
         ]}
         pageUrl="https://www.bedemandkobenhavn.dk/afsked-uden-ceremoni"
       />
@@ -137,7 +137,7 @@ export default function KimAfskedUdenCeremoni() {
           En bisættelse uden ceremoni betyder, at der ikke holdes en kirkelig eller borgerlig ceremoni over kisten. Afdøde lægges i kiste og køres direkte til krematoriet. Bagefter kan urnen sættes ned på en kirkegård, eller asken kan spredes over havet, hvis det var afdødes ønske.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          En afsked uden ceremoni er hverken kold eller upersonlig – den er bare enklere. Mange familier samles i stedet på et andet tidspunkt, når de har overskud til det, for eksempel ved urnenedsættelsen, ved <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>askespredningen</a> eller på en særlig mærkedag.
+          En afsked uden ceremoni er hverken kold eller upersonlig. Den er bare enklere. Mange familier samles i stedet på et andet tidspunkt, når de har overskud til det, for eksempel ved urnenedsættelsen, ved <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>askespredningen</a> eller på en særlig mærkedag.
         </p>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
           En bisættelse uden ceremoni ender altid med en urne. Ønsker I, at kisten skal i jorden, er det en <a href="/begravelse/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>begravelse</a>.
@@ -169,7 +169,7 @@ export default function KimAfskedUdenCeremoni() {
         {[
           { num: "1", title: "Første kontakt", text: "Vi taler roligt om jeres ønsker. Jeg tager mig af papirerne og alt det praktiske, så I ikke skal tænke på det." },
           { num: "2", title: "Kisteilægning", text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede, hvis I ønsker det." },
-          { num: "3", title: "Transport til krematoriet", text: "Jeg kører selv kisten direkte til krematoriet – med respekt og omhu." },
+          { num: "3", title: "Transport til krematoriet", text: "Jeg kører selv kisten direkte til krematoriet, med respekt og omhu." },
           { num: "4", title: "Urnen", text: "Bagefter samles asken i en urne. Urnen kan sættes ned på en kirkegård, asken kan spredes over havet, eller urnen kan tages med til udlandet. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen." },
         ].map((step) => (
           <div key={step.num} style={{ display: "flex", gap: "24px", marginBottom: "40px", alignItems: "flex-start" }}>
@@ -212,11 +212,11 @@ export default function KimAfskedUdenCeremoni() {
           Ofte stillede spørgsmål
         </h2>
         {[
-          { q: "Kan man holde et mindesamvær på et andet tidspunkt?", a: "Ja. Mange familier holder et mindesamvær senere, når de har overskud til det – for eksempel ved urnenedsættelsen, ved askespredningen eller på en særlig mærkedag. Så kan familien samles i ro og gøre det personligt.", link: null, linkText: null },
+          { q: "Kan man holde et mindesamvær på et andet tidspunkt?", a: "Ja. Mange familier holder et mindesamvær senere, når de har overskud til det, for eksempel ved urnenedsættelsen, ved askespredningen eller på en særlig mærkedag. Så kan familien samles i ro og gøre det personligt.", link: null, linkText: null },
           { q: "Kan en bisættelse uden ceremoni kombineres med askespredning?", a: "Ja. Efter en bisættelse uden ceremoni kan asken spredes over havet, hvis afdøde har ønsket det.", link: "/askespredning/", linkText: "Læs mere om askespredning" },
           { q: "Er en bisættelse uden ceremoni den enkleste løsning?", a: "Ja. Der er ingen udgifter til kirke eller kapel, og prisen er 9.995 kr. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden.", link: "/priser/", linkText: "Se den fulde prisliste" },
-          { q: "Behandles afdøde stadig med værdighed?", a: "Ja. Uanset om der er ceremoni eller ej, behandler jeg afdøde og familien med den samme omsorg og respekt. Der er ingen forskel i omhu – kun i form.", link: null, linkText: null },
-          { q: "Hvad er forskellen på en bisættelse uden og med ceremoni?", a: "Ved en bisættelse med ceremoni samles I i kirke eller kapel og siger farvel sammen. Ved en bisættelse uden ceremoni holdes der ingen højtidelighed – afskeden er stille, og I kan samles på et andet tidspunkt, hvis I ønsker det.", link: "/bisaettelse/", linkText: "Læs mere om bisættelse" },
+          { q: "Behandles afdøde stadig med værdighed?", a: "Ja. Uanset om der er ceremoni eller ej, behandler jeg afdøde og familien med den samme omsorg og respekt. Der er ingen forskel i omhu, kun i form.", link: null, linkText: null },
+          { q: "Hvad er forskellen på en bisættelse uden og med ceremoni?", a: "Ved en bisættelse med ceremoni samles I i kirke eller kapel og siger farvel sammen. Ved en bisættelse uden ceremoni holdes der ingen højtidelighed. Afskeden er stille, og I kan samles på et andet tidspunkt, hvis I ønsker det.", link: "/bisaettelse/", linkText: "Læs mere om bisættelse" },
         ].map((item, i) => (
           <div key={i} style={{ borderTop: "1px solid #e0dcd6", paddingTop: "28px", paddingBottom: "28px" }}>
             <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(15px, 1.7vw, 18px)", color: "#2F3E46", marginBottom: "12px", lineHeight: 1.4 }}>{item.q}</h3>

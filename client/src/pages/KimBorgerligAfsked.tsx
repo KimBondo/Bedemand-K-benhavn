@@ -110,7 +110,7 @@ export default function KimBorgerligAfsked() {
             En borgerlig afsked er en ceremoni uden præst og religiøse ritualer. I stedet er fokus helt på den afdødes liv, de minder I deler, og den musik og de ord, der betød noget.
           </p>
           <p style={s.body}>
-            Ceremonien kan afsluttes med enten en <a href="/begravelse/" style={s.link}>begravelse</a> eller en <a href="/bisaettelse/" style={s.link}>bisættelse</a> – eller efterfølges af <a href="/askespredning/" style={s.link}>askespredning over havet</a>.
+            Ceremonien kan afsluttes med enten en <a href="/begravelse/" style={s.link}>begravelse</a> eller en <a href="/bisaettelse/" style={s.link}>bisættelse</a>, eller efterfølges af <a href="/askespredning/" style={s.link}>askespredning over havet</a>.
           </p>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "32px", marginTop: "40px" }}>
@@ -137,7 +137,7 @@ export default function KimBorgerligAfsked() {
           <p style={s.label}>Det praktiske</p>
           <h2 style={s.h2}>Hvad hjælper jeg med?</h2>
           <p style={s.body}>
-            Jeg hjælper med at planlægge og koordinere hele forløbet – fra valg af sted og indhold til selve dagen. Har I brug for en professionel ceremonileder, kan jeg hjælpe med at finde en.
+            Jeg hjælper med at planlægge og koordinere hele forløbet, fra valg af sted og indhold til selve dagen. Har I brug for en professionel ceremonileder, kan jeg hjælpe med at finde en.
           </p>
           <ul style={{ paddingLeft: "24px", marginBottom: "32px" }}>
             {[

@@ -100,7 +100,7 @@ export default function KimMinSidsteVilje() {
             Jeg kommer gerne hjem til jer. Passer det bedre, kan vi også tage samtalen over telefon eller video. Det tager omkring en time, det er uden beregning, og I forpligter jer ikke til noget bagefter.
           </p>
           <p style={s.body}>
-            Vi går ønskerne igennem sammen. I behøver ikke have taget stilling til noget på forhånd – det er netop det, samtalen er til.
+            Vi går ønskerne igennem sammen. I behøver ikke have taget stilling til noget på forhånd. Det er netop det, samtalen er til.
           </p>
 
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Det taler vi om</h3>
@@ -118,17 +118,17 @@ export default function KimMinSidsteVilje() {
             ))}
           </ul>
           <p style={s.body}>
-            Jeg spørger også om et par praktiske ting – for eksempel hvor høj man er, så kisten får den rigtige størrelse.
+            Jeg spørger også om et par praktiske ting, for eksempel hvor høj man er, så kisten får den rigtige størrelse.
           </p>
 
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Ønsker om askespredning</h3>
           <p style={s.body}>
-            Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Står ønsket på skrift, bliver det nemmere for de pårørende – ellers skal sognet vurdere, om det er helt sikkert, at det var afdødes ønske. <a href="/askespredning/" style={s.link}>Læs mere om askespredning</a>
+            Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Står ønsket på skrift, bliver det nemmere for de pårørende. Ellers skal sognet vurdere, om det er helt sikkert, at det var afdødes ønske. <a href="/askespredning/" style={s.link}>Læs mere om askespredning</a>
           </p>
 
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Det sker der bagefter</h3>
           <p style={s.body}>
-            I får jeres ønsker med hjem på skrift, og jeg gemmer selv en kopi. Når tiden kommer, ved jeres pårørende, hvad I ønskede – og de kan ringe direkte til mig.
+            I får jeres ønsker med hjem på skrift, og jeg gemmer selv en kopi. Når tiden kommer, ved jeres pårørende, hvad I ønskede, og de kan ringe direkte til mig.
           </p>
           <p style={s.body}>
             Vil I vide, hvad en afsked koster, står alle mine priser åbent. <a href="/priser/" style={s.link}>Se mine priser</a>
@@ -138,19 +138,19 @@ export default function KimMinSidsteVilje() {
             <p style={s.label}>Hent dokumentet</p>
             <h2 style={{ ...s.h3, marginBottom: "12px" }}>Hent skemaet Min Sidste Vilje</h2>
             <p style={s.body}>
-              I kan også hente dokumentet og udfylde det i jeres eget tempo – direkte på computeren eller printet ud og skrevet i hånden. Udfyld det, I har lyst til, og spring resten over.
+              I kan også hente dokumentet og udfylde det i jeres eget tempo, direkte på computeren eller printet ud og skrevet i hånden. Udfyld det, I har lyst til, og spring resten over.
             </p>
             <p style={s.body}>
-              Dokumentet bliver kun hos jer; det sendes ikke til mig. Gem det et sted, hvor jeres nærmeste kan finde det – og tag det gerne frem, hvis vi ses til en samtale.
+              Dokumentet bliver kun hos jer; det sendes ikke til mig. Gem det et sted, hvor jeres nærmeste kan finde det, og tag det gerne frem, hvis vi ses til en samtale.
             </p>
             <a href="/dokumenter/min-sidste-vilje.pdf" download="Min-Sidste-Vilje.pdf" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "14px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
               Hent Min Sidste Vilje (PDF, 6 sider)
             </a>
             <p style={{ ...s.body, fontSize: "14px", color: "#3d5260", marginTop: "14px", marginBottom: 0 }}>
-              Udfyld på skærmen i Adobe Reader, Chrome, Edge eller Preview på Mac – gem og print, når I er færdige. På iPhone og iPad kan I udfylde det i Filer-appen.
+              Udfyld på skærmen i Adobe Reader, Chrome, Edge eller Preview på Mac. Gem og print, når I er færdige. På iPhone og iPad kan I udfylde det i Filer-appen.
             </p>
             <p style={{ ...s.body, fontSize: "14px", color: "#5a7a6a", marginTop: "14px", marginBottom: 0 }}>
-              Dokumentet beskriver jeres ønsker til afskeden. Det er ikke et testamente – ønsker om arv skal skrives i et testamente hos en advokat eller notar.
+              Dokumentet beskriver jeres ønsker til afskeden. Det er ikke et testamente. Ønsker om arv skal skrives i et testamente hos en advokat eller notar.
             </p>
           </div>
         </div>

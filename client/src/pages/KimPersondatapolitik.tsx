@@ -54,7 +54,7 @@ export default function KimPersondatapolitik() {
           Persondatapolitik
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto", lineHeight: 1.7 }}>
-          Her står kort, hvad jeg gør med de oplysninger, I giver mig – og hvad jeg ikke gør.
+          Her står kort, hvad jeg gør med de oplysninger, I giver mig, og hvad jeg ikke gør.
         </p>
       </section>
 
@@ -97,7 +97,7 @@ export default function KimPersondatapolitik() {
             <strong>Formål:</strong> at kunne besvare jeres henvendelse og aftale et møde eller en samtale.
           </p>
           <p style={s.body}>
-            <strong>Retsgrundlag:</strong> databeskyttelsesforordningens artikel 6, stk. 1, litra b – behandlingen sker på jeres anmodning forud for en eventuel aftale.
+            <strong>Retsgrundlag:</strong> databeskyttelsesforordningens artikel 6, stk. 1, litra b. Behandlingen sker på jeres anmodning forud for en eventuel aftale.
           </p>
           <p style={s.body}>
             Formularen sendes via <strong>Web3Forms</strong>, som er min databehandler. Tjenesten drives uden for EU og bruger blandt andre Amazon Web Services, Cloudflare og Hetzner. Overførslen sker på grundlag af EU-Kommissionens standardkontraktbestemmelser. Vil I undgå det, kan I ringe eller skrive direkte til mig.
@@ -127,7 +127,7 @@ export default function KimPersondatapolitik() {
 
           <h3 style={s.h3}>CPR-numre</h3>
           <p style={s.body}>
-            Jeg beder kun om CPR-nummer, hvor det er nødvendigt – for eksempel til anmodningen om begravelse eller ligbrænding og mærkning af kisten – og sletter det, når det er brugt.
+            Jeg beder kun om CPR-nummer, hvor det er nødvendigt, for eksempel til anmodningen om begravelse eller ligbrænding og mærkning af kisten, og sletter det, når det er brugt.
           </p>
 
           <h3 style={s.h3}>Oplysninger om afdøde</h3>
@@ -145,7 +145,7 @@ export default function KimPersondatapolitik() {
             <strong>Der bliver ikke sat cookies, før I har sagt ja.</strong> Siger I nej eller svarer ikke, indlæses ingen måleværktøjer, og der sendes intet til Google.
           </p>
           <p style={s.body}>
-            Siger I ja, indlæses Google Tag Manager, og Google Analytics og Googles annoncemåling må sætte cookies (blandt andet <code>_ga</code>). Google Analytics bruger kortvarigt jeres IP-adresse til at udlede en omtrentlig geografisk placering og kasserer den derefter. IP-adressen logges eller lagres ikke for besøgende fra EU. Jeg bruger målingen til at se, hvilke sider der bliver læst, og om mine annoncer fører til henvendelser – ikke til at identificere jer.
+            Siger I ja, indlæses Google Tag Manager, og Google Analytics og Googles annoncemåling må sætte cookies (blandt andet <code>_ga</code>). Google Analytics bruger kortvarigt jeres IP-adresse til at udlede en omtrentlig geografisk placering og kasserer den derefter. IP-adressen logges eller lagres ikke for besøgende fra EU. Jeg bruger målingen til at se, hvilke sider der bliver læst, og om mine annoncer fører til henvendelser, ikke til at identificere jer.
           </p>
           <p style={s.body}>
             Jeres valg gemmes i jeres browser i 12 måneder.
@@ -185,7 +185,7 @@ export default function KimPersondatapolitik() {
         <div style={s.block}>
           <h2 style={s.h2}>Hvor længe oplysningerne gemmes</h2>
           <ul style={s.ul}>
-            <li style={s.li}><strong>Henvendelser, der ikke fører til en opgave:</strong> slettes, når det står klart, at der ikke bliver noget – og senest efter seks måneder.</li>
+            <li style={s.li}><strong>Henvendelser, der ikke fører til en opgave:</strong> slettes, når det står klart, at der ikke bliver noget, og senest efter seks måneder.</li>
             <li style={s.li}><strong>Sagsoplysninger på en gennemført opgave:</strong> gemmes i fem år efter udløbet af det regnskabsår, opgaven hører til, fordi bogføringsloven kræver det.</li>
             <li style={s.li}><strong>CPR-numre:</strong> slettes, så snart de har været brugt til det, de var nødvendige for.</li>
             <li style={s.li}><strong>Indsendelser hos Web3Forms:</strong> Web3Forms sletter indsendelser efter tre måneder.</li>

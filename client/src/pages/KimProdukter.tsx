@@ -43,7 +43,7 @@ const KISTER = [
     imgW: 2048,
     imgH: 1366,
     alt: "Umalet basiskiste – umalet kiste til begravelse eller bisættelse, Kim Bondo bedemand",
-    description: "En enkel, umalet trækiste uden lak eller pynt. Den bruges både til bisættelse og begravelse. Den koster 5.500 kr. og er standardkisten i min bisættelse uden ceremoni. Vælger I den i stedet for den klassiske hvide kiste til en begravelse eller en bisættelse med ceremoni, bliver prisen 1.000 kr. lavere. Enkelheden er bevidst – for mange familier er det netop det rigtige.",
+    description: "En enkel, umalet trækiste uden lak eller pynt. Den bruges både til bisættelse og begravelse. Den koster 5.500 kr. og er standardkisten i min bisættelse uden ceremoni. Vælger I den i stedet for den klassiske hvide kiste til en begravelse eller en bisættelse med ceremoni, bliver prisen 1.000 kr. lavere. Enkelheden er bevidst. For mange familier er det netop det rigtige.",
     use: "begge" as Brug,
   },
   {
@@ -54,7 +54,7 @@ const KISTER = [
     imgW: 1200,
     imgH: 1200,
     alt: "Klassisk hvid kiste til bisættelse og begravelse, Kim Bondo bedemand",
-    description: "Den klassiske hvide kiste er standardkisten i mine pakker til begravelse og bisættelse med ceremoni. Den koster 6.500 kr. – både til bisættelse og begravelse. Til bisættelse er den fremstillet i spån og MDF, og til begravelse bruges en særlig udgave.",
+    description: "Den klassiske hvide kiste er standardkisten i mine pakker til begravelse og bisættelse med ceremoni. Den koster 6.500 kr., både til bisættelse og begravelse. Til bisættelse er den fremstillet i spån og MDF, og til begravelse bruges en særlig udgave.",
     use: "begge" as Brug,
   },
   {
@@ -65,7 +65,7 @@ const KISTER = [
     imgW: 2048,
     imgH: 1365,
     alt: "Gaia-kiste i massivt paulowniatræ – let og bæredygtig kiste til bisættelse (ikke til begravelse)",
-    description: "Gaia er fremstillet i massivt, let paulowniatræ og vejer kun 20 kg, hvilket gør håndteringen lettere. Paulownia er hurtigtvoksende, og træet binder CO2, mens det vokser. Gaia kan kun bruges ved bisættelse med og uden ceremoni – ikke ved begravelse.",
+    description: "Gaia er fremstillet i massivt, let paulowniatræ og vejer kun 20 kg, hvilket gør håndteringen lettere. Paulownia er hurtigtvoksende, og træet binder CO2, mens det vokser. Gaia kan kun bruges ved bisættelse med og uden ceremoni, ikke ved begravelse.",
     use: "bisættelse" as Brug,
   },
   {
@@ -111,7 +111,7 @@ const URNER = [
     imgW: 1200,
     imgH: 1200,
     alt: "Creme Natur biourne – biologisk nedbrydelig urne i bioplast, Kim Bondo bedemand",
-    description: "Den cremefarvede natururne er den mest afdæmpede af de tre. Alle natururnerne er lavet af bioplast, som tager mellem 4 og 9 år om at blive nedbrudt i jorden. Natururnen indgår i mine pakker til bisættelse med og uden ceremoni – i den farve, I vælger.",
+    description: "Den cremefarvede natururne er den mest afdæmpede af de tre. Alle natururnerne er lavet af bioplast, som tager mellem 4 og 9 år om at blive nedbrudt i jorden. Natururnen indgår i mine pakker til bisættelse med og uden ceremoni, i den farve, I vælger.",
   },
   {
     id: "gron-natur-biourn",
@@ -131,7 +131,7 @@ const URNER = [
     imgW: 1200,
     imgH: 1200,
     alt: "Rød Natur biourne – rød biologisk nedbrydelig urne i bioplast, Kim Bondo bedemand",
-    description: "Den varmeste af de tre farver – en mørk, rødlig tone. Som de øvrige natururner er den lavet af bioplast, der tager mellem 4 og 9 år om at blive nedbrudt i jorden.",
+    description: "Den varmeste af de tre farver, en mørk, rødlig tone. Som de øvrige natururner er den lavet af bioplast, der tager mellem 4 og 9 år om at blive nedbrudt i jorden.",
   },
   {
     id: "brun-museumsurne",
@@ -249,7 +249,7 @@ export default function KimProdukter() {
           Kister og urner
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "600px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Her finder I mit udvalg af kister og urner med priser. I behøver ikke at have valgt på forhånd – vi finder sammen en løsning, der passer til den, I har mistet, og til jer. Se også <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>alle mine priser</a>.
+          Her finder I mit udvalg af kister og urner med priser. I behøver ikke at have valgt på forhånd. Vi finder sammen en løsning, der passer til den, I har mistet, og til jer. Se også <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>alle mine priser</a>.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "14px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>Ring til mig på 28 14 60 11</a>
       </section>
@@ -260,7 +260,7 @@ export default function KimProdukter() {
           <p style={s.label}>Kister</p>
           <h2 style={{ ...s.h2, marginBottom: "12px" }}>Kister til begravelse og kremering</h2>
           <p style={{ ...s.body, maxWidth: "640px", marginBottom: "48px" }}>
-            Her er de kister og urner, jeg tilbyder. I behøver ikke beslutte noget her og nu – har I spørgsmål til en bestemt kiste, er I velkomne til at ringe.
+            Her er de kister og urner, jeg tilbyder. I behøver ikke beslutte noget her og nu. Har I spørgsmål til en bestemt kiste, er I velkomne til at ringe.
           </p>
           <div
             style={{
@@ -334,7 +334,7 @@ export default function KimProdukter() {
             Ifølge producenten udleder Orbit mindre CO2, fordi produktionen bruger meget lidt energi, og Gaia har et markant lavere klimaaftryk end en traditionel hvid kiste. Producenten støtter desuden en klimaordning, der planter træer for at modvirke CO2 fra produktion og transport.
           </p>
           <p style={{ ...s.body, maxWidth: "680px" }}>
-            Ønsker I en papkiste, er Orbit lavet af ReBoard, som har 80 % færre træfibre end materialet i en traditionel kiste. Den kan printes i alle farver og motiver – også helt sort.
+            Ønsker I en papkiste, er Orbit lavet af ReBoard, som har 80 % færre træfibre end materialet i en traditionel kiste. Den kan printes i alle farver og motiver, også helt sort.
           </p>
           <p style={{ ...s.body, maxWidth: "680px", marginBottom: 0 }}>
             I behøver ikke vide, hvad I vil vælge, før I ringer.
@@ -348,7 +348,7 @@ export default function KimProdukter() {
           <p style={s.label}>Urner</p>
           <h2 style={{ ...s.h2, marginBottom: "12px" }}>Mine urner</h2>
           <p style={{ ...s.body, maxWidth: "640px", marginBottom: "48px" }}>
-            Urnerne koster fra 950 kr. Der er et udvalg i forskellige farver og materialer – fra bionedbrydelige natururner til klassiske museumsurner. Natururnen indgår i mine pakker; vælger I en anden urne, betaler I kun forskellen.
+            Urnerne koster fra 950 kr. Der er et udvalg i forskellige farver og materialer, fra bionedbrydelige natururner til klassiske museumsurner. Natururnen indgår i mine pakker; vælger I en anden urne, betaler I kun forskellen.
           </p>
           <div
             style={{

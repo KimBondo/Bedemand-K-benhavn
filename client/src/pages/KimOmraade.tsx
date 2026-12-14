@@ -132,7 +132,7 @@ export default function KimOmraade() {
           Bedemand i København og Nordsjælland
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 40px", lineHeight: 1.7 }}>
-          Jeg hjælper familier i hele Storkøbenhavn og Nordsjælland. Bor I <a href="/sjaelland/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>et andet sted på Sjælland</a>, så ring alligevel – så finder vi en løsning sammen.
+          Jeg hjælper familier i hele Storkøbenhavn og Nordsjælland. Bor I <a href="/sjaelland/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>et andet sted på Sjælland</a>, så ring alligevel, så finder vi en løsning sammen.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>
           Ring til mig på 28 14 60 11
@@ -170,7 +170,7 @@ export default function KimOmraade() {
           <div style={{ background: "#F9F8F6", padding: "32px", borderRadius: "3px", border: "1px solid #e0dcd6", marginTop: "48px" }}>
             <h3 style={{ ...s.h3, fontSize: "18px" }}>Ikke sikker på, om jeg dækker jeres område?</h3>
             <p style={{ ...s.body, marginBottom: "16px" }}>
-              Ring til mig på <a href="tel:+4528146011" style={s.link}>28 14 60 11</a> – så finder vi en løsning sammen. Bor afdøde eller familien <a href="/sjaelland/" style={s.link}>et andet sted på Sjælland</a>, hjælper jeg gerne med hele forløbet – på samme måde og til de samme priser. Er der langt at køre, kan kørslen koste lidt mere. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på <a href="/priser/" style={s.link}>prissiden</a>.
+              Ring til mig på <a href="tel:+4528146011" style={s.link}>28 14 60 11</a>, så finder vi en løsning sammen. Bor afdøde eller familien <a href="/sjaelland/" style={s.link}>et andet sted på Sjælland</a>, hjælper jeg gerne med hele forløbet, på samme måde og til de samme priser. Er der langt at køre, kan kørslen koste lidt mere. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på <a href="/priser/" style={s.link}>prissiden</a>.
             </p>
             <a href="#kontakt" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "15px", padding: "12px 28px", borderRadius: "3px", textDecoration: "none" }}>
               Kontakt mig
@@ -185,7 +185,7 @@ export default function KimOmraade() {
           <p style={s.label}>Om Kim Bondo</p>
           <h2 style={s.h2}>Lokal og personlig bedemand</h2>
           <p style={s.body}>
-            Jeg er selvstændig bedemand og kender København og Nordsjælland godt – de lokale kirker, kapeller og kirkegårde. Det betyder, at jeg kan rådgive jer om de praktiske muligheder i jeres område og koordinere direkte med de rette instanser.
+            Jeg er selvstændig bedemand og kender København og Nordsjælland godt: de lokale kirker, kapeller og kirkegårde. Det betyder, at jeg kan rådgive jer om de praktiske muligheder i jeres område og koordinere direkte med de rette instanser.
           </p>
           <p style={s.body}>
             Som selvstændig bedemand er jeg den person, I taler med fra første kontakt, helt frem til afskeden.

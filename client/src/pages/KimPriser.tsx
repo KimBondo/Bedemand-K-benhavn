@@ -119,7 +119,7 @@ export default function KimPriser() {
           <a href="#ring-mig-op" style={{ display: "inline-block", background: "transparent", color: "#2F3E46", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "15px", padding: "11px 26px", borderRadius: "3px", textDecoration: "none", border: "1.5px solid #b0b8bc" }}>Ring mig op</a>
           </div>
           <p style={{ fontFamily: "'Lora', serif", fontStyle: "italic", fontSize: "clamp(16px, 2vw, 20px)", color: "#5a7a6a", marginBottom: "24px", lineHeight: 1.6 }}>
-            Her står mine priser – og de udgifter, der ikke går til mig.
+            Her står mine priser, og de udgifter, der ikke går til mig.
           </p>
           <KimPortraet />
           <div style={{ marginTop: "36px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "12px" }}>
@@ -135,7 +135,7 @@ export default function KimPriser() {
             ))}
           </div>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "13px", color: "#5a7a6a", marginTop: "12px", marginBottom: 0 }}>
-            Alle priser er inkl. moms og gælder hverdage. Tryk for at se, hvad der er med i prisen – eller <a href="/prisberegner/" style={{ color: "#3D6B4F", fontWeight: 600, textDecoration: "underline" }}>regn jeres eget overslag ud</a>.
+            Alle priser er inkl. moms og gælder hverdage. Tryk for at se, hvad der er med i prisen, eller <a href="/prisberegner/" style={{ color: "#3D6B4F", fontWeight: 600, textDecoration: "underline" }}>regn jeres eget overslag ud</a>.
           </p>
         </div>
       </div>
@@ -309,13 +309,13 @@ export default function KimPriser() {
         <section style={{ marginBottom: "56px" }}>
           <h2 style={s.h2}>Aften, weekend og helligdage</h2>
           <p style={s.body}>
-            Uden for normal arbejdstid skal jeg have en hjælper med til at bære og løfte. Derfor er der et tillæg på 800 kr. pr. udkald, når der køres efter kl. 16 på hverdage, i weekender og på helligdage – fx en afhentning om aftenen eller en bisættelse om lørdagen. Tillægget gælder kun kørslen. Der er ikke tillæg på andet – heller ikke på møder om aftenen eller i weekenden.
+            Uden for normal arbejdstid skal jeg have en hjælper med til at bære og løfte. Derfor er der et tillæg på 800 kr. pr. udkald, når der køres efter kl. 16 på hverdage, i weekender og på helligdage, fx en afhentning om aftenen eller en bisættelse om lørdagen. Tillægget gælder kun kørslen. Der er ikke tillæg på andet, heller ikke på møder om aftenen eller i weekenden.
           </p>
           <p style={s.body}>
             Det står her, så I kan regne det ud selv.
           </p>
           <p style={s.body}>
-            Er der ikke noget, der haster, kan afdøde ofte blive, hvor hun eller han er, til næste morgen. Mange familier foretrækker det – der bliver tid til at sige farvel i ro. Så bortfalder tillægget. Det taler vi om, når I ringer.
+            Er der ikke noget, der haster, kan afdøde ofte blive, hvor hun eller han er, til næste morgen. Mange familier foretrækker det. Der bliver tid til at sige farvel i ro. Så bortfalder tillægget. Det taler vi om, når I ringer.
           </p>
           <p style={s.body}>
             Priserne gælder afhentning fra hospital, hospice eller plejehjem. Jeg tager et tillæg på 1.200 kr. for afhentning i private hjem. Adgangsforholdene er ofte trange, det tager længere tid, og det kræver ofte meget tunge løft.
@@ -342,13 +342,13 @@ export default function KimPriser() {
             ["Orgelspil og sang i kapellet, ½ time", "1.352 kr."],
           ]} />
           <p style={s.body}>
-            Dertil kommer erhvervelse af selve gravstedet, gravsten og eventuel vedligeholdelse. Bor I i en anden kommune, gælder andre takster – dem finder jeg for jer.
+            Dertil kommer erhvervelse af selve gravstedet, gravsten og eventuel vedligeholdelse. Bor I i en anden kommune, gælder andre takster. Dem finder jeg for jer.
           </p>
           <p style={{ ...s.body, background: "#EAF2ED", borderLeft: "3px solid #3D6B4F", padding: "16px 20px", borderRadius: "2px" }}>
             <strong>Læg mærke til én ting:</strong> en begravelse i kistegrav koster 5.856 kr. mere i gravning end en bisættelse i urnegrav.
           </p>
           <p style={s.body}>
-            Jeg regner jeres konkrete tal sammen, inden I siger ja til noget. Og jeg søger begravelseshjælpen for jer – den modregnes direkte på fakturaen, så I ikke skal lægge ud.
+            Jeg regner jeres konkrete tal sammen, inden I siger ja til noget. Og jeg søger begravelseshjælpen for jer. Den modregnes direkte på fakturaen, så I ikke skal lægge ud.
           </p>
           <p style={{ marginBottom: "0" }}>
             <a href="/hvad-koster-en-begravelse/" style={s.link}>Hvad koster en begravelse? Se den fulde gennemgang af alle udgifter</a>
@@ -366,7 +366,7 @@ export default function KimPriser() {
         <section style={{ marginBottom: "56px" }}>
           <h2 style={s.h2}>Blomster og gravsten</h2>
           <p style={s.body}>
-            I kan bestille blomster og gravsten hvor som helst. Jeg hjælper gerne og har leverandører, jeg stoler på – men I skal ikke føle jer bundet til mine.
+            I kan bestille blomster og gravsten hvor som helst. Jeg hjælper gerne og har leverandører, jeg stoler på, men I skal ikke føle jer bundet til mine.
           </p>
         </section>
 
