@@ -121,7 +121,7 @@ export default function KimNordsjaelland() {
           <a className="se-priser-mobil" href="/priser/" style={{ display: "inline-block", background: "transparent", color: "#2F3E46", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em", border: "1.5px solid #b0b8bc" }}>Se priser</a>
         </div>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(15px, 1.7vw, 18px)", color: "#3d5260", maxWidth: "660px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Den fysiske samtale er med i prisen, og begravelseshjælpen søger jeg for jer.<br />
+          Begravelseshjælpen søger jeg for jer.<br />
           <a href="/priser/" style={{ color: "#3D6B4F", fontWeight: 600, textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Begravelse fra 13.495 kr. · Bisættelse med ceremoni fra 14.995 kr.</a>
         </p>
         <div style={{ marginTop: "28px" }}>
@@ -214,7 +214,7 @@ export default function KimNordsjaelland() {
       <section style={{ background: "#fff", padding: "72px 32px" }}>
         <div style={{ maxWidth: "900px", margin: "0 auto" }}>
           <p style={s.label}>Mine ydelser</p>
-          <h2 style={s.h2}>Hvad hjælper jeg med i Nordsjælland?</h2>
+          <h2 style={s.h2}>Det tager jeg mig af i Nordsjælland</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "24px" }}>
             {[
               { title: "Bisættelse", desc: "Ceremoni i kirke eller kapel.", href: "/bisaettelse/" },

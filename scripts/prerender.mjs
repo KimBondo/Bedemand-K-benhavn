@@ -99,11 +99,11 @@ const ROUTE_META = {
   },
   "/bisaettelse": {
     title: "Bis\u00e6ttelse i K\u00f8benhavn \u2013 Bedemand Kim Bondo",
-    description: "Personlig hj\u00e6lp til bis\u00e6ttelse i K\u00f8benhavn og Nordsj\u00e6lland. Jeg hj\u00e6lper med det praktiske. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Personlig hj\u00e6lp til bis\u00e6ttelse i K\u00f8benhavn og Nordsj\u00e6lland. Jeg tager mig af det praktiske. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/borgerlig-afsked": {
     title: "Borgerlig afsked \u2013 Bedemand Kim Bondo",
-    description: "Borgerlig begravelse eller bis\u00e6ttelse uden kirke i K\u00f8benhavn. Jeg hj\u00e6lper med det praktiske. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Borgerlig begravelse eller bis\u00e6ttelse uden kirke i K\u00f8benhavn. Jeg tager mig af det praktiske. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/faq": {
     title: "FAQ \u2013 Begravelse og bis\u00e6ttelse, Kim Bondo",
@@ -135,7 +135,7 @@ const ROUTE_META = {
   },
   "/huskeliste": {
     title: "Huskeliste ved d\u00f8dsfald \u2013 Bedemand Kim Bondo",
-    description: "Hvad skal I g\u00f8re, n\u00e5r en n\u00e6rtst\u00e5ende d\u00f8r? En huskeliste trin for trin \u2013 og hvad jeg hj\u00e6lper med. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Hvad skal I g\u00f8re, n\u00e5r en n\u00e6rtst\u00e5ende d\u00f8r? En huskeliste trin for trin, og hvad jeg tager mig af. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/hvad-koster-en-begravelse": {
     title: "Hvad koster en bis\u00e6ttelse og begravelse i 2026? \u2013 Kim Bondo",

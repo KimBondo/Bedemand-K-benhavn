@@ -35,7 +35,7 @@ export default function KimAskespredning() {
           { name: "Askespredning", url: "https://www.bedemandkobenhavn.dk/askespredning/" }
         ]}
         faqItems={[
-          { question: "Er askespredning tilladt i Danmark?", answer: "Ja. Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne." },
+          { question: "Er askespredning tilladt i Danmark?", answer: "Ja. Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg ordner papirerne." },
           { question: "Kan askespredning kombineres med en ceremoni?", answer: "Ja. Askespredning kan kombineres med en kirkelig eller borgerlig bisættelse med ceremoni. Nogle vælger at lade selve spredningen være en lille ceremoni for de nærmeste." },
           { question: "Kan man sprede asken selv?", answer: "Ja. Mange henter selv urnen og spreder asken. Jeg kan også stå for det for jer, hvis I hellere vil det." },
           { question: "Hvad sker der med urnen efter spredningen?", answer: "Urnen må ikke efterlades i havet. Den tages med tilbage og bortskaffes. Jeg hjælper gerne med det." },
@@ -115,7 +115,7 @@ export default function KimAskespredning() {
           Opdateret <time dateTime="2026-11-25">november 2026</time> · Skrevet af <a href="/om-kim/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Kim Bondo</a>, bedemand
         </p>
         <p style={{ fontSize: "clamp(16px, 1.8vw, 19px)", color: "#5a7a6a", lineHeight: 1.7, maxWidth: "620px", margin: "0 auto 40px" }}>
-          For jer, der ønsker en afsked tæt på havet. Jeg hjælper med regler og papirer.
+          For jer, der ønsker en afsked tæt på havet. Jeg ordner papirerne.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.05em" }}>
@@ -153,11 +153,11 @@ export default function KimAskespredning() {
           Regler for askespredning i Danmark
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8, marginBottom: "20px" }}>
-          Askespredning over havet er tilladt i Danmark, men der er regler, der skal følges. Jeg hjælper jer med at sikre, at alt foregår korrekt.
+          Askespredning over havet er tilladt i Danmark, men der er regler, der skal følges. Jeg sørger for, at alt foregår korrekt.
         </p>
         <div style={{ display: "grid", gap: "20px" }}>
           {[
-            { title: "Afdødes ønske", text: "Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det, fx i Min Sidste Vilje, et testamente eller et brev. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne til den vurdering. Reglerne står i begravelsesloven § 3, stk. 3." },
+            { title: "Afdødes ønske", text: "Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det, fx i Min Sidste Vilje, et testamente eller et brev. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg ordner papirerne til den vurdering. Reglerne står i begravelsesloven § 3, stk. 3." },
             { title: "Kirkegård eller hav", text: "Asken skal enten nedsættes på en kirkegård eller spredes over åbent hav. Den må ikke opbevares hjemme." },
             { title: "Åbent hav", text: "Asken skal spredes over åbent hav eller større fjorde og bugter, ikke i søer eller vandløb. Spredningen bør ske langt nok ude til, at asken ikke driver tilbage til land." },
             { title: "Urnen må ikke efterlades", text: "Det er ikke tilladt at efterlade urnen i havet. Asken spredes, og urnen tages med tilbage og bortskaffes." },
@@ -179,7 +179,7 @@ export default function KimAskespredning() {
           Sådan foregår askespredning
         </h2>
         {[
-          { num: "1", title: "Første kontakt og dokumentation", text: "Jeg taler med jer om jeres ønsker og sikrer, at den nødvendige dokumentation er på plads. Findes der ikke et skriftligt ønske, afgør sognepræsten, om kravet kan fraviges. Jeg hjælper jer med papirerne til den vurdering." },
+          { num: "1", title: "Første kontakt og dokumentation", text: "Jeg taler med jer om jeres ønsker og sikrer, at den nødvendige dokumentation er på plads. Findes der ikke et skriftligt ønske, afgør sognepræsten, om kravet kan fraviges. Jeg ordner papirerne til den vurdering." },
           { num: "2", title: "Bisættelse med eller uden ceremoni", text: "Afdøde bisættes efter en ceremoni eller uden ceremoni. Asken samles i en urne." },
           { num: "3", title: "Askespredningen", text: "Mange henter selv urnen og spreder asken. I kan også lade mig stå for det. Spredningen kan være en lille, intim ceremoni for de nærmeste." },
         ].map((step) => (
@@ -202,7 +202,7 @@ export default function KimAskespredning() {
           Askespredning fra København, Nordsjælland og Sjælland
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Jeg hjælper familier i København, Nordsjælland og på resten af Sjælland med askespredning. Jeg hjælper jer med regler, papirer og det praktiske, så afskeden bliver, som I ønsker den.
+          Jeg hjælper familier i København, Nordsjælland og på resten af Sjælland med askespredning. Jeg tager mig af papirerne og det praktiske, så afskeden bliver, som I ønsker den.
         </p>
       </section>
 
@@ -234,7 +234,7 @@ export default function KimAskespredning() {
           Ofte stillede spørgsmål om askespredning
         </h2>
         {[
-          { q: "Er askespredning tilladt i Danmark?", a: "Ja. Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne.", link: null, linkText: null },
+          { q: "Er askespredning tilladt i Danmark?", a: "Ja. Asken kan spredes over åbent hav, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg ordner papirerne.", link: null, linkText: null },
           { q: "Kan askespredning kombineres med en ceremoni?", a: "Ja. Askespredning kan kombineres med en kirkelig eller borgerlig bisættelse med ceremoni. Nogle vælger at lade selve spredningen være en lille ceremoni for de nærmeste.", link: "/bisaettelse/", linkText: "Læs mere om bisættelse" },
           { q: "Kan man sprede asken selv?", a: "Ja. Mange henter selv urnen og spreder asken. Jeg kan også stå for det for jer, hvis I hellere vil det.", link: null, linkText: null },
           { q: "Hvad sker der med urnen efter spredningen?", a: "Urnen må ikke efterlades i havet. Den tages med tilbage og bortskaffes. Jeg hjælper gerne med det.", link: null, linkText: null },

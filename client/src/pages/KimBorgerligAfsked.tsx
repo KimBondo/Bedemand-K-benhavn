@@ -25,7 +25,7 @@ export default function KimBorgerligAfsked() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Borgerlig afsked – Bedemand Kim Bondo"
-        description="Borgerlig begravelse eller bisættelse uden kirke i København. Jeg hjælper med det praktiske. Ring til mig på 28 14 60 11."
+        description="Borgerlig begravelse eller bisættelse uden kirke i København. Jeg tager mig af det praktiske. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/borgerlig-afsked/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -40,7 +40,7 @@ export default function KimBorgerligAfsked() {
           { question: "Hvad er forskellen på en borgerlig og en kirkelig afsked?", answer: "En borgerlig afsked ledes ikke af en præst og følger ingen religiøse ritualer. I stedet tilpasses ceremonien frit efter familiens ønsker. En kirkelig afsked ledes af en præst og følger folkekirkens traditioner." },
           { question: "Hvem kan lede en borgerlig ceremoni?", answer: "Ceremonien kan ledes af en person fra familien, en nær ven eller en professionel ceremonileder. Humanistisk Samfund tilbyder uddannede ceremoniledere. Jeg kan også hjælpe med at gennemføre en ceremoni, som I planlægger." },
           { question: "Kan en borgerlig afsked foregå i en kirke?", answer: "Nej, kirkerne er forbeholdt kirkelige ceremonier med præst." },
-          { question: "Kan en borgerlig ceremoni kombineres med askespredning?", answer: "Ja. Efter en borgerlig bisættelse kan urnen bruges til askespredning over havet. Jeg hjælper med at arrangere begge dele." },
+          { question: "Kan en borgerlig ceremoni kombineres med askespredning?", answer: "Ja. Efter en borgerlig bisættelse kan urnen bruges til askespredning over havet. Jeg arrangerer begge dele." },
           { question: "Hvad koster en borgerlig afsked?", answer: "Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på prissiden." },
         ]}
         pageUrl="https://www.bedemandkobenhavn.dk/borgerlig-afsked"
@@ -120,7 +120,7 @@ export default function KimBorgerligAfsked() {
               { title: "Blomster og dekorationer", text: "Billeder, blomster og personlige genstande kan skabe en personlig ramme." },
               { title: "Sted", text: "Sammen finder vi det sted til afskeden, der passer jer bedst." },
               { title: "Ceremonileder", text: "I kan vælge en fra familien, en ven eller en professionel ceremonileder til at styre forløbet." },
-              { title: "Mindesamvær", text: "Mange ønsker et mindesamvær efter ceremonien. Jeg hjælper gerne med at koordinere dette." },
+              { title: "Mindesamvær", text: "Mange ønsker et mindesamvær efter ceremonien. Jeg koordinerer det gerne." },
             ].map((item) => (
               <div key={item.title} style={{ borderTop: "2px solid #3D6B4F", paddingTop: "20px" }}>
                 <h3 style={{ ...s.h3, fontSize: "17px" }}>{item.title}</h3>
@@ -135,9 +135,9 @@ export default function KimBorgerligAfsked() {
       <section style={{ background: "#F9F8F6", padding: "72px 32px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
           <p style={s.label}>Det praktiske</p>
-          <h2 style={s.h2}>Hvad hjælper jeg med?</h2>
+          <h2 style={s.h2}>Det tager jeg mig af</h2>
           <p style={s.body}>
-            Jeg hjælper med at planlægge og koordinere hele forløbet, fra valg af sted og indhold til selve dagen. Har I brug for en professionel ceremonileder, kan jeg hjælpe med at finde en.
+            Jeg planlægger og koordinerer hele forløbet, fra valg af sted og indhold til selve dagen. Har I brug for en professionel ceremonileder, kan jeg hjælpe med at finde en.
           </p>
           <ul style={{ paddingLeft: "24px", marginBottom: "32px" }}>
             {[
@@ -179,7 +179,7 @@ export default function KimBorgerligAfsked() {
             },
             {
               q: "Kan en borgerlig ceremoni kombineres med askespredning?",
-              a: "Ja. Efter en borgerlig bisættelse kan urnen bruges til askespredning over havet. Jeg hjælper med at arrangere begge dele.",
+              a: "Ja. Efter en borgerlig bisættelse kan urnen bruges til askespredning over havet. Jeg arrangerer begge dele.",
             },
             {
               q: "Hvad koster en borgerlig afsked?",

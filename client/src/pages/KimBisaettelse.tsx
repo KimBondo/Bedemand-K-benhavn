@@ -24,7 +24,7 @@ export default function KimBisaettelse() {
     >
       <SEO
         title="Bisættelse i København – Bedemand Kim Bondo"
-        description="Personlig hjælp til bisættelse i København og Nordsjælland. Jeg hjælper med det praktiske. Ring til mig på 28 14 60 11."
+        description="Personlig hjælp til bisættelse i København og Nordsjælland. Jeg tager mig af det praktiske. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/bisaettelse/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -138,7 +138,7 @@ export default function KimBisaettelse() {
             margin: "0 auto 40px",
           }}
         >
-          En bisættelse er den mest valgte afskedsform i Danmark. Jeg hjælper jer, fra I ringer, til alt er på plads.
+          En bisættelse er den mest valgte afskedsform i Danmark. Jeg tager mig af det hele, fra I ringer, til alt er på plads.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px" }}>
           <a
@@ -417,7 +417,7 @@ export default function KimBisaettelse() {
           Urnenedsættelsen
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          Bagefter kommer urnen til kirkegården, og nogle uger efter bisættelsen sættes den ned i gravstedet. Mange familier vælger at være med. Det er en lille, stille stund for de nærmeste, og præsten kan være med, hvis I ønsker det. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen. Ønsker I i stedet at <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>sprede asken over havet</a>, hjælper jeg også med det.
+          Bagefter kommer urnen til kirkegården, og nogle uger efter bisættelsen sættes den ned i gravstedet. Mange familier vælger at være med. Det er en lille, stille stund for de nærmeste, og præsten kan være med, hvis I ønsker det. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen. Ønsker I i stedet at <a href="/askespredning/" style={{ color: "#3D6B4F", textDecoration: "none", fontWeight: 600 }}>sprede asken over havet</a>, ordner jeg også det.
         </p>
       </section>
 

@@ -416,7 +416,7 @@ export default function KimProdukter() {
           </p>
           <h2 style={{ ...s.h2, fontSize: "clamp(20px, 2.6vw, 26px)", margin: "40px 0 12px" }}>Gravsten og urnesten</h2>
           <p style={s.body}>
-            Jeg hjælper med kontakten til stenhuggeren. Stenen sættes typisk op nogle måneder efter begravelsen, og kirkegårdens vedtægter bestemmer størrelse og materiale. <a href="/begravelse/#gravsten" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontWeight: 600 }}>Læs mere om gravsten</a>
+            Jeg tager mig af kontakten til stenhuggeren. Stenen sættes typisk op nogle måneder efter begravelsen, og kirkegårdens vedtægter bestemmer størrelse og materiale. <a href="/begravelse/#gravsten" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px", fontWeight: 600 }}>Læs mere om gravsten</a>
           </p>
         </div>
       </section>

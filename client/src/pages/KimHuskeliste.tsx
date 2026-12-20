@@ -22,9 +22,9 @@ const s = {
 };
 
 const FAQ = [
-  { q: "Hvad skal man gøre først ved dødsfald?", a: "Det første er at kontakte en læge, der konstaterer dødsfaldet og udsteder en dødsattest. Derefter kan I ringe til mig, når I er klar. Jeg sender anmodningen om begravelse eller ligbrænding og hjælper jer med resten." },
+  { q: "Hvad skal man gøre først ved dødsfald?", a: "Det første er at kontakte en læge, der konstaterer dødsfaldet og udsteder en dødsattest. Derefter kan I ringe til mig, når I er klar. Jeg sender anmodningen om begravelse eller ligbrænding og tager mig af resten." },
   { q: "Hvem har ansvaret for at planlægge begravelsen?", a: "Det er den person, der bestiller begravelsen, der har det juridiske ansvar for planlægningen og betalingen. Oftest er det den nærmeste pårørende." },
-  { q: "Hvad hjælper du med?", a: "Jeg hjælper med anmodningen om begravelse eller ligbrænding, koordinering med kirke og kapel, bestilling af kiste og urne, ansøgning om begravelseshjælp og den praktiske planlægning." },
+  { q: "Hvad tager du dig af?", a: "Jeg tager mig af anmodningen om begravelse eller ligbrænding, koordinering med kirke og kapel, bestilling af kiste og urne, ansøgning om begravelseshjælp og den praktiske planlægning." },
   { q: "Kan man få begravelseshjælp?", a: "Ja, i mange tilfælde. I 2026 er det offentlige tilskud op til 13.550 kr. Jeg søger begravelseshjælpen for jer. Læs mere på siden om begravelseshjælp." },
 ];
 
@@ -33,7 +33,7 @@ export default function KimHuskeliste() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Huskeliste ved dødsfald – Bedemand Kim Bondo"
-        description="Hvad skal I gøre, når en nærtstående dør? En huskeliste trin for trin – og hvad jeg hjælper med. Ring til mig på 28 14 60 11."
+        description="Hvad skal I gøre, når en nærtstående dør? En huskeliste trin for trin, og hvad jeg tager mig af. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/huskeliste/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -131,7 +131,7 @@ export default function KimHuskeliste() {
 
           <h3 style={s.h3}>Mindesamvær</h3>
           <p style={s.body}>
-            Mange ønsker at holde et mindesamvær efter ceremonien, til en kop kaffe og kage, eller noget andet. Det aftaler I selv med det ønskede sted (café, restaurant, sognehus o.l.). Jeg hjælper gerne med at koordinere.
+            Mange ønsker at holde et mindesamvær efter ceremonien, til en kop kaffe og kage, eller noget andet. Det aftaler I selv med det ønskede sted (café, restaurant, sognehus o.l.). Jeg koordinerer gerne.
           </p>
         </div>
       </section>
@@ -149,7 +149,7 @@ export default function KimHuskeliste() {
               "Tidspunkt for ceremoni i kapel eller kirke",
               "Evt. samtale med præst",
               "Valg af gravsted på kirkegård",
-              "Evt. aftale om gravsten med stenhugger. Jeg hjælper gerne med kontakt",
+              "Evt. aftale om gravsten med stenhugger. Jeg tager mig gerne af kontakten",
               "Blomster til ceremonien",
               "Evt. dødsannonce",
               "6 personer til at bære kisten, hvis kisten ikke skal blive stående",

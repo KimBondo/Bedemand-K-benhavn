@@ -118,7 +118,6 @@ export default function KimAfskedUdenCeremoni() {
             Se priser
           </a>
         </div>
-        <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>Ved bisættelse uden ceremoni koster en fysisk samtale, hvis I ønsker det, 995 kr. oveni pakkeprisen.</p>
         <div style={{ marginTop: "28px" }}>
           <KimPortraet />
         </div>
@@ -167,9 +166,9 @@ export default function KimAfskedUdenCeremoni() {
           Sådan foregår en bisættelse uden ceremoni
         </h2>
         {[
-          { num: "1", title: "Første kontakt", text: "Vi taler roligt om jeres ønsker. Jeg tager mig af papirerne og alt det praktiske, så I ikke skal tænke på det." },
+          { num: "1", title: "Første kontakt", text: "I fortæller mig jeres ønsker. Jeg tager mig af alt det administrative og det praktiske." },
           { num: "2", title: "Kisteilægning", text: "Jeg lægger selv afdøde i kisten. I kan vælge at være til stede, hvis I ønsker det." },
-          { num: "3", title: "Transport til krematoriet", text: "Jeg kører selv kisten direkte til krematoriet, med respekt og omhu." },
+          { num: "3", title: "Transport til krematoriet", text: "Jeg kører selv kisten direkte til krematoriet." },
           { num: "4", title: "Urnen", text: "Bagefter samles asken i en urne. Urnen kan sættes ned på en kirkegård, asken kan spredes over havet, eller urnen kan tages med til udlandet. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen." },
         ].map((step) => (
           <div key={step.num} style={{ display: "flex", gap: "24px", marginBottom: "40px", alignItems: "flex-start" }}>
