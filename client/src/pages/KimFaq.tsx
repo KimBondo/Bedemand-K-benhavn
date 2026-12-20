@@ -25,10 +25,10 @@ const FAQ_SECTIONS = [
   {
     title: "Om bedemand og processen",
     items: [
-      { q: "Hvad laver en bedemand?", a: "En bedemand hjælper de pårørende med alt det praktiske i forbindelse med et dødsfald, fra afhentning af afdøde, koordinering med kirke og myndigheder, til valg af kiste eller urne og planlægning af ceremonien. Jeg er med jer hele vejen.", link: null },
+      { q: "Hvad laver en bedemand?", a: "En bedemand tager sig af alt det praktiske i forbindelse med et dødsfald, fra afhentning af afdøde, koordinering med kirke og myndigheder, til valg af kiste eller urne og planlægning af ceremonien. Jeg er med jer hele vejen.", link: null },
       { q: "Hvornår skal jeg kontakte en bedemand?", a: "I kan kontakte mig, så snart I har behov, enten umiddelbart efter dødsfaldet eller allerede inden, hvis I ved, at det nærmer sig. Ring til mig på 28 14 60 11.", link: null },
       { q: "Hvad sker der, når jeg ringer til dig?", a: "Det er mig, der tager telefonen. Vi taler roligt om, hvad der er sket, og jeg fortæller jer, hvad der skal ske nu. I forpligter jer ikke til noget ved at ringe.", link: null },
-      { q: "Hjælper bedemanden med papirarbejdet?", a: "Ja. Jeg tager mig af det praktiske. Jeg udarbejder et prisoverslag, sender anmodningen om begravelse eller ligbrænding, når lægen har udstedt dødsattesten, og kontakter kirke og kirkegård. Jeg henviser jer til præsten om selve højtideligheden og træffer aftaler med blomsterhandler, trykkeri, aviser, stenhugger, organist og kor. Jeg lægger ud for leverandørerne og søger begravelseshjælp på jeres vegne. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen.", link: "/priser/" },
+      { q: "Tager bedemanden sig af papirarbejdet?", a: "Ja. Jeg tager mig af alt det administrative og det praktiske. Jeg udarbejder et prisoverslag, sender anmodningen om begravelse eller ligbrænding, når lægen har udstedt dødsattesten, og kontakter kirke og kirkegård. Jeg henviser jer til præsten om selve højtideligheden og træffer aftaler med blomsterhandler, trykkeri, aviser, stenhugger, organist og kor. Jeg lægger ud for leverandørerne og søger begravelseshjælp på jeres vegne. I kan selv hente urnen, eller jeg kan køre den for jer. Det er kirkegården, der står for urnenedsættelsen.", link: "/priser/" },
       { q: "Kan jeg planlægge begravelsen på forhånd?", a: "Ja. Mange vælger at planlægge deres egen afsked på forhånd, så de pårørende slipper for at træffe svære beslutninger i en tung tid. Jeg tilbyder et hjemmebesøg, Min Sidste Vilje, uden beregning og uden forpligtelse. Her skriver vi jeres ønsker ned. Ring til mig, så taler vi om mulighederne.", link: "/min-sidste-vilje/" },
     ],
   },
@@ -40,7 +40,7 @@ const FAQ_SECTIONS = [
       { q: "Hvad er en bisættelse uden ceremoni?", a: "En bisættelse uden ceremoni er den mest enkle form for afsked, hvor jeg kører afdøde direkte til krematoriet, uden en ceremoni først. Den vælges ofte, hvis afdøde ønskede det enkelt.", link: "/afsked-uden-ceremoni/" },
       { q: "Hvad er en borgerlig ceremoni?", a: "En borgerlig ceremoni er en afsked uden religiøse ritualer. Indholdet bestemmer I: musik, taler og tekster. Sammen finder vi det sted til afskeden, der passer jer bedst.", link: "/borgerlig-afsked/" },
       { q: "Hvad er en kirkelig ceremoni?", a: "En kirkelig ceremoni følger den danske folkekirkes ritualer med jordpåkastelse, salmer og præst. Ceremonien holdes typisk i en kirke, men kan også holdes i et kapel.", link: "/kirkelig-afsked/" },
-      { q: "Hvad er askespredning, og hvem kan vælge det?", a: "Askespredning betyder, at asken spredes over åbent hav. Det er ikke tilladt at sprede aske på land, i skove, søer eller vandløb. Asken kan spredes, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg hjælper jer med papirerne.", link: "/askespredning/" },
+      { q: "Hvad er askespredning, og hvem kan vælge det?", a: "Askespredning betyder, at asken spredes over åbent hav. Det er ikke tilladt at sprede aske på land, i skove, søer eller vandløb. Asken kan spredes, hvis afdøde skriftligt har ønsket det. Findes der ikke et skriftligt ønske, afgør sognepræsten som begravelsesmyndighed, om kravet kan fraviges. Jeg ordner papirerne.", link: "/askespredning/" },
     ],
   },
   {
@@ -61,7 +61,7 @@ const FAQ_SECTIONS = [
   {
     title: "Praktiske spørgsmål",
     items: [
-      { q: "Hvad skal jeg gøre, når nogen dør?", a: "Første skridt er at kontakte en læge, der kan konstatere dødsfaldet og udstede en dødsattest. Derefter kan I ringe til mig, når I er klar, så hjælper jeg jer med resten.", link: "/hvad-sker-der/" },
+      { q: "Hvad skal jeg gøre, når nogen dør?", a: "Første skridt er at kontakte en læge, der kan konstatere dødsfaldet og udstede en dødsattest. Derefter kan I ringe til mig, når I er klar, så tager jeg mig af resten.", link: "/hvad-sker-der/" },
       { q: "Hvad skal jeg huske at ordne efter et dødsfald?", a: "Der er mange praktiske ting at ordne, fra myndighederne og banken til opsigelse af abonnementer. Jeg har lavet en huskeliste, der guider jer igennem de vigtigste trin.", link: "/huskeliste/" },
       { q: "Hvor hurtigt skal en begravelse finde sted?", a: "Hovedreglen er, at begravelse eller bisættelse skal finde sted senest 8 dage efter dødsfaldet. Dødsdagen tæller med. Kirkegården kan forlænge fristen til 14 dage, når afdøde opbevares på køl, og det er almindeligt i praksis. Jeg holder øje med fristerne for jer.", link: "/huskeliste/" },
       { q: "Hvad gør man, hvis dødsfaldet sker i hjemmet?", a: "Ring til afdødes egen læge eller til 1813 uden for lægens åbningstid. Lægen skal konstatere dødsfaldet og udstede dødsattesten. Derefter kan I ringe til mig på 28 14 60 11. Der er ingen hast; afdøde kan godt blive hjemme et stykke tid, hvis I ønsker at sige farvel i ro.", link: "/huskeliste/" },

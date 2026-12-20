@@ -452,7 +452,7 @@ export default function KimPriser() {
         <section style={{ marginBottom: "56px" }}>
           <h2 style={s.h2}>Dødsannoncer</h2>
           <p style={s.body}>
-            Jeg hjælper gerne med indrykning af dødsannonce i trykte aviser og på portalen Afdøde.dk, så I ikke selv skal gøre det.
+            Jeg sørger gerne for indrykning af dødsannonce i trykte aviser og på portalen Afdøde.dk, så I ikke selv skal gøre det.
           </p>
           <p style={s.body}>
             Udarbejdelse af dødsannonce er inkluderet i mit honorar. Avisens pris for indrykning kommer oveni.
@@ -464,7 +464,7 @@ export default function KimPriser() {
         <section style={{ marginBottom: "56px" }}>
           <h2 style={s.h2}>Sangblade</h2>
           <p style={s.body}>
-            Mange ønsker at synge sange, der ikke fremgår af Den Danske Salmebog. Jeg hjælper med udarbejdelse af trykte sanghæfter, så de sange, I ønsker, kan synges til ceremonien.
+            Mange ønsker at synge sange, der ikke fremgår af Den Danske Salmebog. Jeg sørger for trykte sanghæfter, så de sange, I ønsker, kan synges til ceremonien.
           </p>
         </section>
 

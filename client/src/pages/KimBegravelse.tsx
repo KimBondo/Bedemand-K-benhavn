@@ -150,7 +150,7 @@ export default function KimBegravelse() {
           Kirkelig eller borgerlig begravelse
         </h2>
         <p style={{ fontSize: "clamp(15px, 1.6vw, 17px)", color: "#4a6270", lineHeight: 1.8 }}>
-          En kirkelig begravelse holdes i kirken med præst, salmer og jordpåkastelse. En borgerlig begravelse holdes uden religiøse ritualer. Sammen finder vi det sted til afskeden, der passer jer bedst. Jeg hjælper med begge dele.
+          En kirkelig begravelse holdes i kirken med præst, salmer og jordpåkastelse. En borgerlig begravelse holdes uden religiøse ritualer. Sammen finder vi det sted til afskeden, der passer jer bedst. Jeg ordner begge dele.
         </p>
       </section>
 

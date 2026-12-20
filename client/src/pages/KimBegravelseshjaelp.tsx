@@ -132,7 +132,7 @@ export default function KimBegravelseshjaelp() {
             Den fulde begravelseshjælp er op til 13.550 kr., og min bisættelse uden ceremoni koster 9.995 kr. Er afdøde berettiget til hele beløbet, kan hjælpen altså dække pakken. Alt efter hvordan afskeden skal være, kan der komme udgifter oveni. Dem gennemgår jeg med jer, før I beslutter noget – og I kan altid se dem på <a href="/priser/" style={s.link}>prissiden</a>.
           </p>
           <p style={s.body}>
-            Derudover har enkelte fagforeninger fortsat ordninger med begravelseshjælp. Afdødes fagforening kan oplyse om dette. Jeg hjælper gerne med at undersøge det.
+            Derudover har enkelte fagforeninger fortsat ordninger med begravelseshjælp. Afdødes fagforening kan oplyse om dette. Jeg undersøger det gerne.
           </p>
         </div>
       </section>
@@ -150,7 +150,7 @@ export default function KimBegravelseshjaelp() {
           </p>
 
           <div style={{ background: "#fff", padding: "32px", borderRadius: "3px", border: "1px solid #e0dcd6", marginTop: "16px" }}>
-            <h3 style={{ ...s.h3, fontSize: "18px" }}>Det hjælper jeg med</h3>
+            <h3 style={{ ...s.h3, fontSize: "18px" }}>Det tager jeg mig af</h3>
             <ul style={{ paddingLeft: "24px", marginBottom: 0 }}>
               {[
                 "Ansøgning om offentlig begravelseshjælp via Udbetaling Danmark",

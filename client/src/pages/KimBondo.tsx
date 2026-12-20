@@ -246,18 +246,18 @@ export default function KimBondo() {
       </section>
 
       {/* ══════════════════════════════════════════════════════
-          DEN FØRSTE SAMTALE
+          NÅR I RINGER
       ══════════════════════════════════════════════════════ */}
       <section style={{ background: "#ffffff", padding: "64px 24px" }}>
         <div style={{ maxWidth: "640px", margin: "0 auto", textAlign: "center" }}>
           <h2 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(24px, 3.2vw, 34px)", color: "#2F3E46", lineHeight: 1.25, margin: "0 0 20px", textAlign: "center" }}>
-            Den første samtale
+            Når I ringer
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }}>
             I behøver ikke have besluttet noget, før I ringer. Mange ved ikke, hvor de skal begynde. Det er helt i orden.
           </p>
           <p style={{ ...{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }, margin: 0 }}>
-            Vi kan tale sammen i telefonen, jeg kan komme hjem til jer, eller I kan komme på mit kontor i Søborg. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Ved bisættelse uden ceremoni er telefonmødet med i prisen. Jeg lytter først, og så tager vi beslutningerne sammen, én ad gangen.
+            Jeg tager mig af alt det administrative og det praktiske. Jeg lytter først, og så tager vi beslutningerne sammen, én ad gangen.
           </p>
         </div>
       </section>
