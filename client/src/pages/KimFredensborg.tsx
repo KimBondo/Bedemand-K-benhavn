@@ -26,7 +26,7 @@ export default function KimFredensborg() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Bedemand Fredensborg, Humlebæk og Nivå – Kim Bondo"
-        description="Bedemand i Fredensborg, Humlebæk, Kokkedal og Nivå. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11."
+        description="Jeg tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/fredensborg/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -91,7 +91,7 @@ export default function KimFredensborg() {
           Bedemand i Fredensborg
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier i Fredensborg, Humlebæk, Kokkedal og Nivå. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -118,7 +118,7 @@ export default function KimFredensborg() {
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Kirkegårde i området er blandt andre Asminderød Kirkegård, Humlebæk Kirkegård og Torpen Kirkegård. Afskeden kan holdes i en kirke, i kapellet på Asminderød Kirkegård eller i Torpen Kapel. Sammen finder vi det sted, der passer jer bedst.
+            Kirkegårde i området er blandt andre Asminderød Kirkegård, Humlebæk Kirkegård og Torpen Kirkegård.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>

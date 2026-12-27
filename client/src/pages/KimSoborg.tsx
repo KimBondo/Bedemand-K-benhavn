@@ -86,13 +86,13 @@ export default function KimSoborg() {
         </ol>
       </nav>
 
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-kompakt" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Søborg</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Bedemand i Søborg og Gladsaxe
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier i hele Gladsaxe Kommune. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i hele Gladsaxe Kommune. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -123,7 +123,7 @@ export default function KimSoborg() {
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Gladsaxe Kirkegård ligger på Gladsaxe Møllevej. Afskeden kan holdes i en kirke eller i kapelsalen på Gladsaxe Kirkegård. Sammen finder vi det sted, der passer jer bedst.
+            Gladsaxe Kirkegård ligger på Gladsaxe Møllevej.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>

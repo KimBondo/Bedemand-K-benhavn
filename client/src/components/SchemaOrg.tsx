@@ -132,7 +132,7 @@ const KIM_LOCAL_BUSINESS = {
   "name": "Bedemand København",
   "alternateName": ["Bedemand Kim Bondo", "Bedemand København ApS"],
   "legalName": "Bedemand København ApS",
-  "description": `Personlig bedemand i København og Nordsjælland. Hjælp til bisættelse, begravelse og afsked med nærvær og ro. Gennemsigtige priser – bisættelse uden ceremoni ${kr(PAKKEPRISER.uden)} kr., begravelse fra ${kr(PAKKEPRISER.begravelse)} kr. og bisættelse med ceremoni fra ${kr(PAKKEPRISER.bisaettelse)} kr.`,
+  "description": `Selvstændig bedemand i København og Nordsjælland, der tager sig af bisættelser og begravelser. Bisættelse uden ceremoni ${kr(PAKKEPRISER.uden)} kr., begravelse fra ${kr(PAKKEPRISER.begravelse)} kr. og bisættelse med ceremoni fra ${kr(PAKKEPRISER.bisaettelse)} kr.`,
   "url": `${BASE_URL}/`,
   "telephone": "+45 28 14 60 11",
   "email": "kim@bedemandkobenhavn.dk",
@@ -192,7 +192,7 @@ const WEBSITE_SCHEMA = {
   "@id": `${BASE_URL}/#website`,
   "url": `${BASE_URL}/`,
   "name": "Bedemand København",
-  "description": "Personlig bedemand i København og Nordsjælland. Bisættelse, begravelse og afsked med nærvær og ro.",
+  "description": "Selvstændig bedemand i København og Nordsjælland. Bisættelse og begravelse.",
   "inLanguage": "da-DK",
   // Udgiveren er selve virksomheden – samme @id som LocalBusiness, så der kun findes én identitet
   "publisher": { "@id": `${BASE_URL}/#business` }

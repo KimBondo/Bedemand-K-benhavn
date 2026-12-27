@@ -10,7 +10,7 @@ const PERSON_SCHEMA = {
   "@id": "https://www.bedemandkobenhavn.dk/om-kim/#kim-bondo",
   "name": "Kim Bondo",
   "jobTitle": "Selvstændig bedemand",
-  "description": "Selvstændig bedemand med base i Gladsaxe og Søborg, der hjælper familier i København, Storkøbenhavn og Nordsjælland med fokus på nærvær, ro og gennemsigtige priser.",
+  "description": "Selvstændig bedemand med base i Gladsaxe og Søborg, der tager sig af begravelser og bisættelser i København, Storkøbenhavn og Nordsjælland.",
   "url": "https://www.bedemandkobenhavn.dk/om-kim/",
   "image": "https://www.bedemandkobenhavn.dk/images/kim-bondo-bedemand-portraet.webp",
   "telephone": "+45 28 14 60 11",
@@ -56,7 +56,7 @@ export default function KimOmKim() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Om Kim Bondo – Personlig bedemand, København"
-        description="Mød Kim Bondo – selvstændig bedemand i Gladsaxe og Søborg. Jeg hjælper familier i København, Storkøbenhavn og Nordsjælland. Ring til mig på 28 14 60 11."
+        description="Mød Kim Bondo, selvstændig bedemand i Søborg. Jeg tager mig af begravelser og bisættelser i København og Nordsjælland. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/om-kim/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -190,25 +190,25 @@ export default function KimOmKim() {
                 Jeg hedder Kim Bondo, og jeg er selvstændig bedemand med base i Gladsaxe og Søborg. Jeg kører i hele København, Storkøbenhavn og Nordsjælland – og efter aftale på resten af Sjælland til de samme pakkepriser.
               </p>
               <p style={s.body}>
-                Før jeg blev bedemand, arbejdede jeg i mange år som terapeut. Her lærte jeg at være der for mennesker, at lytte, rumme og give plads, uanset hvad de har været igennem. Det har jeg taget med mig ind i arbejdet som bedemand.
+                Før jeg blev bedemand, arbejdede jeg i mange år som terapeut. Her lærte jeg at være der for mennesker, uanset hvad de har været igennem. Det har jeg taget med mig ind i arbejdet som bedemand.
               </p>
               <p style={s.body}>
-                Jeg har også drevet min egen forretning i mange år, så jeg er vant til planlægning, aftaler og at holde styr på mange ting på én gang. Som bedemand kan jeg bruge begge sider af mig selv: omsorgen for de efterladte og overblikket over alt det praktiske, så I trygt kan lægge det i mine hænder.
+                Jeg har også drevet min egen forretning i mange år, så jeg er vant til planlægning, aftaler og at holde styr på mange ting på én gang. Som bedemand bruger jeg begge dele, og I kan lægge det praktiske i mine hænder.
               </p>
               <p style={s.body}>
-                For mig handler arbejdet om at møde mennesker med nærvær og ro. Jeg ved, hvor vigtigt det er at kunne rumme både tårer, tavshed og et befriende smil – uden at skynde på nogen. Det er ikke en opgave for mig at hjælpe jer igennem en afsked. Det er et privilegium.
+                Jeg ved, hvor vigtigt det er ikke at skynde på nogen.
               </p>
               <p style={s.body}>
                 Det er mig, der tager telefonen. Det er mig, der kommer hjem til jer, og mig, der selv kører rustvognen og står ved højtideligheden. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen, så I ikke skal lægge ud.
               </p>
               <p style={s.body}>
-                Bedemand København er en lille, personlig begravelsesforretning, hvor I har mig som jeres faste kontakt hele vejen.
+                Bedemand København er en lille, personlig begravelsesforretning, hvor I har mig som jeres faste kontakt.
               </p>
               <p style={s.body}>
-                Jeg lægger stor vægt på gennemsigtighed. I får et skriftligt prisoverslag fra starten, så I ved, hvad tingene koster, og hvad det næste skridt er. Så kan I bruge jeres kræfter på hinanden i stedet for på papirarbejde.
+                I får et skriftligt prisoverslag fra starten, så I ved, hvad tingene koster, og hvad det næste skridt er. Så kan I bruge jeres kræfter på hinanden i stedet for på papirarbejde.
               </p>
               <p style={{ ...s.body, marginBottom: 0 }}>
-                I er velkomne til en uforpligtende samtale – ring eller skriv, når det passer jer. Bor I <a href="/sjaelland/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>et andet sted på Sjælland</a>, hjælper jeg også gerne.
+                I er velkomne til en uforpligtende samtale – ring eller skriv, når det passer jer. Bor I <a href="/sjaelland/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>et andet sted på Sjælland</a>, tager jeg mig også gerne af det.
               </p>
             </div>
           </div>

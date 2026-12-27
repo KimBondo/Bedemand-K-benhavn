@@ -26,7 +26,7 @@ export default function KimAmager() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Bedemand Amager, Kastrup og Sundby – Kim Bondo"
-        description="Bedemand på Amager – i Kastrup, Sundby, Tårnby og Dragør. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11."
+        description="Jeg tager mig af begravelser og bisættelser på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/amager/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -91,7 +91,7 @@ export default function KimAmager() {
           Bedemand på Amager
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -110,7 +110,7 @@ export default function KimAmager() {
           </p>
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse på Amager</h2>
           <p style={s.body}>
-            På Amager ordner jeg anmodningen om begravelse eller ligbrænding og kontakten til kirkegården, uanset om afdøde boede i Sundby, Kastrup eller Dragør. Hvad der sker i dagene efter et dødsfald, kan I læse om i <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
+            På Amager ordner jeg anmodningen om begravelse eller ligbrænding og kontakten til kirkegården, uanset om afdøde boede i Sundby, Kastrup eller Dragør. Hvad der sker i dagene efter et dødsfald, kan I læse om på siden <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
           </p>
           <p style={s.body}>
             Priserne står på <a href="/priser/" style={s.link}>prissiden</a>, og i <a href="/prisberegner/" style={s.link}>prisberegneren</a> kan I selv regne et overslag ud.
@@ -118,7 +118,7 @@ export default function KimAmager() {
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Kirkegårde i området er Sundby Kirkegård, Tårnby Kirkegård og Kastrup Kirkegård. Afskeden kan holdes i en kirke, i kapelsalen på Sundby Kirkegård eller i kapellet på Kastrup Kirkegård. Sammen finder vi det sted, der passer jer bedst.
+            Kirkegårde i området er Sundby Kirkegård, Tårnby Kirkegård og Kastrup Kirkegård.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>

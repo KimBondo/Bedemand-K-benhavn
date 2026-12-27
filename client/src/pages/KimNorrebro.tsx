@@ -91,7 +91,7 @@ export default function KimNorrebro() {
           Bedemand på Nørrebro
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier på Nørrebro, i Nordvest og på Bispebjerg. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Nørrebro, i Nordvest og på Bispebjerg. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -110,7 +110,7 @@ export default function KimNorrebro() {
           </p>
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse på Nørrebro</h2>
           <p style={s.body}>
-            Assistens Kirkegård ligger midt i bydelen. Jeg sender anmodningen om begravelse eller ligbrænding til sognet og ordner kontakten til kirkegården. De første dage efter et dødsfald er beskrevet i <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
+            Jeg sender anmodningen om begravelse eller ligbrænding til sognet og ordner kontakten til kirkegården. De første dage efter et dødsfald er beskrevet i <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
           </p>
           <p style={s.body}>
             Alle priser står på <a href="/priser/" style={s.link}>prissiden</a>, og et vejledende overslag får I i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
@@ -118,7 +118,7 @@ export default function KimNorrebro() {
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Assistens Kirkegård ligger midt på Nørrebro. Afskeden kan holdes i en kirke eller i Søndre Kapel på Bispebjerg Kirkegård lige i nærheden. Sammen finder vi det sted, der passer jer bedst.
+            Assistens Kirkegård ligger midt på Nørrebro, og Bispebjerg Kirkegård ligger lige i nærheden.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>

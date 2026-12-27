@@ -26,7 +26,7 @@ export default function KimVesterbro() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Bedemand Vesterbro og Sydhavnen – Kim Bondo"
-        description="Bedemand på Vesterbro. Vestre Kirkegård ligger tæt på. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11."
+        description="Jeg tager mig af begravelser og bisættelser på Vesterbro, i Sydhavnen og i Kongens Enghave. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/vesterbro/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -91,7 +91,7 @@ export default function KimVesterbro() {
           Personlig bedemand på Vesterbro
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier på Vesterbro og i Sydhavnen. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Vesterbro og i Sydhavnen. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -122,7 +122,7 @@ export default function KimVesterbro() {
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Vestre Kirkegård ligger tæt på. Afskeden kan holdes i en kirke eller i Nordre Kapel på Vestre Kirkegård. Sammen finder vi det sted, der passer jer bedst.
+            Vestre Kirkegård ligger tæt på.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>
