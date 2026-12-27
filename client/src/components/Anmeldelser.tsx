@@ -17,7 +17,7 @@ const CITATER = [
   },
 ];
 
-export default function Anmeldelser() {
+export default function Anmeldelser({ titel = "Det siger familierne" }: { titel?: string }) {
   return (
     <section aria-labelledby="anmeldelser-titel" style={{ background: "#F9F8F6", padding: "8px 24px 48px" }}>
       <div style={{ maxWidth: "880px", margin: "0 auto" }}>
@@ -25,7 +25,7 @@ export default function Anmeldelser() {
           id="anmeldelser-titel"
           style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(20px, 2.5vw, 26px)", color: "#2F3E46", textAlign: "center", margin: "0 0 20px" }}
         >
-          Det siger familierne
+          {titel}
         </h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px" }}>
           {CITATER.map((c) => (

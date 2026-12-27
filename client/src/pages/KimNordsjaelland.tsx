@@ -4,6 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import KimNav from "@/components/KimNav";
 import PakkeprisBoks from "@/components/PakkeprisBoks";
 import KimPortraet from "@/components/KimPortraet";
+import Anmeldelser from "@/components/Anmeldelser";
 
 /**
  * Kim Bondo – Bedemand Nordsjælland (lokal SEO-landingsside)
@@ -33,7 +34,7 @@ export default function KimNordsjaelland() {
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Bedemand Nordsjælland – Kim Bondo"
-        description="Bedemand i hele Nordsjælland – fra Gentofte og Lyngby til Hillerød og Helsingør. Bisættelse uden ceremoni 9.995 kr. Ring til mig på 28 14 60 11."
+        description="Jeg tager mig af begravelser og bisættelser i hele Nordsjælland, fra Gentofte og Lyngby til Hillerød og Helsingør. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/nordsjaelland/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -108,13 +109,13 @@ export default function KimNordsjaelland() {
 
 
       {/* ── HERO ── */}
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "72px 32px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "72px 32px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Nordsjælland</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Personlig bedemand i Nordsjælland
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "660px", margin: "0 auto 16px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og dækker hele Nordsjælland. Jeg kører selv ud, også om aftenen og i weekenden, og I taler med den samme person hele vejen.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i hele Nordsjælland. Jeg kører selv ud, også om aftenen og i weekenden.
         </p>
         <div className="hero-knapper" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "16px", marginBottom: "24px" }}>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em" }}>Ring til mig på 28 14 60 11</a>
@@ -129,10 +130,29 @@ export default function KimNordsjaelland() {
         </div>
       </section>
 
+      {/* ── DERFOR RINGER FAMILIER TIL MIG ── */}
+      <section style={{ background: "#fff", padding: "56px 32px" }}>
+        <div style={{ maxWidth: "760px", margin: "0 auto" }}>
+          <h2 style={s.h2}>Derfor ringer familier til mig</h2>
+          <ul style={{ margin: 0, paddingLeft: "20px", listStyle: "disc" }}>
+            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg tager selv telefonen, og I taler med mig fra første opkald.</li>
+            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg kører selv ud, også om aftenen og i weekenden.</li>
+            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg er selv til stede ved højtideligheden.</li>
+            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Begravelseshjælpen søger jeg for jer, og den trækkes fra på fakturaen.</li>
+            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Mine priser står på <a href="/priser/" style={s.link}>prissiden</a>, før I ringer.</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* ── DET SKRIVER FAMILIERNE (ordrette Google-anmeldelser) ── */}
+      <div style={{ paddingTop: "40px", background: "#F9F8F6" }}>
+        <Anmeldelser titel="Det skriver familierne" />
+      </div>
+
       {/* ── PRISER ── */}
       <section style={{ background: "#fff", padding: "56px 32px 8px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <p style={s.label}>Gennemsigtige priser</p>
+          <p style={s.label}>Mine priser</p>
           <h2 style={s.h2}>Hvad koster en begravelse i Nordsjælland?</h2>
           <p style={{ ...s.body, marginBottom: 0 }}>
             Mine priser er de samme og står tydeligt på <a href="/priser/" style={s.link}>prissiden</a>, uanset om I bor i Helsingør, Hillerød eller Hundested. Dertil kommer udgifter til gravsted, blomster og kapelleje. <a href="/hvad-koster-en-begravelse/" style={s.link}>Læs mere om, hvad der påvirker prisen</a>.
@@ -145,13 +165,13 @@ export default function KimNordsjaelland() {
       {/* ── OM KIM I NORDSJÆLLAND ── */}
       <section style={{ background: "#fff", padding: "72px 32px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <p style={s.label}>Nærværende og tilgængelig</p>
+          <p style={s.label}>Bedemand i Nordsjælland</p>
           <h2 style={s.h2}>Bedemand i Nordsjælland</h2>
           <p style={s.body}>
             Nordsjælland er ikke en kommune, men egnen nord for København mellem Isefjorden og Øresund. I praksis dækker jeg Gentofte, Lyngby-Taarbæk, Rudersdal, Furesø, Allerød, Hørsholm, Fredensborg, Helsingør, Gribskov, Hillerød, Frederikssund og Halsnæs. Kirkeligt hører hele området under Helsingør Stift.
           </p>
           <p style={s.body}>
-            Sammen finder vi det sted til afskeden, der passer jer bedst, og transporten sørger jeg for.
+            Transporten sørger jeg for.
           </p>
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Kirkegårde og kapeller i Nordsjælland</h3>
           <p style={s.body}>
@@ -162,7 +182,7 @@ export default function KimNordsjaelland() {
           </p>
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Bedemand på Nordkysten</h3>
           <p style={s.body}>
-            Jeg hjælper også familier langs Nordkysten, i Hornbæk, Dronningmølle, Gilleleje og Tisvildeleje.
+            Jeg tager mig også af begravelser og bisættelser langs Nordkysten, i Hornbæk, Dronningmølle, Gilleleje og Tisvildeleje.
           </p>
           <a href="/om-kim/" style={s.link}>Læs mere om Kim Bondo</a>
         </div>
@@ -180,7 +200,6 @@ export default function KimNordsjaelland() {
             {[
               { by: "Helsingør", href: "/helsingor/" },
               { by: "Hornbæk", href: "/hornbaek/" },
-              { by: "Ålsgårde", href: "/alsgaarde/" },
               { by: "Humlebæk", href: "/humlebaek/" },
               { by: "Hørsholm", href: "/horsholm/" },
               { by: "Hillerød", href: "/hillerod/" },
@@ -219,7 +238,7 @@ export default function KimNordsjaelland() {
             {[
               { title: "Bisættelse", desc: "Ceremoni i kirke eller kapel.", href: "/bisaettelse/" },
               { title: "Begravelse", desc: "Kiste i jorden på en kirkegård. Jeg koordinerer med kirkegårdskontor, kordegn og præst.", href: "/begravelse/" },
-              { title: "Bisættelse uden ceremoni", desc: "En afsked uden kirkelig eller borgerlig ceremoni. Den enkleste løsning – 9.995 kr.", href: "/afsked-uden-ceremoni/" },
+              { title: "Bisættelse uden ceremoni", desc: "En afsked uden kirkelig eller borgerlig ceremoni. Den enkleste afsked. Prisen er 9.995 kr.", href: "/afsked-uden-ceremoni/" },
               { title: "Kirkelig afsked", desc: "Ceremoni med præst, salmer og jordpåkastelse.", href: "/kirkelig-afsked/" },
               { title: "Borgerlig afsked", desc: "Ceremoni uden religiøse ritualer. Flere af kapellerne kan bruges uanset tro.", href: "/borgerlig-afsked/" },
               { title: "Askespredning", desc: "Spredning af asken over åbent hav. Fra Nordsjælland er der kort vej til Øresund og Kattegat.", href: "/askespredning/" },
@@ -275,7 +294,7 @@ export default function KimNordsjaelland() {
           <p style={{ ...s.label, textAlign: "center" }}>Skriv til mig</p>
           <h2 style={{ ...s.h2, textAlign: "center", marginBottom: "12px" }}>Skriv til mig</h2>
           <p style={{ ...s.body, textAlign: "center", maxWidth: "480px", margin: "0 auto 40px" }}>
-            Skriv et par linjer herunder. Det må gerne være kort. Jeg vender tilbage, så hurtigt jeg kan.
+            Skriv et par linjer, også selvom I ikke ved, hvad I skal spørge om. Jeg vender tilbage, så hurtigt jeg kan.
           </p>
           <ContactForm />
           <p style={{ marginTop: "24px", fontFamily: "'Open Sans', sans-serif", fontSize: "14px", color: "#3D6B4F", textAlign: "center" }}>
