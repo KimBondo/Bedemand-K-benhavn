@@ -196,9 +196,6 @@ export default function KimOmKim() {
                 Jeg har også drevet min egen forretning i mange år, så jeg er vant til planlægning, aftaler og at holde styr på mange ting på én gang. Som bedemand bruger jeg begge dele, og I kan lægge det praktiske i mine hænder.
               </p>
               <p style={s.body}>
-                Jeg ved, hvor vigtigt det er ikke at skynde på nogen.
-              </p>
-              <p style={s.body}>
                 Det er mig, der tager telefonen. Det er mig, der kommer hjem til jer, og mig, der selv kører rustvognen og står ved højtideligheden. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen, så I ikke skal lægge ud.
               </p>
               <p style={s.body}>

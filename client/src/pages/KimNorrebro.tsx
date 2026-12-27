@@ -85,7 +85,7 @@ export default function KimNorrebro() {
         </ol>
       </nav>
 
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand på Nørrebro</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Bedemand på Nørrebro
