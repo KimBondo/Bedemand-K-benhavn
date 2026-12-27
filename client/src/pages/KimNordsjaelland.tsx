@@ -122,7 +122,6 @@ export default function KimNordsjaelland() {
           <a className="se-priser-mobil" href="/priser/" style={{ display: "inline-block", background: "transparent", color: "#2F3E46", fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "16px", padding: "16px 36px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.04em", border: "1.5px solid #b0b8bc" }}>Se priser</a>
         </div>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(15px, 1.7vw, 18px)", color: "#3d5260", maxWidth: "660px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Begravelseshjælpen søger jeg for jer.<br />
           <a href="/priser/" style={{ color: "#3D6B4F", fontWeight: 600, textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Begravelse fra 13.495 kr. · Bisættelse med ceremoni fra 14.995 kr.</a>
         </p>
         <div style={{ marginTop: "28px" }}>
@@ -136,7 +135,6 @@ export default function KimNordsjaelland() {
           <h2 style={s.h2}>Derfor ringer familier til mig</h2>
           <ul style={{ margin: 0, paddingLeft: "20px", listStyle: "disc" }}>
             <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg tager selv telefonen, og I taler med mig fra første opkald.</li>
-            <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg kører selv ud, også om aftenen og i weekenden.</li>
             <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Jeg er selv til stede ved højtideligheden.</li>
             <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Begravelseshjælpen søger jeg for jer, og den trækkes fra på fakturaen.</li>
             <li style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.75, color: "#3d4f5a", marginBottom: "10px" }}>Mine priser står på <a href="/priser/" style={s.link}>prissiden</a>, før I ringer.</li>
@@ -165,13 +163,9 @@ export default function KimNordsjaelland() {
       {/* ── OM KIM I NORDSJÆLLAND ── */}
       <section style={{ background: "#fff", padding: "72px 32px" }}>
         <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <p style={s.label}>Bedemand i Nordsjælland</p>
           <h2 style={s.h2}>Bedemand i Nordsjælland</h2>
           <p style={s.body}>
-            Nordsjælland er ikke en kommune, men egnen nord for København mellem Isefjorden og Øresund. I praksis dækker jeg Gentofte, Lyngby-Taarbæk, Rudersdal, Furesø, Allerød, Hørsholm, Fredensborg, Helsingør, Gribskov, Hillerød, Frederikssund og Halsnæs. Kirkeligt hører hele området under Helsingør Stift.
-          </p>
-          <p style={s.body}>
-            Transporten sørger jeg for.
+            Nordsjælland er ikke en kommune, men egnen nord for København mellem Isefjorden og Øresund. I praksis dækker jeg Gentofte, Lyngby-Taarbæk, Rudersdal, Furesø, Allerød, Hørsholm, Fredensborg, Helsingør, Gribskov, Hillerød, Frederikssund og Halsnæs. Kirkeligt hører hele området under Helsingør Stift. Transporten sørger jeg for.
           </p>
           <h3 style={{ ...s.h3, marginTop: "36px" }}>Kirkegårde og kapeller i Nordsjælland</h3>
           <p style={s.body}>
@@ -200,6 +194,7 @@ export default function KimNordsjaelland() {
             {[
               { by: "Helsingør", href: "/helsingor/" },
               { by: "Hornbæk", href: "/hornbaek/" },
+              { by: "Ålsgårde", href: "/alsgaarde/" },
               { by: "Humlebæk", href: "/humlebaek/" },
               { by: "Hørsholm", href: "/horsholm/" },
               { by: "Hillerød", href: "/hillerod/" },
