@@ -15,10 +15,10 @@ const s = {
 };
 
 const FAQ = [
-  { question: "Hvad koster en bisættelse på Nørrebro?", answer: "Hos mig koster en bisættelse uden ceremoni 9.995 kr., en begravelse fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. I kan altid se udgifter oveni på prissiden. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen." },
-  { question: "Hvad gør jeg først, når nogen dør?", answer: "Er dødsfaldet sket i hjemmet, skal en læge konstatere det og udstede dødsattesten. Ring til egen læge eller til 1813 uden for lægens åbningstid. På hospital eller plejehjem sørger personalet for det. Derefter kan I ringe til mig på 28 14 60 11." },
-  { question: "Kan du hente afdøde uden for normal arbejdstid?", answer: "Ja. Der kan komme et tillæg uden for almindelig arbejdstid. Beløbet og reglerne står på prissiden, og jeg gennemgår dem med jer, før I beslutter noget. Afdøde kan ofte blive, hvor hun eller han er, til næste morgen. Så bortfalder tillægget." },
-  { question: "Hvad koster kørslen?", answer: "Jeg regner kun den strækning, hvor afdøde er med i rustvognen, ikke min kørsel fra Søborg. Prisen og reglerne for kørslen står på prissiden." },
+  { question: "Hvad koster en bisættelse på Nørrebro?", answer: "En bisættelse uden ceremoni koster 9.995 kr., og en bisættelse med ceremoni fra 14.995 kr. Vælger I en begravelse, er prisen fra 13.495 kr. Udgifterne oveni står på prissiden, og begravelseshjælpen trækker jeg fra på fakturaen." },
+  { question: "Hvad gør vi først, når nogen dør hjemme?", answer: "Ring først til egen læge, eller til 1813 hvis lægen har lukket. Lægen konstaterer dødsfaldet og udsteder dødsattesten. Bagefter kan I ringe til mig." },
+  { question: "Kan afdøde hentes om aftenen eller i weekenden?", answer: "Ja, men uden for almindelig arbejdstid kommer der et tillæg. Det kan ofte undgås, fordi afdøde som regel kan blive, hvor hun eller han er, til næste morgen. Beløbet står på prissiden." },
+  { question: "Hvad koster rustvognen fra Nørrebro?", answer: "Kørslen regnes kun for den strækning, hvor afdøde er med. Min kørsel fra Søborg betaler I ikke for. Taksten står på prissiden." },
 ];
 
 export default function KimNorrebro() {
@@ -110,10 +110,10 @@ export default function KimNorrebro() {
           </p>
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse på Nørrebro</h2>
           <p style={s.body}>
-            Jeg står for det praktiske: anmodningen om begravelse eller ligbrænding, kontakten til kirke og kirkegård og ansøgningen om begravelseshjælp. Vil I vide, hvad der sker de første dage, kan I læse om, <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
+            Assistens Kirkegård ligger midt i bydelen. Jeg sender anmodningen om begravelse eller ligbrænding til sognet og ordner kontakten til kirkegården. De første dage efter et dødsfald er beskrevet i <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
           </p>
           <p style={s.body}>
-            I kan se alle mine priser på <a href="/priser/" style={s.link}>prissiden</a> og regne et vejledende overslag ud i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
+            Alle priser står på <a href="/priser/" style={s.link}>prissiden</a>, og et vejledende overslag får I i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
           </p>
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
@@ -157,9 +157,11 @@ export default function KimNorrebro() {
             <li><a href="/hvad-sker-der/" style={s.link}>Hvad sker der, når nogen dør?</a></li>
             <li><a href="/priser/" style={s.link}>Mine priser – og udgifter, der ikke går til mig</a></li>
             <li><a href="/prisberegner/" style={s.link}>Regn et overslag ud i prisberegneren</a></li>
+            <li><a href="/afsked-uden-ceremoni/" style={s.link}>Bisættelse uden ceremoni</a></li>
+            <li><a href="/om-kim/" style={s.link}>Om Kim Bondo</a></li>
           </ul>
           <p style={{ ...s.body, marginTop: "20px", marginBottom: 0 }}>
-            Jeg hjælper også familier i nærheden: <a href="/osterbro/" style={s.link}>Østerbro</a>, <a href="/vesterbro/" style={s.link}>Vesterbro</a> og <a href="/frederiksberg/" style={s.link}>Frederiksberg</a>.
+            Bor I tæt på Nørrebro, kan I også læse siderne om <a href="/osterbro/" style={s.link}>Østerbro</a>, <a href="/vesterbro/" style={s.link}>Vesterbro</a>, <a href="/frederiksberg/" style={s.link}>Frederiksberg</a> og <a href="/soborg/" style={s.link}>Søborg og Gladsaxe</a>.
           </p>
         </div>
       </section>

@@ -190,7 +190,7 @@ export default function KimOmKim() {
                 Jeg hedder Kim Bondo, og jeg er selvstændig bedemand med base i Gladsaxe og Søborg. Jeg kører i hele København, Storkøbenhavn og Nordsjælland – og efter aftale på resten af Sjælland til de samme pakkepriser.
               </p>
               <p style={s.body}>
-                Før jeg blev bedemand, arbejdede jeg i mange år som terapeut. Her lærte jeg at være der for mennesker i sorg og krise – at lytte, rumme og give plads, uanset hvad de har været igennem. Det har jeg taget med mig ind i arbejdet som bedemand.
+                Før jeg blev bedemand, arbejdede jeg i mange år som terapeut. Her lærte jeg at være der for mennesker, at lytte, rumme og give plads, uanset hvad de har været igennem. Det har jeg taget med mig ind i arbejdet som bedemand.
               </p>
               <p style={s.body}>
                 Jeg har også drevet min egen forretning i mange år, så jeg er vant til planlægning, aftaler og at holde styr på mange ting på én gang. Som bedemand kan jeg bruge begge sider af mig selv: omsorgen for de efterladte og overblikket over alt det praktiske, så I trygt kan lægge det i mine hænder.
@@ -199,7 +199,7 @@ export default function KimOmKim() {
                 For mig handler arbejdet om at møde mennesker med nærvær og ro. Jeg ved, hvor vigtigt det er at kunne rumme både tårer, tavshed og et befriende smil – uden at skynde på nogen. Det er ikke en opgave for mig at hjælpe jer igennem en afsked. Det er et privilegium.
               </p>
               <p style={s.body}>
-                Det er mig, der tager telefonen. Det er mig, der kommer hjem til jer, og mig, der selv kører rustvognen og står ved højtideligheden. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Ved bisættelse uden ceremoni er telefonmødet med i prisen. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen, så I ikke skal lægge ud.
+                Det er mig, der tager telefonen. Det er mig, der kommer hjem til jer, og mig, der selv kører rustvognen og står ved højtideligheden. Ved begravelse og bisættelse med ceremoni er et møde hjemme hos jer eller på mit kontor med i prisen. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen, så I ikke skal lægge ud.
               </p>
               <p style={s.body}>
                 Bedemand København er en lille, personlig begravelsesforretning, hvor I har mig som jeres faste kontakt hele vejen.

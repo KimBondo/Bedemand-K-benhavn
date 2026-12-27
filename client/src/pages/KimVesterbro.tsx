@@ -14,6 +14,13 @@ const s = {
   link: { color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px" } as React.CSSProperties,
 };
 
+const FAQ = [
+  { question: "Hvilken kirkegård ligger tættest på Vesterbro?", answer: "Vestre Kirkegård ligger tæt på både Vesterbro og Sydhavnen. Den er en af Københavns Kommunes kirkegårde." },
+  { question: "Dækker du også Sydhavnen?", answer: "Ja. Jeg tager mig af begravelser og bisættelser i Sydhavnen og på hele Vesterbro." },
+  { question: "Koster et gravsted mere, hvis afdøde ikke var medlem af folkekirken?", answer: "Ikke på Københavns Kommunes kirkegårde. Her er taksten den samme for medlemmer og ikke-medlemmer." },
+  { question: "Hvad koster en bisættelse på Vesterbro?", answer: "En bisættelse uden ceremoni koster 9.995 kr. hos mig, og en bisættelse med ceremoni koster fra 14.995 kr. På prissiden står det, der kan komme oveni." },
+];
+
 export default function KimVesterbro() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
@@ -25,6 +32,7 @@ export default function KimVesterbro() {
       />
       <SchemaOrg
         type="both"
+        faqItems={FAQ}
         areaServed={["Vesterbro", "Kgs. Enghave", "Sydhavnen"]}
         pageUrl="https://www.bedemandkobenhavn.dk/vesterbro/"
         breadcrumbs={[
@@ -101,6 +109,17 @@ export default function KimVesterbro() {
             Ring til mig, når I er klar. Jeg tager mig af alt det administrative og det praktiske.
           </p>
 
+          <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse på Vesterbro og i Sydhavnen</h2>
+          <p style={s.body}>
+            Vestre Kirkegård er en af Københavns Kommunes kirkegårde. Her er taksten for gravstedet den samme for medlemmer og ikke-medlemmer af folkekirken.
+          </p>
+          <p style={s.body}>
+            Anmodningen til sognet og ansøgningen om begravelseshjælp ordner jeg. Hjælpen bliver trukket fra på min faktura, så I ikke skal lægge den ud.
+          </p>
+          <p style={s.body}>
+            På <a href="/priser/" style={s.link}>prissiden</a> kan I se, hvad en afsked koster hos mig. Den enkleste form er en <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>.
+          </p>
+
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
             Vestre Kirkegård ligger tæt på. Afskeden kan holdes i en kirke eller i Nordre Kapel på Vestre Kirkegård. Sammen finder vi det sted, der passer jer bedst.
@@ -118,13 +137,30 @@ export default function KimVesterbro() {
         </div>
       </section>
 
+      <section style={{ background: "#fff", padding: "0 24px 56px" }}>
+        <div style={{ maxWidth: "680px", margin: "0 auto" }}>
+          <h2 style={s.h2}>Spørgsmål og svar</h2>
+          {FAQ.map((f) => (
+            <div key={f.question} style={{ borderBottom: "1px solid #e0dcd6", padding: "16px 0" }}>
+              <h3 style={{ ...s.h3, fontSize: "18px", marginBottom: "8px" }}>{f.question}</h3>
+              <p style={{ ...s.body, marginBottom: 0 }}>{f.answer.split("prissiden").map((del, i, arr) => (i < arr.length - 1 ? <span key={i}>{del}<a href="/priser/" style={s.link}>prissiden</a></span> : <span key={i}>{del}</span>))}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section style={{ background: "#EEF3EF", padding: "48px 24px" }}>
         <div style={{ maxWidth: "680px", margin: "0 auto" }}>
           <h2 style={s.h2}>Vil I læse mere først?</h2>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 2 }}>
             <li><a href="/hvad-sker-der/" style={s.link}>Hvad sker der, når nogen dør?</a></li>
             <li><a href="/priser/" style={s.link}>Mine priser – og udgifter, der ikke går til mig</a></li>
+            <li><a href="/afsked-uden-ceremoni/" style={s.link}>Bisættelse uden ceremoni</a></li>
+            <li><a href="/om-kim/" style={s.link}>Om Kim Bondo</a></li>
           </ul>
+          <p style={{ ...s.body, marginTop: "20px", marginBottom: 0 }}>
+            Nabobydelene har deres egne sider: <a href="/frederiksberg/" style={s.link}>Frederiksberg</a>, <a href="/amager/" style={s.link}>Amager</a> og <a href="/norrebro/" style={s.link}>Nørrebro</a>.
+          </p>
         </div>
       </section>
 

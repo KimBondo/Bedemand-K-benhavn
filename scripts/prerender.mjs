@@ -71,7 +71,7 @@ const ROUTES = [
 const ROUTE_META = {
   "/": {
     title: "Bedemand K\u00f8benhavn og Nordsj\u00e6lland \u2013 Kim Bondo",
-    description: "Bedemand i K\u00f8benhavn og Nordsj\u00e6lland. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Jeg f\u00f8lger jer hele vejen. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Bedemand i K\u00f8benhavn og Nordsj\u00e6lland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/afsked-uden-ceremoni": {
     title: "Bisættelse uden ceremoni \u2013 Bedemand Kim Bondo",
@@ -170,7 +170,7 @@ const ROUTE_META = {
     description: "Bedemand p\u00e5 \u00d8sterbro. Holmens og Garnisons Kirkeg\u00e5rd ligger i bydelen. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/fredensborg": {
-    title: "Bedemand Fredensborg \u2013 Kim Bondo",
+    title: "Bedemand Fredensborg, Humleb\u00e6k og Niv\u00e5 \u2013 Kim Bondo",
     description: "Bedemand i Fredensborg, Humleb\u00e6k, Kokkedal og Niv\u00e5. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/rudersdal": {
@@ -233,7 +233,7 @@ const ROUTE_META = {
   },
   "/soborg": {
     title: "Bedemand S\u00f8borg, Gladsaxe og Buddinge \u2013 Kim Bondo",
-    description: "Personlig bedemand med kontor p\u00e5 Vandt\u00e5rnsvej 62A i S\u00f8borg. Jeg hj\u00e6lper familier i S\u00f8borg, Buddinge, M\u00f8rkh\u00f8j og hele Gladsaxe. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i S\u00f8borg, Buddinge, M\u00f8rkh\u00f8j, Bagsv\u00e6rd og hele Gladsaxe. Kontor p\u00e5 Vandt\u00e5rnsvej 62A. Ring p\u00e5 28 14 60 11.",
   },
   "/vesterbro": {
     title: "Bedemand Vesterbro og Sydhavnen \u2013 Kim Bondo",
