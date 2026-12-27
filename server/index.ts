@@ -99,7 +99,7 @@ const ROUTE_META: Record<string, { title: string; description: string; image?: s
   },
   "/nordsjaelland": {
     title: "Bedemand Nordsjælland – Kim Bondo | Personlig hjælp",
-    description: "Bedemand i hele Nordsjælland – fra Gentofte og Lyngby til Hillerød og Helsingør. Bisættelse uden ceremoni 9.995 kr. Ring til mig på 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bisættelser i hele Nordsjælland, fra Gentofte og Lyngby til Hillerød og Helsingør. Ring til mig på 28 14 60 11.",
   },
   "/frederiksberg": {
     title: "Bedemand Frederiksberg – Kim Bondo | Personlig hjælp",

@@ -151,7 +151,7 @@ const ROUTE_META = {
   },
   "/nordsjaelland": {
     title: "Bedemand Nordsj\u00e6lland \u2013 Kim Bondo",
-    description: "Bedemand i hele Nordsj\u00e6lland \u2013 fra Gentofte og Lyngby til Hiller\u00f8d og Helsing\u00f8r. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i hele Nordsj\u00e6lland, fra Gentofte og Lyngby til Hiller\u00f8d og Helsing\u00f8r. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/norrebro": {
     title: "Bedemand N\u00f8rrebro \u2013 Kim Bondo",
