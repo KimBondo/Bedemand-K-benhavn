@@ -15,10 +15,10 @@ const s = {
 };
 
 const FAQ = [
-  { question: "Hvad koster en bisættelse på Nørrebro?", answer: "Hos mig koster en bisættelse uden ceremoni 9.995 kr., en begravelse fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. I kan altid se udgifter oveni på prissiden. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen." },
-  { question: "Hvad gør jeg først, når nogen dør?", answer: "Er dødsfaldet sket i hjemmet, skal en læge konstatere det og udstede dødsattesten. Ring til egen læge eller til 1813 uden for lægens åbningstid. På hospital eller plejehjem sørger personalet for det. Derefter kan I ringe til mig på 28 14 60 11." },
-  { question: "Kan du hente afdøde uden for normal arbejdstid?", answer: "Ja. Der kan komme et tillæg uden for almindelig arbejdstid. Beløbet og reglerne står på prissiden, og jeg gennemgår dem med jer, før I beslutter noget. Afdøde kan ofte blive, hvor hun eller han er, til næste morgen. Så bortfalder tillægget." },
-  { question: "Hvad koster kørslen?", answer: "Jeg regner kun den strækning, hvor afdøde er med i rustvognen, ikke min kørsel fra Søborg. Prisen og reglerne for kørslen står på prissiden." },
+  { question: "Hvad koster en bisættelse på Nørrebro?", answer: "En bisættelse uden ceremoni koster 9.995 kr., og en bisættelse med ceremoni fra 14.995 kr. Vælger I en begravelse, er prisen fra 13.495 kr. Udgifterne oveni står på prissiden, og begravelseshjælpen trækker jeg fra på fakturaen." },
+  { question: "Hvad gør vi først, når nogen dør hjemme?", answer: "Ring først til egen læge, eller til 1813 hvis lægen har lukket. Lægen konstaterer dødsfaldet og udsteder dødsattesten. Bagefter kan I ringe til mig." },
+  { question: "Kan afdøde hentes om aftenen eller i weekenden?", answer: "Ja, men uden for almindelig arbejdstid kommer der et tillæg. Det kan ofte undgås, fordi afdøde som regel kan blive, hvor hun eller han er, til næste morgen. Beløbet står på prissiden." },
+  { question: "Hvad koster rustvognen fra Nørrebro?", answer: "Kørslen regnes kun for den strækning, hvor afdøde er med. Min kørsel fra Søborg betaler I ikke for. Taksten står på prissiden." },
 ];
 
 export default function KimNorrebro() {
@@ -85,13 +85,13 @@ export default function KimNorrebro() {
         </ol>
       </nav>
 
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand på Nørrebro</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Bedemand på Nørrebro
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier på Nørrebro, i Nordvest og på Bispebjerg. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Nørrebro, i Nordvest og på Bispebjerg. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -110,15 +110,15 @@ export default function KimNorrebro() {
           </p>
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse på Nørrebro</h2>
           <p style={s.body}>
-            Jeg står for det praktiske: anmodningen om begravelse eller ligbrænding, kontakten til kirke og kirkegård og ansøgningen om begravelseshjælp. Vil I vide, hvad der sker de første dage, kan I læse om, <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
+            Jeg sender anmodningen om begravelse eller ligbrænding til sognet og ordner kontakten til kirkegården. De første dage efter et dødsfald er beskrevet i <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
           </p>
           <p style={s.body}>
-            I kan se alle mine priser på <a href="/priser/" style={s.link}>prissiden</a> og regne et vejledende overslag ud i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
+            Alle priser står på <a href="/priser/" style={s.link}>prissiden</a>, og et vejledende overslag får I i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
           </p>
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Assistens Kirkegård ligger midt på Nørrebro. Afskeden kan holdes i en kirke eller i Søndre Kapel på Bispebjerg Kirkegård lige i nærheden. Sammen finder vi det sted, der passer jer bedst.
+            Assistens Kirkegård ligger midt på Nørrebro, og Bispebjerg Kirkegård ligger lige i nærheden.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>
@@ -157,9 +157,11 @@ export default function KimNorrebro() {
             <li><a href="/hvad-sker-der/" style={s.link}>Hvad sker der, når nogen dør?</a></li>
             <li><a href="/priser/" style={s.link}>Mine priser – og udgifter, der ikke går til mig</a></li>
             <li><a href="/prisberegner/" style={s.link}>Regn et overslag ud i prisberegneren</a></li>
+            <li><a href="/afsked-uden-ceremoni/" style={s.link}>Bisættelse uden ceremoni</a></li>
+            <li><a href="/om-kim/" style={s.link}>Om Kim Bondo</a></li>
           </ul>
           <p style={{ ...s.body, marginTop: "20px", marginBottom: 0 }}>
-            Jeg hjælper også familier i nærheden: <a href="/osterbro/" style={s.link}>Østerbro</a>, <a href="/vesterbro/" style={s.link}>Vesterbro</a> og <a href="/frederiksberg/" style={s.link}>Frederiksberg</a>.
+            Bor I tæt på Nørrebro, kan I også læse siderne om <a href="/osterbro/" style={s.link}>Østerbro</a>, <a href="/vesterbro/" style={s.link}>Vesterbro</a>, <a href="/frederiksberg/" style={s.link}>Frederiksberg</a> og <a href="/soborg/" style={s.link}>Søborg og Gladsaxe</a>.
           </p>
         </div>
       </section>

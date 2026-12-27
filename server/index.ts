@@ -19,7 +19,7 @@ const DEFAULT_IMAGE = `${BASE_URL}/manus-storage/kim-beach-solo_609d5ab7.png`;
 const ROUTE_META: Record<string, { title: string; description: string; image?: string }> = {
   "/": {
     title: "Bedemand København og Nordsjælland – Kim Bondo",
-    description: "Bedemand i København og Nordsjælland. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Jeg følger jer hele vejen. Ring til mig på 28 14 60 11.",
+    description: "Bedemand i København og Nordsjælland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig på 28 14 60 11.",
   },
   "/priser": {
     title: "Bedemand priser 2026 – Kim Bondo, København",
@@ -107,7 +107,7 @@ const ROUTE_META: Record<string, { title: string; description: string; image?: s
   },
   "/amager": {
     title: "Bedemand Amager, Kastrup og Sundby – Kim Bondo",
-    description: "Bedemand på Amager – i Kastrup, Sundby, Tårnby og Dragør. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bisættelser på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Ring til mig på 28 14 60 11.",
   },
   "/sjaelland": {
     title: "Bedemand på Sjælland – Kim Bondo",
@@ -115,7 +115,7 @@ const ROUTE_META: Record<string, { title: string; description: string; image?: s
   },
   "/soborg": {
     title: "Bedemand Søborg, Gladsaxe og Buddinge – Kim Bondo",
-    description: "Personlig bedemand med kontor på Vandtårnsvej 62A i Søborg. Jeg hjælper familier i Søborg, Buddinge, Mørkhøj og hele Gladsaxe. Ring til mig på 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bisættelser i Søborg, Buddinge, Mørkhøj, Bagsværd og hele Gladsaxe. Kontor på Vandtårnsvej 62A. Ring på 28 14 60 11.",
   },
   "/osterbro": {
     title: "Bedemand Østerbro – Kim Bondo | Personlig hjælp på Østerbro",
@@ -127,7 +127,7 @@ const ROUTE_META: Record<string, { title: string; description: string; image?: s
   },
   "/vesterbro": {
     title: "Bedemand Vesterbro og Sydhavnen – Kim Bondo",
-    description: "Bedemand på Vesterbro. Vestre Kirkegård ligger tæt på. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bisættelser på Vesterbro, i Sydhavnen og i Kongens Enghave. Ring til mig på 28 14 60 11.",
   },
   "/produkter": {
     title: "Kister og urner til begravelse og bisættelse – Kim Bondo",
@@ -135,11 +135,11 @@ const ROUTE_META: Record<string, { title: string; description: string; image?: s
   },
   "/om-kim": {
     title: "Om Kim Bondo – Personlig bedemand i København",
-    description: "Mød Kim Bondo – selvstændig bedemand i Gladsaxe og Søborg. Jeg hjælper familier i København, Storkøbenhavn og Nordsjælland. Ring til mig på 28 14 60 11.",
+    description: "Mød Kim Bondo, selvstændig bedemand i Søborg. Jeg tager mig af begravelser og bisættelser i København og Nordsjælland. Ring til mig på 28 14 60 11.",
   },
   "/fredensborg": {
-    title: "Bedemand Fredensborg – Kim Bondo",
-    description: "Bedemand i Fredensborg, Humlebæk, Kokkedal og Nivå. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11.",
+    title: "Bedemand Fredensborg, Humlebæk og Nivå – Kim Bondo",
+    description: "Jeg tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Ring til mig på 28 14 60 11.",
   },
   "/rudersdal": {
     title: "Bedemand Rudersdal – Birkerød, Holte, Nærum, Vedbæk",

@@ -11,8 +11,8 @@ export default function AnmeldelseBoks() {
         Har I lyst til at fortælle andre om jeres oplevelse, kan I gøre det{" "}
         <a href={ANMELDELSE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "#3D6B4F", fontWeight: 600 }}>
           her
-        </a>{" "}
-        – men kun hvis det føles rigtigt for jer.
+        </a>
+        . Det bestemmer I selv.
       </p>
       <a href={ANMELDELSE_URL} target="_blank" rel="noopener noreferrer" style={{ display: "block", width: "120px", margin: "0 auto" }}>
         <img

@@ -49,7 +49,7 @@ export default function KimBondo() {
     >
       <SEO
         title="Bedemand København og Nordsjælland – Kim Bondo"
-        description="Bedemand i København og Nordsjælland. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Jeg følger jer hele vejen. Ring til mig på 28 14 60 11."
+        description="Bedemand i København og Nordsjælland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -176,7 +176,7 @@ export default function KimBondo() {
               margin: "24px auto 28px",
             }}
           >
-            Jeg hedder Kim Bondo. Når I ringer, er det mig, der tager telefonen, og mig, der følger jer hele vejen til afskeden. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen. Mine priser står åbent her på siden, og begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
+            Jeg hedder Kim Bondo. Når I ringer, er det mig, der tager telefonen, og mig, I taler med, helt frem til afskeden. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen. Mine priser står åbent her på siden, og begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
           </p>
           <figure style={{ margin: "0 auto 20px", display: "flex", flexDirection: "column", alignItems: "center" }}>
             <picture>
@@ -222,16 +222,16 @@ export default function KimBondo() {
       <section style={{ background: "#EEF3EF", padding: "64px 24px" }}>
         <div style={{ maxWidth: "640px", margin: "0 auto" }}>
           <h2 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(24px, 3.2vw, 34px)", color: "#2F3E46", lineHeight: 1.25, margin: "0 0 20px", textAlign: "center" }}>
-            Når nogen lige er død
+            Det første, I skal gøre
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.7, color: "#3d5260", margin: "0 0 20px", textAlign: "center" }}>
             Mange ved ikke, hvad de skal gøre lige nu. Her er det vigtigste.
           </p>
           <ol style={{ margin: "0 0 20px", padding: 0, listStyle: "none", fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.7, color: "#3d5260" }}>
             {[
-              "Er dødsfaldet sket i hjemmet, skal en læge først konstatere det. Ring til egen læge eller til 1813 uden for lægens åbningstid. På hospital eller plejehjem hjælper personalet med det.",
-              "Ring derefter til mig, når I er klar. Der er ingen hast. Afdøde kan ofte blive, hvor hun eller han er, til næste morgen, så I kan sidde hos hende eller ham og sige farvel i ro.",
-              "Resten finder vi ud af sammen, i jeres tempo.",
+              "Ring først til egen læge, eller til 1813 uden for lægens åbningstid. Lægen skal konstatere dødsfaldet, når det er sket i hjemmet. På hospital eller plejehjem sørger personalet for det.",
+              "Ring derefter til mig, når I er klar. Der er ingen hast. Afdøde kan ofte blive, hvor hun eller han er, til næste morgen, så I kan sidde hos hende eller ham og sige farvel.",
+              "Resten tager vi sammen, én ting ad gangen.",
             ].map((tekst, i) => (
               <li key={i} style={{ display: "flex", gap: "14px", alignItems: "flex-start", marginBottom: "14px" }}>
                 <span aria-hidden="true" style={{ flexShrink: 0, width: "28px", height: "28px", borderRadius: "50%", background: "#3D6B4F", color: "#fff", fontWeight: 700, fontSize: "14px", display: "inline-flex", alignItems: "center", justifyContent: "center", marginTop: "2px" }}>{i + 1}</span>
@@ -288,7 +288,7 @@ export default function KimBondo() {
                 </tbody>
               </table>
               <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "14px", lineHeight: 1.6, color: "#5a7a6a", margin: "12px 0 0" }}>
-                Mine priser står her, så I kan se dem i ro, før I ringer. Prisen omfatter mit honorar, kiste og rustvognskørsel og gælder hverdage. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
+                Mine priser står her, så I kan se dem, før I ringer. Prisen omfatter mit honorar, kiste og rustvognskørsel og gælder hverdage. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
               </p>
             </div>
             <div style={{ background: "#fff", border: "1px solid #e0dcd6", borderRadius: "4px", padding: "24px" }}>
@@ -319,7 +319,7 @@ export default function KimBondo() {
             Skal I vælge en lokal bedemand?
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }}>
-            I må frit vælge den bedemand, I føler jer trygge ved. Det behøver ikke være én i jeres postnummer.
+            I må frit vælge den bedemand, I har tillid til. Det behøver ikke være én i jeres postnummer.
           </p>
           <p style={{ ...{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 16px" }, margin: "24px 0 0", fontWeight: 600, color: "#2F3E46" }}>
             Ring gerne til mig på <a href="tel:+4528146011" style={{ color: "#3D6B4F", fontWeight: 700, textDecoration: "none", borderBottom: "1px solid #3D6B4F", whiteSpace: "nowrap" }}>28 14 60 11</a> og mærk efter, om jeg er den rette for jer. Det forpligter jer ikke til noget.
@@ -335,7 +335,7 @@ export default function KimBondo() {
             Bedemand i jeres område
           </h2>
           <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 20px" }}>
-            Jeg hjælper familier i hele København og Nordsjælland. På siderne for de enkelte områder kan I se kirker og kirkegårde tæt på jer.
+            Jeg tager mig af begravelser og bisættelser i hele København og Nordsjælland. På siderne for de enkelte områder kan I se kirker og kirkegårde tæt på jer.
           </p>
           <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", color: "#2F3E46", margin: "0 0 8px" }}>København</h3>
           <ul style={{ margin: "0 0 24px", paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 2, color: "#3d5260" }}>

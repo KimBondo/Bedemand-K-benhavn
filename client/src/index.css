@@ -191,4 +191,10 @@
 @media (max-width: 768px) {
   .hero-opkald.hero-kompakt { padding-top: 12px !important; }
   .hero-opkald.hero-kompakt h1 { margin-bottom: 10px !important; }
+  /* Lokale sider med lang intro: lidt tættere top, så knappen står fri af cookiebanneret ned til 360×640 */
+  .hero-opkald.hero-lokal { padding-top: 8px !important; }
+  .hero-opkald.hero-lokal > p:first-child { margin-bottom: 6px !important; }
+  .hero-opkald.hero-lokal h1 { margin-bottom: 8px !important; }
+  .hero-opkald.hero-lokal > p { margin-bottom: 12px !important; }
+  .hero-opkald.hero-lokal > p:not(:first-child) { font-size: 15px !important; }
 }

@@ -71,7 +71,7 @@ const ROUTES = [
 const ROUTE_META = {
   "/": {
     title: "Bedemand K\u00f8benhavn og Nordsj\u00e6lland \u2013 Kim Bondo",
-    description: "Bedemand i K\u00f8benhavn og Nordsj\u00e6lland. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Jeg f\u00f8lger jer hele vejen. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Bedemand i K\u00f8benhavn og Nordsj\u00e6lland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/afsked-uden-ceremoni": {
     title: "Bisættelse uden ceremoni \u2013 Bedemand Kim Bondo",
@@ -83,7 +83,7 @@ const ROUTE_META = {
   },
   "/amager": {
     title: "Bedemand Amager, Kastrup og Sundby \u2013 Kim Bondo",
-    description: "Bedemand p\u00e5 Amager \u2013 i Kastrup, Sundby, T\u00e5rnby og Drag\u00f8r. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser p\u00e5 Amager, ogs\u00e5 i Kastrup, Sundby, T\u00e5rnby og Drag\u00f8r. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/askespredning": {
     title: "Askespredning: regler, pris og forl\u00f8b \u2013 Kim Bondo",
@@ -159,7 +159,7 @@ const ROUTE_META = {
   },
   "/om-kim": {
     title: "Om Kim Bondo \u2013 Personlig bedemand, K\u00f8benhavn",
-    description: "M\u00f8d Kim Bondo \u2013 selvst\u00e6ndig bedemand i Gladsaxe og S\u00f8borg. Jeg hj\u00e6lper familier i K\u00f8benhavn, Stork\u00f8benhavn og Nordsj\u00e6lland. Ring til mig p\u00e5 28 14 60 11.",
+    description: "M\u00f8d Kim Bondo, selvst\u00e6ndig bedemand i S\u00f8borg. Jeg tager mig af begravelser og bis\u00e6ttelser i K\u00f8benhavn og Nordsj\u00e6lland. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/omraade": {
     title: "D\u00e6kningsomr\u00e5de \u2013 Bedemand Kim Bondo",
@@ -170,8 +170,8 @@ const ROUTE_META = {
     description: "Bedemand p\u00e5 \u00d8sterbro. Holmens og Garnisons Kirkeg\u00e5rd ligger i bydelen. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/fredensborg": {
-    title: "Bedemand Fredensborg \u2013 Kim Bondo",
-    description: "Bedemand i Fredensborg, Humleb\u00e6k, Kokkedal og Niv\u00e5. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Bedemand Fredensborg, Humleb\u00e6k og Niv\u00e5 \u2013 Kim Bondo",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i Fredensborg, Humleb\u00e6k, Kokkedal og Niv\u00e5. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/rudersdal": {
     title: "Bedemand Rudersdal \u2013 Birker\u00f8d, Holte, N\u00e6rum, Vedb\u00e6k",
@@ -233,11 +233,11 @@ const ROUTE_META = {
   },
   "/soborg": {
     title: "Bedemand S\u00f8borg, Gladsaxe og Buddinge \u2013 Kim Bondo",
-    description: "Personlig bedemand med kontor p\u00e5 Vandt\u00e5rnsvej 62A i S\u00f8borg. Jeg hj\u00e6lper familier i S\u00f8borg, Buddinge, M\u00f8rkh\u00f8j og hele Gladsaxe. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i S\u00f8borg, Buddinge, M\u00f8rkh\u00f8j, Bagsv\u00e6rd og hele Gladsaxe. Kontor p\u00e5 Vandt\u00e5rnsvej 62A. Ring p\u00e5 28 14 60 11.",
   },
   "/vesterbro": {
     title: "Bedemand Vesterbro og Sydhavnen \u2013 Kim Bondo",
-    description: "Bedemand p\u00e5 Vesterbro. Vestre Kirkeg\u00e5rd ligger t\u00e6t p\u00e5. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Jeg tager mig af begravelser og bis\u00e6ttelser p\u00e5 Vesterbro, i Sydhavnen og i Kongens Enghave. Ring til mig p\u00e5 28 14 60 11.",
   },
 };
 

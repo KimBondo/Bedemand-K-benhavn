@@ -15,18 +15,18 @@ const s = {
 };
 
 const FAQ = [
-  { question: "Hvad koster en bisættelse i Fredensborg?", answer: "Hos mig koster en bisættelse uden ceremoni 9.995 kr., en begravelse fra 13.495 kr. og en bisættelse med ceremoni fra 14.995 kr. I kan altid se udgifter oveni på prissiden. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen." },
-  { question: "Hvad gør jeg først, når nogen dør?", answer: "Er dødsfaldet sket i hjemmet, skal en læge konstatere det og udstede dødsattesten. Ring til egen læge eller til 1813 uden for lægens åbningstid. På hospital eller plejehjem sørger personalet for det. Derefter kan I ringe til mig på 28 14 60 11." },
-  { question: "Kan du hente afdøde uden for normal arbejdstid?", answer: "Ja. Der kan komme et tillæg uden for almindelig arbejdstid. Beløbet og reglerne står på prissiden, og jeg gennemgår dem med jer, før I beslutter noget. Afdøde kan ofte blive, hvor hun eller han er, til næste morgen. Så bortfalder tillægget." },
-  { question: "Hvad koster kørslen?", answer: "Jeg regner kun den strækning, hvor afdøde er med i rustvognen, ikke min kørsel fra Søborg. Prisen og reglerne for kørslen står på prissiden." },
+  { question: "Hvad koster en bisættelse i Fredensborg?", answer: "Priserne er de samme som i København: 9.995 kr. for en bisættelse uden ceremoni, fra 13.495 kr. for en begravelse og fra 14.995 kr. for en bisættelse med ceremoni. Prissiden viser, hvad der kan komme oveni." },
+  { question: "Hvem kontakter vi først ved et dødsfald i hjemmet?", answer: "Lægen skal først konstatere dødsfaldet. Ring til egen læge, eller til 1813 uden for åbningstiden. På plejehjem og hospital sørger personalet for det, og derefter kan I ringe til mig." },
+  { question: "Kører du også i Nordsjælland om aftenen og i weekenden?", answer: "Ja. Uden for almindelig arbejdstid er der et tillæg, som I finder på prissiden. Ofte kan afdøde blive til næste morgen, og så falder tillægget væk." },
+  { question: "Koster det mere at køre fra Søborg til Fredensborg?", answer: "Nej. Jeg regner kun den strækning, hvor afdøde er med i rustvognen. Taksten for kørslen står på prissiden." },
 ];
 
 export default function KimFredensborg() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Bedemand Fredensborg – Kim Bondo"
-        description="Bedemand i Fredensborg, Humlebæk, Kokkedal og Nivå. Bisættelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig på 28 14 60 11."
+        title="Bedemand Fredensborg, Humlebæk og Nivå – Kim Bondo"
+        description="Jeg tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Ring til mig på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/fredensborg/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -85,13 +85,13 @@ export default function KimFredensborg() {
         </ol>
       </nav>
 
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Fredensborg</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Bedemand i Fredensborg
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier i Fredensborg, Humlebæk, Kokkedal og Nivå. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -110,15 +110,15 @@ export default function KimFredensborg() {
           </p>
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse i Fredensborg</h2>
           <p style={s.body}>
-            Jeg står for det praktiske: anmodningen om begravelse eller ligbrænding, kontakten til kirke og kirkegård og ansøgningen om begravelseshjælp. Vil I vide, hvad der sker de første dage, kan I læse om, <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
+            I Fredensborg Kommune tager jeg mig af afskeder i Fredensborg, Humlebæk, Kokkedal og Nivå. Jeg sender anmodningen til sognet og søger begravelseshjælpen for jer. Læs også om, <a href="/hvad-sker-der/" style={s.link}>hvad der sker, når nogen dør</a>.
           </p>
           <p style={s.body}>
-            I kan se alle mine priser på <a href="/priser/" style={s.link}>prissiden</a> og regne et vejledende overslag ud i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
+            Mine pakkepriser gælder også i Nordsjælland. De står på <a href="/priser/" style={s.link}>prissiden</a>, og et overslag kan I regne ud i <a href="/prisberegner/" style={s.link}>prisberegneren</a>.
           </p>
 
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Kirkegårde i området er blandt andre Asminderød Kirkegård, Humlebæk Kirkegård og Torpen Kirkegård. Afskeden kan holdes i en kirke, i kapellet på Asminderød Kirkegård eller i Torpen Kapel. Sammen finder vi det sted, der passer jer bedst.
+            Kirkegårde i området er blandt andre Asminderød Kirkegård, Humlebæk Kirkegård og Torpen Kirkegård.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>
@@ -152,9 +152,11 @@ export default function KimFredensborg() {
             <li><a href="/hvad-sker-der/" style={s.link}>Hvad sker der, når nogen dør?</a></li>
             <li><a href="/priser/" style={s.link}>Mine priser – og udgifter, der ikke går til mig</a></li>
             <li><a href="/prisberegner/" style={s.link}>Regn et overslag ud i prisberegneren</a></li>
+            <li><a href="/afsked-uden-ceremoni/" style={s.link}>Bisættelse uden ceremoni</a></li>
+            <li><a href="/om-kim/" style={s.link}>Om Kim Bondo</a></li>
           </ul>
           <p style={{ ...s.body, marginTop: "20px", marginBottom: 0 }}>
-            Jeg hjælper også familier i nærheden: <a href="/humlebaek/" style={s.link}>Humlebæk</a>, <a href="/horsholm/" style={s.link}>Hørsholm</a> og <a href="/hillerod/" style={s.link}>Hillerød</a>.
+            Se også siderne om <a href="/humlebaek/" style={s.link}>Humlebæk</a>, <a href="/horsholm/" style={s.link}>Hørsholm</a> og <a href="/hillerod/" style={s.link}>Hillerød</a>.
           </p>
         </div>
       </section>

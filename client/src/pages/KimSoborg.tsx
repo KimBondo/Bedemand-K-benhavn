@@ -14,18 +14,26 @@ const s = {
   link: { color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", paddingBottom: "1px" } as React.CSSProperties,
 };
 
+const FAQ = [
+  { question: "Hvor ligger dit kontor?", answer: "Kontoret ligger på Vandtårnsvej 62A, kontor 11, 2860 Søborg." },
+  { question: "Dækker du også Buddinge, Mørkhøj og Bagsværd?", answer: "Ja. Jeg tager mig af begravelser og bisættelser i hele Gladsaxe Kommune, også i Buddinge, Mørkhøj og Bagsværd." },
+  { question: "Hvor ligger kirkegården i Gladsaxe?", answer: "Gladsaxe Kirkegård ligger på Gladsaxe Møllevej. Her er der også en kapelsal." },
+  { question: "Hvad koster en begravelse i Søborg?", answer: "En begravelse koster fra 13.495 kr. hos mig, og en bisættelse uden ceremoni koster 9.995 kr. Det, der kommer oveni, kan I se på prissiden." },
+];
+
 export default function KimSoborg() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
         title="Bedemand Søborg, Gladsaxe og Buddinge – Kim Bondo"
-        description="Personlig bedemand med kontor på Vandtårnsvej 62A i Søborg. Jeg hjælper familier i Søborg, Buddinge, Mørkhøj og hele Gladsaxe. Ring til mig på 28 14 60 11."
+        description="Jeg tager mig af begravelser og bisættelser i Søborg, Buddinge, Mørkhøj, Bagsværd og hele Gladsaxe. Kontor på Vandtårnsvej 62A. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/soborg/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
       <SchemaOrg
         type="both"
-        areaServed={["Gladsaxe", "Søborg", "Buddinge", "Mørkhøj"]}
+        faqItems={FAQ}
+        areaServed={["Gladsaxe", "Søborg", "Buddinge", "Mørkhøj", "Bagsværd"]}
         serviceName="Bedemand Søborg & Gladsaxe"
         pageUrl="https://www.bedemandkobenhavn.dk/soborg/"
         breadcrumbs={[
@@ -78,13 +86,13 @@ export default function KimSoborg() {
         </ol>
       </nav>
 
-      <section className="hero-opkald" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
+      <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Søborg</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
           Bedemand i Søborg og Gladsaxe
         </h1>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
-          Jeg er selvstændig bedemand og hjælper familier i hele Gladsaxe Kommune. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
+          Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i hele Gladsaxe Kommune. Det er mig, der tager telefonen, og mig, I taler med, helt frem til afskeden.
         </p>
         <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#fff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "16px", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>Ring til mig på 28 14 60 11</a>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "15px", color: "#5a7a6a", maxWidth: "520px", margin: "14px auto 0", lineHeight: 1.6 }}>I forpligter jer ikke til noget ved at ringe.</p>
@@ -102,9 +110,20 @@ export default function KimSoborg() {
             Ring til mig, når I er klar. Jeg tager mig af alt det administrative og det praktiske.
           </p>
 
+          <h2 style={{ ...s.h2, marginTop: "40px" }}>Begravelse og bisættelse i Søborg og Gladsaxe</h2>
+          <p style={s.body}>
+            Mit kontor ligger på Vandtårnsvej 62A i Søborg. Familier i Buddinge, Mørkhøj og Bagsværd har derfor kort vej til mig.
+          </p>
+          <p style={s.body}>
+            Når I har valgt mig, sender jeg anmodningen om begravelse eller ligbrænding til afdødes sogn. Begravelseshjælpen søger jeg hos Udbetaling Danmark og trækker beløbet fra på fakturaen.
+          </p>
+          <p style={s.body}>
+            Priserne er de samme i hele Gladsaxe og står på <a href="/priser/" style={s.link}>prissiden</a>. Ønsker I den enkleste afsked, kan I læse om <a href="/afsked-uden-ceremoni/" style={s.link}>bisættelse uden ceremoni</a>.
+          </p>
+
           <h2 style={{ ...s.h2, marginTop: "40px" }}>Kirker, kapeller og kirkegårde</h2>
           <p style={s.body}>
-            Gladsaxe Kirkegård ligger på Gladsaxe Møllevej. Afskeden kan holdes i en kirke eller i kapelsalen på Gladsaxe Kirkegård. Sammen finder vi det sted, der passer jer bedst.
+            Gladsaxe Kirkegård ligger på Gladsaxe Møllevej.
           </p>
           <h3 style={s.h3}>Kirker</h3>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 1.9, color: "#3d4f5a" }}>
@@ -120,13 +139,30 @@ export default function KimSoborg() {
         </div>
       </section>
 
+      <section style={{ background: "#fff", padding: "0 24px 56px" }}>
+        <div style={{ maxWidth: "680px", margin: "0 auto" }}>
+          <h2 style={s.h2}>Spørgsmål og svar</h2>
+          {FAQ.map((f) => (
+            <div key={f.question} style={{ borderBottom: "1px solid #e0dcd6", padding: "16px 0" }}>
+              <h3 style={{ ...s.h3, fontSize: "18px", marginBottom: "8px" }}>{f.question}</h3>
+              <p style={{ ...s.body, marginBottom: 0 }}>{f.answer.split("prissiden").map((del, i, arr) => (i < arr.length - 1 ? <span key={i}>{del}<a href="/priser/" style={s.link}>prissiden</a></span> : <span key={i}>{del}</span>))}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section style={{ background: "#EEF3EF", padding: "48px 24px" }}>
         <div style={{ maxWidth: "680px", margin: "0 auto" }}>
           <h2 style={s.h2}>Vil I læse mere først?</h2>
           <ul style={{ margin: 0, paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 2 }}>
             <li><a href="/hvad-sker-der/" style={s.link}>Hvad sker der, når nogen dør?</a></li>
             <li><a href="/priser/" style={s.link}>Mine priser – og udgifter, der ikke går til mig</a></li>
+            <li><a href="/afsked-uden-ceremoni/" style={s.link}>Bisættelse uden ceremoni</a></li>
+            <li><a href="/om-kim/" style={s.link}>Om Kim Bondo</a></li>
           </ul>
+          <p style={{ ...s.body, marginTop: "20px", marginBottom: 0 }}>
+            Fra kontoret i Søborg er der også kort vej til <a href="/gentofte/" style={s.link}>Gentofte</a>, <a href="/lyngby/" style={s.link}>Lyngby</a> og <a href="/norrebro/" style={s.link}>Nørrebro</a>.
+          </p>
         </div>
       </section>
 
