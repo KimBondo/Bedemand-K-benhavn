@@ -146,10 +146,20 @@ export default function KimBondo() {
           <style>{`
             .hero-portraet { width: 150px; height: 150px; }
             @media (max-width: 768px) {
-              .hero-tekst { padding-top: 28px !important; }
+              .hero-tekst { padding-top: 10px !important; padding-left: 16px !important; padding-right: 16px !important; }
               .hero-portraet { width: 104px; height: 104px; }
+              .hero-tekst .hero-linje { margin-bottom: 6px !important; }
+              .hero-tekst h1 { margin-bottom: 8px !important; font-size: 26px !important; }
+              .hero-tekst .hero-intro { font-size: 15px !important; line-height: 1.45 !important; margin-bottom: 8px !important; }
+            }
+            @media (max-width: 400px) {
+              .hero-tekst h1 { font-size: 22px !important; }
+              .hero-tekst .hero-linje { font-size: 12px !important; letter-spacing: 0.06em !important; }
             }
           `}</style>
+          <p className="hero-linje" style={{ fontFamily: "'Open Sans', sans-serif", fontWeight: 600, fontSize: "13px", letterSpacing: "0.12em", color: "#3D6B4F", textTransform: "uppercase", margin: "0 0 12px" }}>
+            Bedemand i København og Nordsjælland
+          </p>
           <h1
             style={{
               fontFamily: "'Lora', serif",
@@ -161,8 +171,14 @@ export default function KimBondo() {
               letterSpacing: "0.01em",
             }}
           >
-            Bedemand i København og Nordsjælland – jeg tager selv telefonen
+            Spirituel bedemand Kim Bondo
           </h1>
+          <p className="hero-intro" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 2vw, 20px)", color: "#3d5260", lineHeight: 1.65, maxWidth: "620px", margin: "0 auto 16px" }}>
+            Hvis jeres livssyn er holistisk, og I ved eller tror, at der er mere mellem himmel og jord, og I ønsker en bedemand, der arbejder med hjertet, så kan jeg være den rigtige bedemand for jer.
+          </p>
+          <p className="hero-intro" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 2vw, 20px)", color: "#3d5260", lineHeight: 1.65, maxWidth: "620px", margin: "0 auto 16px" }}>
+            Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+          </p>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "clamp(16px, 2vw, 19px)", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>
             Ring til mig på 28 14 60 11
           </a>
