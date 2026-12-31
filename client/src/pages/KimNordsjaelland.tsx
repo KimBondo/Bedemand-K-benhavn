@@ -33,8 +33,8 @@ export default function KimNordsjaelland() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Bedemand Nordsjælland – Kim Bondo"
-        description="Jeg tager mig af begravelser og bisættelser i hele Nordsjælland, fra Gentofte og Lyngby til Hillerød og Helsingør. Ring til mig på 28 14 60 11."
+        title="Spirituel bedemand Nordsjælland – Kim Bondo"
+        description="Spirituel bedemand i Nordsjælland. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/nordsjaelland/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -112,8 +112,11 @@ export default function KimNordsjaelland() {
       <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "72px 32px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Nordsjælland</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
-          Personlig bedemand i Nordsjælland
+          Spirituel bedemand i Nordsjælland
         </h1>
+        <p className="hero-spirituel" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#3d5260", maxWidth: "640px", margin: "0 auto 16px", lineHeight: 1.7 }}>
+          Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+        </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "660px", margin: "0 auto 16px", lineHeight: 1.7 }}>
           Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i hele Nordsjælland. Jeg kører selv ud, også om aftenen og i weekenden.
         </p>

@@ -82,8 +82,8 @@ const ROUTE_META = {
     description: "Kirkelig, borgerlig eller stille afsked i K\u00f8benhavn. Jeg tilrettel\u00e6gger begravelse og bis\u00e6ttelse efter jeres \u00f8nsker. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/amager": {
-    title: "Bedemand Amager, Kastrup og Sundby \u2013 Kim Bondo",
-    description: "Jeg tager mig af begravelser og bis\u00e6ttelser p\u00e5 Amager, ogs\u00e5 i Kastrup, Sundby, T\u00e5rnby og Drag\u00f8r. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Amager \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 Amager. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/askespredning": {
     title: "Askespredning: regler, pris og forl\u00f8b \u2013 Kim Bondo",
@@ -110,24 +110,24 @@ const ROUTE_META = {
     description: "Svar p\u00e5 de sp\u00f8rgsm\u00e5l, jeg oftest f\u00e5r, om begravelse, bis\u00e6ttelse, priser og begravelseshj\u00e6lp. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/frederiksberg": {
-    title: "Bedemand Frederiksberg \u2013 Kim Bondo",
-    description: "Personlig bedemand p\u00e5 Frederiksberg. Kommunens tre kirkeg\u00e5rde. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Frederiksberg \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 Frederiksberg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/gentofte": {
-    title: "Bedemand Gentofte \u2013 Kim Bondo",
-    description: "Bedemand i Gentofte, Hellerup, Charlottenlund og Vangede. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Gentofte \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Gentofte. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/helsingor": {
-    title: "Bedemand Helsing\u00f8r og Snekkersten \u2013 Kim Bondo",
-    description: "Bedemand i Helsing\u00f8r, Snekkersten, Esperg\u00e6rde og Hornb\u00e6k. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Helsing\u00f8r \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Helsing\u00f8r. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/hillerod": {
-    title: "Bedemand Hiller\u00f8d \u2013 Kim Bondo",
-    description: "Personlig bedemand i Hiller\u00f8d og omegn. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Hiller\u00f8d \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Hiller\u00f8d. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/horsholm": {
-    title: "Bedemand H\u00f8rsholm og Rungsted \u2013 Kim Bondo",
-    description: "Bedemand i H\u00f8rsholm og Rungsted. Kapellet p\u00e5 H\u00f8rsholm Kirkeg\u00e5rd kan bruges af alle. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand H\u00f8rsholm \u2013 Kim Bondo",
+    description: "Spirituel bedemand i H\u00f8rsholm. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/mindeord": {
     title: "Mindeord og tale ved begravelse \u2013 skabelon og eksempel",
@@ -146,56 +146,56 @@ const ROUTE_META = {
     description: "Kirkelig begravelse eller bis\u00e6ttelse med pr\u00e6st i K\u00f8benhavn. Jeg koordinerer kirke, kordegn og hele forl\u00f8bet. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/lyngby": {
-    title: "Bedemand Lyngby \u2013 Kim Bondo",
-    description: "Personlig bedemand i Lyngby, Virum, Sorgenfri og Taarb\u00e6k. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Lyngby \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Lyngby. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/nordsjaelland": {
-    title: "Bedemand Nordsj\u00e6lland \u2013 Kim Bondo",
-    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i hele Nordsj\u00e6lland, fra Gentofte og Lyngby til Hiller\u00f8d og Helsing\u00f8r. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Nordsj\u00e6lland \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Nordsj\u00e6lland. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/norrebro": {
-    title: "Bedemand N\u00f8rrebro \u2013 Kim Bondo",
-    description: "Bedemand p\u00e5 N\u00f8rrebro. Ved afsked med ceremoni kommer jeg gerne hjem til jer, og det er med i prisen. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand N\u00f8rrebro \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 N\u00f8rrebro. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/om-kim": {
-    title: "Om Kim Bondo \u2013 Personlig bedemand, K\u00f8benhavn",
-    description: "M\u00f8d Kim Bondo, selvst\u00e6ndig bedemand i S\u00f8borg. Jeg tager mig af begravelser og bis\u00e6ttelser i K\u00f8benhavn og Nordsj\u00e6lland. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Om Kim Bondo \u2013 spirituel bedemand",
+    description: "M\u00f8d Kim Bondo, spirituel bedemand med base i S\u00f8borg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg.",
   },
   "/omraade": {
-    title: "D\u00e6kningsomr\u00e5de \u2013 Bedemand Kim Bondo",
-    description: "Jeg d\u00e6kker K\u00f8benhavn og Nordsj\u00e6lland \u2013 Helsing\u00f8r, Hiller\u00f8d, Gentofte, Lyngby og hele Stork\u00f8benhavn. Ring til mig p\u00e5 28 14 60 11.",
+    title: "D\u00e6kningsomr\u00e5de \u2013 Spirituel bedemand Kim Bondo",
+    description: "Spirituel bedemand \u2013 her kommer jeg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/osterbro": {
-    title: "Bedemand \u00d8sterbro \u2013 Kim Bondo",
-    description: "Bedemand p\u00e5 \u00d8sterbro. Holmens og Garnisons Kirkeg\u00e5rd ligger i bydelen. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand \u00d8sterbro \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 \u00d8sterbro. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/fredensborg": {
-    title: "Bedemand Fredensborg, Humleb\u00e6k og Niv\u00e5 \u2013 Kim Bondo",
-    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i Fredensborg, Humleb\u00e6k, Kokkedal og Niv\u00e5. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Fredensborg \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Fredensborg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/rudersdal": {
-    title: "Bedemand Rudersdal \u2013 Birker\u00f8d, Holte, N\u00e6rum, Vedb\u00e6k",
-    description: "Bedemand i Birker\u00f8d, Holte, N\u00e6rum og Vedb\u00e6k. Rudersdals fem kirkeg\u00e5rde er kommunale. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Rudersdal \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Rudersdal. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/min-sidste-vilje": {
     title: "Min Sidste Vilje \u2013 skema og \u00f8nsker til egen begravelse",
     description: "Skriv jeres \u00f8nsker til afskeden ned. Hent skemaet Min Sidste Vilje, eller f\u00e5 hj\u00e6lp ved et hjemmebes\u00f8g uden beregning. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/hornbaek": {
-    title: "Bedemand Hornb\u00e6k \u2013 Kim Bondo",
-    description: "Personlig bedemand i Hornb\u00e6k. Hornb\u00e6k Kirke og de to kirkeg\u00e5rde. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Hornb\u00e6k \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Hornb\u00e6k. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/gilleleje": {
-    title: "Bedemand Gilleleje \u2013 Kim Bondo",
-    description: "Bedemand i Gilleleje, Gr\u00e6sted, Vejby og Blistrup. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Gilleleje \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Gilleleje. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/alsgaarde": {
-    title: "Bedemand \u00c5lsg\u00e5rde \u2013 Kim Bondo",
-    description: "Bedemand i \u00c5lsg\u00e5rde og Helleb\u00e6k. Helleb\u00e6k Kirke og \u00c5lsg\u00e5rde Kirkeg\u00e5rd. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand \u00c5lsg\u00e5rde \u2013 Kim Bondo",
+    description: "Spirituel bedemand i \u00c5lsg\u00e5rde. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/humlebaek": {
-    title: "Bedemand Humleb\u00e6k \u2013 Kim Bondo",
-    description: "Bedemand i Humleb\u00e6k. Humleb\u00e6k Kirke, Humleb\u00e6k Kirkeg\u00e5rd og Torpen Kapel. Bis\u00e6ttelse uden ceremoni 9.995 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Humleb\u00e6k \u2013 Kim Bondo",
+    description: "Spirituel bedemand i Humleb\u00e6k. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/prisberegner": {
     title: "Prisberegner – Bedemand Kim Bondo",
@@ -222,8 +222,8 @@ const ROUTE_META = {
     description: "Kister til begravelse og bis\u00e6ttelse fra 5.500 kr. og urner fra 950 kr. Tr\u00e6kister, papkiste og b\u00e6redygtige modeller. Ring til mig p\u00e5 28 14 60 11.",
   },
   "/sjaelland": {
-    title: "Bedemand p\u00e5 Sj\u00e6lland \u2013 Kim Bondo",
-    description: "Bedemand p\u00e5 hele Sj\u00e6lland. Jeg tager selv telefonen. Bis\u00e6ttelse uden ceremoni 9.995 kr., begravelse fra 13.495 kr. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Sj\u00e6lland \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 Sj\u00e6lland. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/tak": {
     title: "Tak for jeres besked \u2013 Bedemand Kim Bondo",
@@ -232,12 +232,12 @@ const ROUTE_META = {
     robots: "noindex",
   },
   "/soborg": {
-    title: "Bedemand S\u00f8borg, Gladsaxe og Buddinge \u2013 Kim Bondo",
-    description: "Jeg tager mig af begravelser og bis\u00e6ttelser i S\u00f8borg, Buddinge, M\u00f8rkh\u00f8j, Bagsv\u00e6rd og hele Gladsaxe. Kontor p\u00e5 Vandt\u00e5rnsvej 62A. Ring p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand S\u00f8borg \u2013 Kim Bondo",
+    description: "Spirituel bedemand i S\u00f8borg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/vesterbro": {
-    title: "Bedemand Vesterbro og Sydhavnen \u2013 Kim Bondo",
-    description: "Jeg tager mig af begravelser og bis\u00e6ttelser p\u00e5 Vesterbro, i Sydhavnen og i Kongens Enghave. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Vesterbro \u2013 Kim Bondo",
+    description: "Spirituel bedemand p\u00e5 Vesterbro. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
 };
 

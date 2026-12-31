@@ -25,8 +25,8 @@ export default function KimFredensborg() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Bedemand Fredensborg, Humlebæk og Nivå – Kim Bondo"
-        description="Jeg tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Ring til mig på 28 14 60 11."
+        title="Spirituel bedemand Fredensborg – Kim Bondo"
+        description="Spirituel bedemand i Fredensborg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/fredensborg/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -88,8 +88,11 @@ export default function KimFredensborg() {
       <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand i Fredensborg</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
-          Bedemand i Fredensborg
+          Spirituel bedemand i Fredensborg
         </h1>
+        <p className="hero-spirituel" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#3d5260", maxWidth: "640px", margin: "0 auto 16px", lineHeight: 1.7 }}>
+          Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+        </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
           Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser i Fredensborg, Humlebæk, Kokkedal og Nivå. Det er altid mig, der tager telefonen.
         </p>

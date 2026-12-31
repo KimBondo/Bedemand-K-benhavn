@@ -25,8 +25,8 @@ export default function KimAmager() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Bedemand Amager, Kastrup og Sundby – Kim Bondo"
-        description="Jeg tager mig af begravelser og bisættelser på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Ring til mig på 28 14 60 11."
+        title="Spirituel bedemand Amager – Kim Bondo"
+        description="Spirituel bedemand på Amager. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/amager/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -88,8 +88,11 @@ export default function KimAmager() {
       <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand på Amager</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
-          Bedemand på Amager
+          Spirituel bedemand på Amager
         </h1>
+        <p className="hero-spirituel" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#3d5260", maxWidth: "640px", margin: "0 auto 16px", lineHeight: 1.7 }}>
+          Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+        </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
           Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Amager, også i Kastrup, Sundby, Tårnby og Dragør. Det er altid mig, der tager telefonen.
         </p>

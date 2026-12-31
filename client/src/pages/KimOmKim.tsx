@@ -55,8 +55,8 @@ export default function KimOmKim() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Om Kim Bondo – Personlig bedemand, København"
-        description="Mød Kim Bondo, selvstændig bedemand i Søborg. Jeg tager mig af begravelser og bisættelser i København og Nordsjælland. Ring til mig på 28 14 60 11."
+        title="Om Kim Bondo – spirituel bedemand"
+        description="Mød Kim Bondo, spirituel bedemand med base i Søborg. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg."
         url="https://www.bedemandkobenhavn.dk/om-kim/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />

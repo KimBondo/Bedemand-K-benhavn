@@ -198,3 +198,18 @@
   .hero-opkald.hero-lokal > p { margin-bottom: 12px !important; }
   .hero-opkald.hero-lokal > p:not(:first-child) { font-size: 15px !important; }
 }
+
+/* Bysider med «spirituel»-sætningen under overskriften: tættere top på mobil, så knappen står fri af cookiebanneret */
+@media (max-width: 768px) {
+  .hero-opkald:has(.hero-spirituel) { padding-top: 8px !important; }
+  .hero-opkald:has(.hero-spirituel) > p:first-child { margin-bottom: 4px !important; }
+  .hero-opkald:has(.hero-spirituel) h1 { margin-bottom: 6px !important; font-size: 24px !important; }
+  .hero-opkald:has(.hero-spirituel) > p:not(:first-child) { font-size: 15px !important; line-height: 1.45 !important; margin-bottom: 8px !important; }
+}
+@media (max-width: 400px) {
+  .hero-opkald:has(.hero-spirituel) h1 { font-size: 21px !important; }
+  .hero-opkald:has(.hero-spirituel) { padding-top: 4px !important; padding-left: 16px !important; padding-right: 16px !important; }
+  .hero-opkald:has(.hero-spirituel) > p:first-child { margin-bottom: 2px !important; }
+  .hero-opkald:has(.hero-spirituel) h1 { margin-bottom: 4px !important; }
+  .hero-opkald:has(.hero-spirituel) > p:not(:first-child) { line-height: 1.35 !important; margin-bottom: 6px !important; }
+}

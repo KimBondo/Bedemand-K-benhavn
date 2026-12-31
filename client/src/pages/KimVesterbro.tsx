@@ -25,8 +25,8 @@ export default function KimVesterbro() {
   return (
     <div role="main" style={{ fontFamily: "'Open Sans', sans-serif", background: "#F9F8F6", color: "#2F3E46", margin: 0, padding: 0 }}>
       <SEO
-        title="Bedemand Vesterbro og Sydhavnen – Kim Bondo"
-        description="Jeg tager mig af begravelser og bisættelser på Vesterbro, i Sydhavnen og i Kongens Enghave. Ring til mig på 28 14 60 11."
+        title="Spirituel bedemand Vesterbro – Kim Bondo"
+        description="Spirituel bedemand på Vesterbro. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/vesterbro/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -88,8 +88,11 @@ export default function KimVesterbro() {
       <section className="hero-opkald hero-lokal" style={{ background: "#F9F8F6", padding: "64px 24px 56px", textAlign: "center" }}>
         <p style={s.label}>Bedemand på Vesterbro</p>
         <h1 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(28px, 4vw, 52px)", color: "#2F3E46", lineHeight: 1.2, maxWidth: "800px", margin: "0 auto 24px" }}>
-          Personlig bedemand på Vesterbro
+          Spirituel bedemand på Vesterbro
         </h1>
+        <p className="hero-spirituel" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#3d5260", maxWidth: "640px", margin: "0 auto 16px", lineHeight: 1.7 }}>
+          Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+        </p>
         <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 20px)", color: "#5a7a6a", maxWidth: "640px", margin: "0 auto 32px", lineHeight: 1.7 }}>
           Jeg er selvstændig bedemand og tager mig af begravelser og bisættelser på Vesterbro og i Sydhavnen. Det er altid mig, der tager telefonen.
         </p>
