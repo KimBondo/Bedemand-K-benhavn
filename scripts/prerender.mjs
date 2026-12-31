@@ -71,7 +71,7 @@ const ROUTES = [
 const ROUTE_META = {
   "/": {
     title: "Spirituel bedemand Kim Bondo",
-    description: "Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg. Ring til mig p\u00e5 28 14 60 11.",
+    description: "Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/afsked-uden-ceremoni": {
     title: "Bisættelse uden ceremoni \u2013 Bedemand Kim Bondo",

@@ -19,7 +19,7 @@ const DEFAULT_IMAGE = `${BASE_URL}/manus-storage/kim-beach-solo_609d5ab7.png`;
 const ROUTE_META: Record<string, { title: string; description: string; image?: string }> = {
   "/": {
     title: "Spirituel bedemand Kim Bondo",
-    description: "Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg. Ring til mig på 28 14 60 11.",
+    description: "Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11.",
   },
   "/priser": {
     title: "Bedemand priser 2026 – Kim Bondo, København",

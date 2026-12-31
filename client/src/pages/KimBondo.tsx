@@ -49,7 +49,7 @@ export default function KimBondo() {
     >
       <SEO
         title="Spirituel bedemand Kim Bondo"
-        description="Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg. Ring til mig på 28 14 60 11."
+        description="Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -187,7 +187,7 @@ export default function KimBondo() {
               margin: "24px auto 28px",
             }}
           >
-            Jeg hedder Kim Bondo. Når I ringer, er det mig, der tager telefonen, og mig, I taler med, helt frem til afskeden. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen.
+            Jeg hedder Kim Bondo. Når I ringer, er det altid mig, der tager telefonen. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen.
           </p>
           <figure style={{ margin: "0 auto 20px", display: "flex", flexDirection: "column", alignItems: "center" }}>
             <picture>
