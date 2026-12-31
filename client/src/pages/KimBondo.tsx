@@ -48,8 +48,8 @@ export default function KimBondo() {
       }}
     >
       <SEO
-        title="Bedemand København og Nordsjælland – Kim Bondo"
-        description="Bedemand i København og Nordsjælland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig på 28 14 60 11."
+        title="Spirituel bedemand Kim Bondo"
+        description="Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring på 28 14 60 11."
         url="https://www.bedemandkobenhavn.dk/"
         image="/images/kim-bondo-rustvogn-kyst.webp"
       />
@@ -146,8 +146,13 @@ export default function KimBondo() {
           <style>{`
             .hero-portraet { width: 150px; height: 150px; }
             @media (max-width: 768px) {
-              .hero-tekst { padding-top: 28px !important; }
+              .hero-tekst { padding-top: 10px !important; padding-left: 16px !important; padding-right: 16px !important; }
               .hero-portraet { width: 104px; height: 104px; }
+              .hero-tekst h1 { margin-bottom: 8px !important; font-size: 26px !important; }
+              .hero-tekst .hero-intro { font-size: 15px !important; line-height: 1.45 !important; margin-bottom: 8px !important; }
+            }
+            @media (max-width: 400px) {
+              .hero-tekst h1 { font-size: 22px !important; }
             }
           `}</style>
           <h1
@@ -161,8 +166,14 @@ export default function KimBondo() {
               letterSpacing: "0.01em",
             }}
           >
-            Bedemand i København og Nordsjælland – jeg tager selv telefonen
+            Spirituel bedemand Kim Bondo
           </h1>
+          <p className="hero-intro" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 2vw, 20px)", color: "#3d5260", lineHeight: 1.65, maxWidth: "620px", margin: "0 auto 16px" }}>
+            Hvis jeres livssyn er holistisk, og I ved eller tror, at der er mere mellem himmel og jord, og I ønsker en bedemand, der arbejder med hjertet, så kan jeg være den rigtige bedemand for jer.
+          </p>
+          <p className="hero-intro" style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 2vw, 20px)", color: "#3d5260", lineHeight: 1.65, maxWidth: "620px", margin: "0 auto 16px" }}>
+            Jeg kombinerer det almindelige praktiske og juridiske arbejde med en spirituel og intuitiv tilgang til afsked og sorg.
+          </p>
           <a href="tel:+4528146011" style={{ display: "inline-block", background: "#3D6B4F", color: "#ffffff", fontFamily: "'Open Sans', sans-serif", fontWeight: 700, fontSize: "clamp(16px, 2vw, 19px)", padding: "16px 32px", borderRadius: "3px", textDecoration: "none", letterSpacing: "0.03em" }}>
             Ring til mig på 28 14 60 11
           </a>
@@ -176,7 +187,7 @@ export default function KimBondo() {
               margin: "24px auto 28px",
             }}
           >
-            Jeg hedder Kim Bondo. Når I ringer, er det mig, der tager telefonen, og mig, I taler med, helt frem til afskeden. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen. Mine priser står åbent her på siden, og begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
+            Jeg hedder Kim Bondo. Når I ringer, er det altid mig, der tager telefonen. I behøver ikke vide, hvad I skal spørge om. Vi tager det et skridt ad gangen.
           </p>
           <figure style={{ margin: "0 auto 20px", display: "flex", flexDirection: "column", alignItems: "center" }}>
             <picture>
@@ -209,7 +220,7 @@ export default function KimBondo() {
             </figcaption>
           </figure>
           <p style={{ marginTop: "14px", fontSize: "15px", color: "#5a7a6a", fontFamily: "'Open Sans', sans-serif", lineHeight: 1.6 }}>
-            Med base i Gladsaxe og Søborg. Jeg kører i hele København, Storkøbenhavn og Nordsjælland.
+            Med base i Gladsaxe og Søborg.
           </p>
         </div>
       </section>
@@ -263,54 +274,6 @@ export default function KimBondo() {
       </section>
 
       {/* ══════════════════════════════════════════════════════
-          PRISER – kort oversigt
-      ══════════════════════════════════════════════════════ */}
-      <section style={{ background: "#F9F8F6", padding: "64px 24px" }}>
-        <div style={{ maxWidth: "760px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Lora', serif", fontWeight: 700, fontSize: "clamp(24px, 3.2vw, 34px)", color: "#2F3E46", lineHeight: 1.25, margin: "0 0 20px", textAlign: "center" }}>
-            Priser
-          </h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))", gap: "20px" }}>
-            <div style={{ background: "#fff", border: "1px solid #e0dcd6", borderRadius: "4px", padding: "24px" }}>
-              <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", color: "#2F3E46", margin: "0 0 14px" }}>Min pris</h3>
-              <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#3d5260" }}>
-                <tbody>
-                  {[
-                    ["Bisættelse uden ceremoni", "9.995 kr."],
-                    ["Begravelse", "Fra 13.495 kr."],
-                    ["Bisættelse med ceremoni", "Fra 14.995 kr."],
-                  ].map(([navn, pris]) => (
-                    <tr key={navn} style={{ borderBottom: "1px solid #ede9e4" }}>
-                      <td style={{ padding: "10px 12px 10px 0" }}>{navn}</td>
-                      <td style={{ padding: "10px 0", textAlign: "right", fontWeight: 700, color: "#2F3E46", whiteSpace: "nowrap" }}>{pris}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "14px", lineHeight: 1.6, color: "#5a7a6a", margin: "12px 0 0" }}>
-                Mine priser står her, så I kan se dem, før I ringer. Prisen omfatter mit honorar, kiste og rustvognskørsel og gælder hverdage. Begravelseshjælpen søger jeg for jer og trækker fra på fakturaen.
-              </p>
-            </div>
-            <div style={{ background: "#fff", border: "1px solid #e0dcd6", borderRadius: "4px", padding: "24px" }}>
-              <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", color: "#2F3E46", margin: "0 0 14px" }}>Udgifter, der ikke går til mig</h3>
-              <ul style={{ margin: "0 0 12px", paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "16px", lineHeight: 1.8, color: "#3d5260" }}>
-                {["Ligbrænding", "Gravsted og gravsten", "Urnenedsættelse", "Leje af kapel", "Kisteophold"].map((u) => (
-                  <li key={u}>{u}</li>
-                ))}
-              </ul>
-              <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "14px", lineHeight: 1.6, color: "#5a7a6a", margin: 0 }}>
-                Nogle udgifter går ikke til mig, og de afhænger af den afsked, I vælger. Dem bestemmer jeg ikke over, men jeg gennemgår dem med jer, så I ved, hvad I siger ja til.
-              </p>
-            </div>
-          </div>
-          <p style={{ textAlign: "center", margin: "24px 0 0", fontFamily: "'Open Sans', sans-serif", fontSize: "16px" }}>
-            <a href="/priser/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F", fontWeight: 600 }}>Se alle priser og tillæg</a>
-          </p>
-        </div>
-      </section>
-
-
-      {/* ══════════════════════════════════════════════════════
           SKAL I VÆLGE EN LOKAL BEDEMAND?
       ══════════════════════════════════════════════════════ */}
       <section style={{ background: "#EEF3EF", padding: "64px 24px" }}>
@@ -327,42 +290,6 @@ export default function KimBondo() {
         </div>
       </section>
 
-
-      {/* ── LOKALSIDER ── */}
-      <section style={{ background: "#ffffff", padding: "64px 24px" }}>
-        <div style={{ maxWidth: "680px", margin: "0 auto" }}>
-          <h2 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "clamp(22px, 3vw, 30px)", color: "#2F3E46", margin: "0 0 16px" }}>
-            Bedemand i jeres område
-          </h2>
-          <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "clamp(16px, 1.8vw, 18px)", lineHeight: 1.75, color: "#3d5260", margin: "0 0 20px" }}>
-            Jeg tager mig af begravelser og bisættelser i hele København og Nordsjælland. På siderne for de enkelte områder kan I se kirker og kirkegårde tæt på jer.
-          </p>
-          <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", color: "#2F3E46", margin: "0 0 8px" }}>København</h3>
-          <ul style={{ margin: "0 0 24px", paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 2, color: "#3d5260" }}>
-              <li><a href="/amager/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Amager</a></li>
-              <li><a href="/frederiksberg/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Frederiksberg</a></li>
-              <li><a href="/norrebro/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Nørrebro</a></li>
-              <li><a href="/osterbro/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Østerbro</a></li>
-              <li><a href="/vesterbro/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Vesterbro</a></li>
-              <li><a href="/soborg/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Søborg og Gladsaxe</a></li>
-              <li><a href="/gentofte/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Gentofte</a></li>
-          </ul>
-          <h3 style={{ fontFamily: "'Lora', serif", fontWeight: 600, fontSize: "20px", color: "#2F3E46", margin: "0 0 8px" }}>Nordsjælland</h3>
-          <ul style={{ margin: "0 0 24px", paddingLeft: "20px", fontFamily: "'Open Sans', sans-serif", fontSize: "17px", lineHeight: 2, color: "#3d5260" }}>
-              <li><a href="/lyngby/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Lyngby</a></li>
-              <li><a href="/rudersdal/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Rudersdal</a></li>
-              <li><a href="/horsholm/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Hørsholm og Rungsted</a></li>
-              <li><a href="/fredensborg/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Fredensborg</a></li>
-              <li><a href="/humlebaek/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Humlebæk</a></li>
-              <li><a href="/hillerod/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Hillerød</a></li>
-              <li><a href="/helsingor/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Helsingør</a></li>
-              <li><a href="/gilleleje/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Bedemand Gilleleje</a></li>
-          </ul>
-          <p style={{ fontFamily: "'Open Sans', sans-serif", fontSize: "16px", color: "#3d5260", margin: 0 }}>
-            <a href="/omraade/" style={{ color: "#3D6B4F", textDecoration: "none", borderBottom: "1px solid #3D6B4F" }}>Se alle områder</a>
-          </p>
-        </div>
-      </section>
 
       {/* ══════════════════════════════════════════════════════
           SECTION 7: KONTAKTFORMULAR

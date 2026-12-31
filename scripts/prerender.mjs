@@ -70,8 +70,8 @@ const ROUTES = [
 
 const ROUTE_META = {
   "/": {
-    title: "Bedemand K\u00f8benhavn og Nordsj\u00e6lland \u2013 Kim Bondo",
-    description: "Bedemand i K\u00f8benhavn og Nordsj\u00e6lland. Jeg tager selv telefonen og tager mig af det administrative og det praktiske. Ring til mig p\u00e5 28 14 60 11.",
+    title: "Spirituel bedemand Kim Bondo",
+    description: "Spirituel bedemand Kim Bondo. Jeg kombinerer det praktiske og juridiske arbejde med en spirituel tilgang til afsked og sorg. Ring p\u00e5 28 14 60 11.",
   },
   "/afsked-uden-ceremoni": {
     title: "Bisættelse uden ceremoni \u2013 Bedemand Kim Bondo",
